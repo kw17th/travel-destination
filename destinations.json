@@ -1,5 +1,5 @@
 {
-  "count": 1715,
+  "count": 1716,
   "verified": 190,
   "items": [
     {
@@ -8448,6 +8448,15 @@
       "name": "朱富贵（宁波环球银泰店）",
       "lat": 29.79779,
       "lng": 121.54585,
+      "city": "宁波",
+      "province": "浙江",
+      "category": "餐厅",
+      "verified": false
+    },
+    {
+      "name": "朱桑饭店",
+      "lat": 29.88,
+      "lng": 121.57,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
