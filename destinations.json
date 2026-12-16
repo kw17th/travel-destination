@@ -9394,13 +9394,13 @@
     },
     {
       "name": "朱桑饭店",
-      "lat": 29.88,
-      "lng": 121.57,
+      "lat": 29.88893,
+      "lng": 121.6106,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "朱雀大树下饭店",
