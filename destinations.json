@@ -1468,7 +1468,7 @@
       "lng": 135.37281,
       "city": "白滨 | Shirahama",
       "province": "和歌山县 | Wakayama",
-      "category": "美食",
+      "category": "餐厅",
       "verified": false,
       "precision": "anchor"
     },
@@ -6238,7 +6238,7 @@
       "lng": 106.9415,
       "city": "遵义 · 红花岗",
       "province": "贵州",
-      "category": "美食",
+      "category": "餐厅",
       "verified": false,
       "precision": "anchor"
     },
@@ -14708,7 +14708,7 @@
       "lng": 107.03211,
       "city": "遵义 · 红花岗",
       "province": "贵州",
-      "category": "美食",
+      "category": "餐厅",
       "verified": false,
       "precision": "poi"
     },
