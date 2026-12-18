@@ -1,5 +1,5 @@
 {
-  "count": 1754,
+  "count": 1761,
   "verified": 191,
   "items": [
     {
@@ -1073,6 +1073,16 @@
       "precision": "anchor"
     },
     {
+      "name": "OAOA ｜ 上海徐汇",
+      "lat": 31.18464,
+      "lng": 121.43606,
+      "city": "徐汇",
+      "province": "上海",
+      "category": "咖啡店",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "OCR（灵桥小区北区店）",
       "lat": 29.86527,
       "lng": 121.55643,
@@ -1233,6 +1243,16 @@
       "precision": "poi"
     },
     {
+      "name": "STARRY BAKERY（斯塔芮可颂）",
+      "lat": 29.8725,
+      "lng": 121.5503,
+      "city": "宁波",
+      "province": "浙江",
+      "category": "面包烘焙",
+      "verified": false,
+      "precision": "anchor"
+    },
+    {
       "name": "SWEETU 油罐咖啡",
       "lat": 28.0077,
       "lng": 120.66625,
@@ -1369,6 +1389,16 @@
       "city": "苏州",
       "province": "江苏",
       "category": "咖啡店",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "THE MEATING ROOM（集盒广场店）",
+      "lat": 29.87347,
+      "lng": 121.57415,
+      "city": "宁波",
+      "province": "浙江",
+      "category": "餐厅",
       "verified": false,
       "precision": "poi"
     },
@@ -4439,6 +4469,16 @@
       "city": "林芝",
       "province": "西藏",
       "category": "旅游",
+      "verified": false,
+      "precision": "anchor"
+    },
+    {
+      "name": "南霆茶序",
+      "lat": 29.8725,
+      "lng": 121.5503,
+      "city": "宁波",
+      "province": "浙江",
+      "category": "咖啡店",
       "verified": false,
       "precision": "anchor"
     },
@@ -8823,6 +8863,16 @@
       "precision": "poi"
     },
     {
+      "name": "旧柴烧肉（天一店）",
+      "lat": 29.87075,
+      "lng": 121.55269,
+      "city": "宁波",
+      "province": "浙江",
+      "category": "餐厅",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "旬藏",
       "lat": 31.20692,
       "lng": 121.3849,
@@ -11889,6 +11939,16 @@
       "city": "满洲里",
       "province": "内蒙古",
       "category": "旅游",
+      "verified": false,
+      "precision": "anchor"
+    },
+    {
+      "name": "满溢糖水",
+      "lat": 29.8725,
+      "lng": 121.5503,
+      "city": "宁波",
+      "province": "浙江",
+      "category": "甜品店",
       "verified": false,
       "precision": "anchor"
     },
@@ -15501,6 +15561,16 @@
       "category": "餐厅",
       "verified": false,
       "precision": "poi"
+    },
+    {
+      "name": "辣得叫（湖南山里菜）",
+      "lat": 29.8725,
+      "lng": 121.5503,
+      "city": "宁波",
+      "province": "浙江",
+      "category": "餐厅",
+      "verified": false,
+      "precision": "anchor"
     },
     {
       "name": "辽源",
