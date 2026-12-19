@@ -2434,33 +2434,33 @@
     },
     {
       "name": "东旦时尚运动沙滩",
-      "lat": 29.39338,
-      "lng": 121.88847,
+      "lat": 29.32639,
+      "lng": 121.9437,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "东旦村",
-      "lat": 29.39338,
-      "lng": 121.88847,
+      "lat": 29.32752,
+      "lng": 121.94266,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "东旦油麻藤秘境",
-      "lat": 29.39338,
-      "lng": 121.88847,
+      "lat": 29.32811,
+      "lng": 121.9378,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "东极岛",
@@ -2524,13 +2524,13 @@
     },
     {
       "name": "东钱湖",
-      "lat": 29.7965,
-      "lng": 121.63114,
+      "lat": 29.75886,
+      "lng": 121.70195,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "东钱湖木天咖啡营地",
@@ -2544,13 +2544,13 @@
     },
     {
       "name": "东钱湖沙滩营地",
-      "lat": 29.81716,
-      "lng": 121.54698,
+      "lat": 29.73619,
+      "lng": 121.64769,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "东门口历史地段",
@@ -3394,13 +3394,13 @@
     },
     {
       "name": "伴山野生活营地",
-      "lat": 29.39338,
-      "lng": 121.88847,
+      "lat": 29.33506,
+      "lng": 121.94589,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "伽米宴 jamyan（中山东路店）",
@@ -12754,13 +12754,13 @@
     },
     {
       "name": "王家兰大草原",
-      "lat": 29.39338,
-      "lng": 121.88847,
+      "lat": 29.33296,
+      "lng": 121.92642,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "玛瑙寺",
@@ -13864,13 +13864,13 @@
     },
     {
       "name": "红岩崖滩长廊",
-      "lat": 29.39338,
-      "lng": 121.88847,
+      "lat": 29.32923,
+      "lng": 121.94092,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "红梅公园",
