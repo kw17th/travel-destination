@@ -1,5 +1,5 @@
 {
-  "count": 1761,
+  "count": 1762,
   "verified": 191,
   "items": [
     {
@@ -12878,6 +12878,16 @@
       "lng": -3.18738,
       "city": "爱丁堡 | Edinburgh",
       "province": "苏格兰 | Scotland",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "皇觉禅寺",
+      "lat": 30.70302,
+      "lng": 119.98982,
+      "city": "湖州",
+      "province": "浙江",
       "category": "旅游",
       "verified": false,
       "precision": "poi"
