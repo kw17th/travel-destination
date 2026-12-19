@@ -14504,13 +14504,13 @@
     },
     {
       "name": "花筑·象山汐上宿海景别墅",
-      "lat": 29.20602,
-      "lng": 121.85905,
+      "lat": 29.16502,
+      "lng": 121.79404,
       "city": "宁波",
       "province": "浙江",
       "category": "酒店",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "花筑奢·上海波屋NAMIYA·私汤庭院民宿",
