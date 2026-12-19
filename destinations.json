@@ -16134,13 +16134,13 @@
     },
     {
       "name": "逆光莜舍民宿",
-      "lat": 29.39338,
-      "lng": 121.88847,
+      "lat": 29.32937,
+      "lng": 121.94207,
       "city": "宁波",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "通天饭甑",
