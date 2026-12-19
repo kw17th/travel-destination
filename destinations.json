@@ -8404,13 +8404,13 @@
     },
     {
       "name": "慈溪达蓬山大酒店",
-      "lat": 30.10273,
-      "lng": 121.48212,
+      "lat": 30.07949,
+      "lng": 121.51176,
       "city": "宁波",
       "province": "浙江",
       "category": "酒店",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "成都 ｜ 都江堰 & 杜甫草堂",
