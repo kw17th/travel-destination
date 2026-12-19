@@ -1,5 +1,5 @@
 {
-  "count": 1817,
+  "count": 1818,
   "verified": 191,
   "items": [
     {
@@ -2493,6 +2493,16 @@
       "precision": "poi"
     },
     {
+      "name": "东渡门旧址",
+      "lat": 29.87128,
+      "lng": 121.55826,
+      "city": "宁波",
+      "province": "浙江",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
+    },
+    {
       "name": "东澄村",
       "lat": 29.77334,
       "lng": 120.99032,
@@ -2554,13 +2564,13 @@
     },
     {
       "name": "东门口历史地段",
-      "lat": 29.65531,
-      "lng": 121.40623,
+      "lat": 29.65465,
+      "lng": 121.4084,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "严记重庆小面",
