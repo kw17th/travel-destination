@@ -6644,13 +6644,13 @@
     },
     {
       "name": "宁波千品酒店",
-      "lat": 29.81716,
-      "lng": 121.54698,
+      "lat": 29.85944,
+      "lng": 121.61174,
       "city": "宁波",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "宁波博物馆",
