@@ -2144,13 +2144,13 @@
     },
     {
       "name": "三颗犬宠物公园",
-      "lat": 29.79144,
-      "lng": 121.6379,
+      "lat": 29.81035,
+      "lng": 121.65989,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "上岸咖啡（澜汐度假庄园）",
@@ -3014,13 +3014,13 @@
     },
     {
       "name": "云上一里",
-      "lat": 29.79144,
-      "lng": 121.6379,
+      "lat": 29.76587,
+      "lng": 121.65171,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "云冈石窟",
@@ -5594,13 +5594,13 @@
     },
     {
       "name": "城杨村",
-      "lat": 29.79144,
-      "lng": 121.6379,
+      "lat": 29.69986,
+      "lng": 121.63257,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "城野咖啡",
@@ -6714,13 +6714,13 @@
     },
     {
       "name": "宁波院士中心",
-      "lat": 29.79144,
-      "lng": 121.6379,
+      "lat": 29.77138,
+      "lng": 121.64928,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "宁海天明山森林温泉大酒店",
@@ -17514,13 +17514,13 @@
     },
     {
       "name": "韩岭村",
-      "lat": 29.79144,
-      "lng": 121.6379,
+      "lat": 29.73747,
+      "lng": 121.66576,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "韭菜岙沙滩公园",
