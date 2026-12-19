@@ -1,5 +1,5 @@
 {
-  "count": 1816,
+  "count": 1817,
   "verified": 191,
   "items": [
     {
@@ -414,13 +414,13 @@
     },
     {
       "name": "Con Gusto 意味西餐",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.85361,
+      "lng": 121.54044,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Cookiii Coffee",
@@ -524,13 +524,13 @@
     },
     {
       "name": "Da Da Duck",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.82471,
+      "lng": 121.53679,
       "city": "宁波",
       "province": "浙江",
-      "category": "餐厅",
+      "category": "面包烘焙",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Degassing·养豆·洞窟咖啡",
@@ -1244,13 +1244,13 @@
     },
     {
       "name": "STARRY BAKERY（斯塔芮可颂）",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.86968,
+      "lng": 121.56212,
       "city": "宁波",
       "province": "浙江",
       "category": "面包烘焙",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "SWEETU 油罐咖啡",
@@ -3244,13 +3244,13 @@
     },
     {
       "name": "京玺日料放题",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.8863,
+      "lng": 121.52239,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "亳州",
@@ -3484,13 +3484,13 @@
     },
     {
       "name": "俩俩小馆（宁波王隘路店）",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.85954,
+      "lng": 121.5628,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "俩老头古树溪下(它山堰店)",
@@ -3904,13 +3904,13 @@
     },
     {
       "name": "利苑酒家（民安东路店）",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.86761,
+      "lng": 121.61424,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "前童古镇",
@@ -4554,13 +4554,13 @@
     },
     {
       "name": "南霆茶序",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.86859,
+      "lng": 121.55207,
       "city": "宁波",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "南黄古道",
@@ -4914,13 +4914,13 @@
     },
     {
       "name": "吉屋居酒屋",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.7994,
+      "lng": 121.54312,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "吉意溶洞",
@@ -4984,13 +4984,13 @@
     },
     {
       "name": "后巷酒肆烧烤",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.87302,
+      "lng": 121.57401,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "后市街",
@@ -5044,13 +5044,13 @@
     },
     {
       "name": "味档茶餐厅",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.86334,
+      "lng": 121.54683,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "味香斋",
@@ -5604,13 +5604,13 @@
     },
     {
       "name": "城野咖啡",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 30.16741,
+      "lng": 121.29341,
       "city": "宁波",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "基诺山",
@@ -6110,7 +6110,7 @@
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "天姥山",
@@ -8154,13 +8154,13 @@
     },
     {
       "name": "忆暹罗泰（1844）",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.8763,
+      "lng": 121.55344,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "忘本水果",
@@ -10514,13 +10514,13 @@
     },
     {
       "name": "栖鸟·围炉居酒屋",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.87249,
+      "lng": 121.55479,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "样样好（腾冲稀豆粉专门店）",
@@ -12074,13 +12074,13 @@
     },
     {
       "name": "湘番番（环球城店）",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.79662,
+      "lng": 121.54541,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "湘西",
@@ -12244,13 +12244,13 @@
     },
     {
       "name": "满溢糖水",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.86897,
+      "lng": 121.55553,
       "city": "宁波",
       "province": "浙江",
       "category": "甜品店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "满记甜品（西贡总店）",
@@ -13834,13 +13834,13 @@
     },
     {
       "name": "糖纸甜品（万达店）",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.82592,
+      "lng": 121.54488,
       "city": "宁波",
       "province": "浙江",
       "category": "甜品店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "系满鱼市场 ｜ Itoman Fish Market",
@@ -16013,6 +16013,16 @@
       "precision": "poi"
     },
     {
+      "name": "转角海鲜大排档",
+      "lat": 29.85601,
+      "lng": 121.54367,
+      "city": "宁波",
+      "province": "浙江",
+      "category": "餐厅",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "软脚老挝火锅",
       "lat": 21.48172,
       "lng": 101.56835,
@@ -16454,13 +16464,13 @@
     },
     {
       "name": "野山柿·贵州菜",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.84979,
+      "lng": 121.52276,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "野谷·温泉咖啡",
@@ -17724,13 +17734,13 @@
     },
     {
       "name": "鸟枭·酒场·碳火烧鸟（国华金融中心店）",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.85626,
+      "lng": 121.61242,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "鸟道喜·烧鸟酒场",
@@ -18004,13 +18014,13 @@
     },
     {
       "name": "黔家婆酸汤鲜牛肉火锅（环球银泰城店）",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.79732,
+      "lng": 121.54596,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "黔熹焱贵阳铁板烧",
