@@ -2304,13 +2304,13 @@
     },
     {
       "name": "下山坑村",
-      "lat": 29.72919,
-      "lng": 121.5951,
+      "lat": 29.66025,
+      "lng": 121.64249,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "下洲小村",
@@ -16514,13 +16514,13 @@
     },
     {
       "name": "金峨禅寺",
-      "lat": 29.72919,
-      "lng": 121.5951,
+      "lat": 29.64313,
+      "lng": 121.58133,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "金森红砖仓库 ｜ Kanemori Red Brick Warehouse",
