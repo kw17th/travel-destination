@@ -1,5 +1,5 @@
 {
-  "count": 1762,
+  "count": 1763,
   "verified": 191,
   "items": [
     {
@@ -14089,6 +14089,16 @@
       "city": "金华",
       "province": "浙江",
       "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "芥子舍 ｜ 灵峰山店",
+      "lat": 30.59348,
+      "lng": 119.63141,
+      "city": "湖州",
+      "province": "浙江",
+      "category": "餐厅",
       "verified": false,
       "precision": "poi"
     },
