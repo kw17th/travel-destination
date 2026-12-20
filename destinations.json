@@ -1,5 +1,5 @@
 {
-  "count": 1823,
+  "count": 1831,
   "verified": 191,
   "items": [
     {
@@ -2193,6 +2193,16 @@
       "precision": "anchor"
     },
     {
+      "name": "上庄古村",
+      "lat": 30.12183,
+      "lng": 118.43973,
+      "city": "宣城",
+      "province": "安徽",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "上影演员剧团",
       "lat": 31.20546,
       "lng": 121.43891,
@@ -2631,6 +2641,16 @@
       "category": "旅游",
       "verified": false,
       "precision": "area"
+    },
+    {
+      "name": "中国徽菜（徽厨）博物馆",
+      "lat": 30.06723,
+      "lng": 118.59876,
+      "city": "宣城",
+      "province": "安徽",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
     },
     {
       "name": "中央公园",
@@ -3329,6 +3349,16 @@
       "city": "湖州",
       "province": "浙江",
       "category": "酒店",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "仁里古村",
+      "lat": 30.03454,
+      "lng": 118.61126,
+      "city": "宣城",
+      "province": "安徽",
+      "category": "旅游",
       "verified": false,
       "precision": "poi"
     },
@@ -10563,6 +10593,16 @@
       "precision": "poi"
     },
     {
+      "name": "校头土菜馆",
+      "lat": 30.06308,
+      "lng": 118.59279,
+      "city": "宣城",
+      "province": "安徽",
+      "category": "餐厅",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "样样好（腾冲稀豆粉专门店）",
       "lat": 30.26683,
       "lng": 120.16745,
@@ -14023,6 +14063,26 @@
       "precision": "poi"
     },
     {
+      "name": "绩溪两天一晚 · 宁波出发",
+      "lat": 30.06723,
+      "lng": 118.59876,
+      "city": "宣城",
+      "province": "安徽",
+      "category": "旅游",
+      "verified": false,
+      "precision": "anchor"
+    },
+    {
+      "name": "绩溪县博物馆",
+      "lat": 30.07087,
+      "lng": 118.59568,
+      "city": "宣城",
+      "province": "安徽",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "绿狗CAFE",
       "lat": 31.30103,
       "lng": 120.63873,
@@ -14278,6 +14338,16 @@
       "lng": 121.57929,
       "city": "宁波",
       "province": "浙江",
+      "category": "餐厅",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "老胡汤面（新城名苑店）",
+      "lat": 30.06456,
+      "lng": 118.5787,
+      "city": "宣城",
+      "province": "安徽",
       "category": "餐厅",
       "verified": false,
       "precision": "poi"
@@ -18191,6 +18261,16 @@
       "category": "旅游",
       "verified": false,
       "precision": "anchor"
+    },
+    {
+      "name": "龙川古村",
+      "lat": 30.07518,
+      "lng": 118.66741,
+      "city": "宣城",
+      "province": "安徽",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
     },
     {
       "name": "龙水峡地缝",
