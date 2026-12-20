@@ -1,5 +1,5 @@
 {
-  "count": 1818,
+  "count": 1822,
   "verified": 191,
   "items": [
     {
@@ -193,6 +193,16 @@
       "precision": "poi"
     },
     {
+      "name": "Anadu 庄园酒店",
+      "lat": 30.7524,
+      "lng": 119.88445,
+      "city": "湖州",
+      "province": "浙江",
+      "category": "酒店",
+      "verified": false,
+      "precision": "anchor"
+    },
+    {
       "name": "Ananas et Koala考凤梨(镇明路店)",
       "lat": 29.86891,
       "lng": 121.5455,
@@ -241,6 +251,16 @@
       "category": "面包烘焙",
       "verified": false,
       "precision": "poi"
+    },
+    {
+      "name": "Azara游牧·阿坝遗丘",
+      "lat": 32.96923,
+      "lng": 101.63304,
+      "city": "阿坝县",
+      "province": "四川",
+      "category": "酒店",
+      "verified": false,
+      "precision": "anchor"
     },
     {
       "name": "BELLOCO倍乐（嘉里中心店）",
@@ -16481,6 +16501,26 @@
       "category": "餐厅",
       "verified": false,
       "precision": "poi"
+    },
+    {
+      "name": "野语YEYU云绕亚拉",
+      "lat": 30.35283,
+      "lng": 101.51819,
+      "city": "康定",
+      "province": "四川",
+      "category": "酒店",
+      "verified": false,
+      "precision": "anchor"
+    },
+    {
+      "name": "野语YEYU雨崩野景酒店",
+      "lat": 28.38907,
+      "lng": 98.79323,
+      "city": "德钦",
+      "province": "云南",
+      "category": "酒店",
+      "verified": false,
+      "precision": "anchor"
     },
     {
       "name": "野谷·温泉咖啡",
