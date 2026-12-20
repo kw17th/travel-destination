@@ -1,6 +1,6 @@
 {
-  "count": 1831,
-  "verified": 191,
+  "count": 1832,
+  "verified": 192,
   "items": [
     {
       "name": "0566 咖啡製作所（宁波万象城店）",
@@ -3361,6 +3361,16 @@
       "category": "旅游",
       "verified": false,
       "precision": "poi"
+    },
+    {
+      "name": "今砚寿喜烧（宁波万象城店）",
+      "lat": 29.89841,
+      "lng": 121.55418,
+      "city": "宁波",
+      "province": "浙江",
+      "category": "餐厅",
+      "verified": true,
+      "precision": "anchor"
     },
     {
       "name": "仓桥面结",
