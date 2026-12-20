@@ -1,5 +1,5 @@
 {
-  "count": 1822,
+  "count": 1823,
   "verified": 191,
   "items": [
     {
@@ -991,6 +991,16 @@
       "category": "咖啡店",
       "verified": false,
       "precision": "anchor"
+    },
+    {
+      "name": "MOON EIGHT（8个月亮）",
+      "lat": 29.8992,
+      "lng": 121.55662,
+      "city": "宁波",
+      "province": "浙江",
+      "category": "咖啡店",
+      "verified": false,
+      "precision": "poi"
     },
     {
       "name": "MYKA Greek Frozen Yogurt",
