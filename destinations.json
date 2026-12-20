@@ -1,5 +1,5 @@
 {
-  "count": 1832,
+  "count": 1834,
   "verified": 192,
   "items": [
     {
@@ -15229,6 +15229,26 @@
       "city": "遵义 · 红花岗",
       "province": "贵州",
       "category": "餐厅",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "虾蜡龙潭森林步道",
+      "lat": 29.80336,
+      "lng": 121.95744,
+      "city": "宁波",
+      "province": "浙江",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
+    },
+    {
+      "name": "虾蜡龙潭谷屿茶咖",
+      "lat": 29.8035,
+      "lng": 121.95762,
+      "city": "宁波",
+      "province": "浙江",
+      "category": "咖啡店",
       "verified": false,
       "precision": "poi"
     },
