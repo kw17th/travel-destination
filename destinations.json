@@ -1,5 +1,5 @@
 {
-  "count": 1843,
+  "count": 1844,
   "verified": 192,
   "items": [
     {
@@ -17511,6 +17511,16 @@
       "category": "旅游",
       "verified": false,
       "precision": "poi"
+    },
+    {
+      "name": "雪之回廊（国道103号）｜ Snow Corridor",
+      "lat": 40.67838,
+      "lng": 140.84534,
+      "city": "青森 | Aomori",
+      "province": "青森县 | Aomori",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
     },
     {
       "name": "雷峰塔",
