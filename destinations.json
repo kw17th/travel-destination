@@ -1,5 +1,5 @@
 {
-  "count": 1834,
+  "count": 1843,
   "verified": 192,
   "items": [
     {
@@ -2849,6 +2849,16 @@
       "city": "亚庇 | Kota Kinabalu",
       "province": "沙巴州 | Sabah",
       "category": "旅游",
+      "verified": false,
+      "precision": "anchor"
+    },
+    {
+      "name": "丽思卡尔顿法里群岛 ｜ The Ritz-Carlton Maldives, Fari Islands",
+      "lat": 4.60426,
+      "lng": 73.58058,
+      "city": "法里群岛 | Fari Islands",
+      "province": "卡夫环礁 | Kaafu Atoll",
+      "category": "酒店",
       "verified": false,
       "precision": "anchor"
     },
@@ -6933,6 +6943,16 @@
       "precision": "poi"
     },
     {
+      "name": "安纳塔拉吉哈瓦岛 ｜ Anantara Kihavah Maldives Villas",
+      "lat": 5.29645,
+      "lng": 73.05678,
+      "city": "基哈瓦胡拉瓦利岛 | Kihavah Huravalhi",
+      "province": "芭环礁 | Baa Atoll",
+      "category": "酒店",
+      "verified": false,
+      "precision": "anchor"
+    },
+    {
       "name": "安阳",
       "lat": 35.99008,
       "lng": 114.51542,
@@ -7663,6 +7683,16 @@
       "precision": "anchor"
     },
     {
+      "name": "巴洛斯岛 ｜ Baros Maldives",
+      "lat": 4.28503,
+      "lng": 73.42694,
+      "city": "巴洛斯岛 | Baros",
+      "province": "卡夫环礁 | Kaafu Atoll",
+      "category": "酒店",
+      "verified": false,
+      "precision": "anchor"
+    },
+    {
       "name": "巴音布鲁克",
       "lat": 42.7981,
       "lng": 84.1639,
@@ -7879,6 +7909,16 @@
       "city": "康沃尔 | Cornwall",
       "province": "康沃尔郡 | Cornwall",
       "category": "旅游",
+      "verified": false,
+      "precision": "anchor"
+    },
+    {
+      "name": "康莱德兰加利岛 ｜ Conrad Maldives Rangali Island",
+      "lat": 3.61757,
+      "lng": 72.72327,
+      "city": "兰加利岛 | Rangali",
+      "province": "阿里夫达勒环礁 | Alif Dhaal Atoll",
+      "category": "酒店",
       "verified": false,
       "precision": "anchor"
     },
@@ -10441,6 +10481,16 @@
       "category": "旅游",
       "verified": false,
       "precision": "poi"
+    },
+    {
+      "name": "柏典法里群岛 ｜ Patina Maldives, Fari Islands",
+      "lat": 4.6248,
+      "lng": 73.57273,
+      "city": "法里群岛 | Fari Islands",
+      "province": "卡夫环礁 | Kaafu Atoll",
+      "category": "酒店",
+      "verified": false,
+      "precision": "anchor"
     },
     {
       "name": "柏坑村",
@@ -13903,6 +13953,16 @@
       "precision": "anchor"
     },
     {
+      "name": "米莱度岛 ｜ Milaidhoo Island Maldives",
+      "lat": 5.26711,
+      "lng": 73.12853,
+      "city": "米莱度岛 | Milaidhoo",
+      "province": "芭环礁 | Baa Atoll",
+      "category": "酒店",
+      "verified": false,
+      "precision": "anchor"
+    },
+    {
       "name": "粗盐咖啡",
       "lat": 31.2982,
       "lng": 120.62761,
@@ -13939,6 +13999,26 @@
       "city": "系满市 | Itoman",
       "province": "冲绳县 | Okinawa",
       "category": "旅游",
+      "verified": false,
+      "precision": "anchor"
+    },
+    {
+      "name": "索尼娃芙西 ｜ Soneva Fushi",
+      "lat": 5.11259,
+      "lng": 73.07714,
+      "city": "昆富纳杜岛 | Kunfunadhoo",
+      "province": "芭环礁 | Baa Atoll",
+      "category": "酒店",
+      "verified": false,
+      "precision": "anchor"
+    },
+    {
+      "name": "索尼娃贾尼 ｜ Soneva Jani",
+      "lat": 5.72161,
+      "lng": 73.41469,
+      "city": "梅杜法鲁岛 | Medhufaru",
+      "province": "努努环礁 | Noonu Atoll",
+      "category": "酒店",
       "verified": false,
       "precision": "anchor"
     },
@@ -17171,6 +17251,16 @@
       "category": "甜品店",
       "verified": false,
       "precision": "poi"
+    },
+    {
+      "name": "阿米拉岛 ｜ Amilla Maldives",
+      "lat": 5.23508,
+      "lng": 73.1118,
+      "city": "菲诺尔哈斯岛 | Finolhas",
+      "province": "芭环礁 | Baa Atoll",
+      "category": "酒店",
+      "verified": false,
+      "precision": "anchor"
     },
     {
       "name": "阿育王寺",
