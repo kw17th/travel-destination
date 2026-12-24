@@ -1,5 +1,5 @@
 {
-  "count": 1844,
+  "count": 1848,
   "verified": 192,
   "items": [
     {
@@ -5243,6 +5243,16 @@
       "precision": "poi"
     },
     {
+      "name": "咖啡例子 ｜ 下吕浦店",
+      "lat": 27.99611,
+      "lng": 120.67993,
+      "city": "温州",
+      "province": "浙江",
+      "category": "咖啡店",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "咸水鱼",
       "lat": 24.49997,
       "lng": 117.67607,
@@ -7856,6 +7866,36 @@
       "name": "庐山",
       "lat": 29.52206,
       "lng": 115.97311,
+      "city": "九江",
+      "province": "江西",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "庐山东林寺",
+      "lat": 29.59849,
+      "lng": 115.94936,
+      "city": "九江",
+      "province": "江西",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "庐山白鹿洞书院景区",
+      "lat": 29.5171,
+      "lng": 116.04188,
+      "city": "九江",
+      "province": "江西",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "庐山石门涧景区",
+      "lat": 29.55907,
+      "lng": 115.95286,
       "city": "九江",
       "province": "江西",
       "category": "旅游",
