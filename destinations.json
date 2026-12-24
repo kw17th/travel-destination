@@ -1,5 +1,5 @@
 {
-  "count": 1848,
+  "count": 1849,
   "verified": 192,
   "items": [
     {
@@ -6251,6 +6251,16 @@
       "category": "旅游",
       "verified": false,
       "precision": "anchor"
+    },
+    {
+      "name": "天目山下茶咖啡",
+      "lat": 30.31967,
+      "lng": 119.44779,
+      "city": "杭州",
+      "province": "浙江",
+      "category": "咖啡店",
+      "verified": false,
+      "precision": "poi"
     },
     {
       "name": "天目山树华酒店·希尔顿格芮精选",
