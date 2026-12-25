@@ -1,6 +1,6 @@
 {
-  "count": 1849,
-  "verified": 192,
+  "count": 1808,
+  "verified": 191,
   "items": [
     {
       "name": "0566 咖啡製作所（宁波万象城店）",
@@ -84,13 +84,13 @@
     },
     {
       "name": "3C Coffee（奉化三溪村）",
-      "lat": 30.00259,
-      "lng": 121.13555,
+      "lat": 29.6454,
+      "lng": 121.39359,
       "city": "宁波",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "607咖啡馆（孝闻街店）",
@@ -154,13 +154,13 @@
     },
     {
       "name": "ATS咖啡",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.88543,
+      "lng": 121.62826,
       "city": "宁波",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "AUFAUF",
@@ -194,13 +194,13 @@
     },
     {
       "name": "Anadu 庄园酒店",
-      "lat": 30.7524,
-      "lng": 119.88445,
+      "lat": 30.77078,
+      "lng": 119.88467,
       "city": "湖州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Ananas et Koala考凤梨(镇明路店)",
@@ -254,23 +254,23 @@
     },
     {
       "name": "Azara游牧·阿坝遗丘",
-      "lat": 32.96923,
-      "lng": 101.63304,
+      "lat": 32.96254,
+      "lng": 101.64448,
       "city": "阿坝县",
       "province": "四川",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "BELLOCO倍乐（嘉里中心店）",
-      "lat": 30.26331,
-      "lng": 120.1637,
+      "lat": 30.25915,
+      "lng": 120.16252,
       "city": "杭州",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "BLANK",
@@ -314,13 +314,13 @@
     },
     {
       "name": "Banana crush",
-      "lat": 29.87698,
-      "lng": 121.54332,
+      "lat": 29.87865,
+      "lng": 121.54566,
       "city": "宁波",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Barque 八口",
@@ -344,13 +344,13 @@
     },
     {
       "name": "Bco豆库（杭州in77西湖全景店）",
-      "lat": 30.25316,
-      "lng": 120.16248,
+      "lat": 30.25425,
+      "lng": 120.16373,
       "city": "杭州",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Bubble's coffee",
@@ -390,7 +390,7 @@
       "province": "普罗旺斯-阿尔卑斯-蓝色海岸大区 | Provence-Alpes-Côte d'Azur",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Chairs Cafe&Shop 椅子咖啡商店",
@@ -424,13 +424,13 @@
     },
     {
       "name": "Coffee and cigarettes",
-      "lat": 29.86138,
-      "lng": 121.5472,
+      "lat": 29.87347,
+      "lng": 121.54178,
       "city": "宁波",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Con Gusto 意味西餐",
@@ -444,23 +444,23 @@
     },
     {
       "name": "Cookiii Coffee",
-      "lat": 29.76076,
-      "lng": 121.93593,
+      "lat": 29.75072,
+      "lng": 121.64395,
       "city": "宁波",
       "province": "浙江",
       "category": "咖啡店",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "CseaCsea旷与海 ｜ 莫干山店",
-      "lat": 30.54051,
-      "lng": 119.97707,
+      "lat": 30.5971,
+      "lng": 119.9016,
       "city": "德清",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Csoul cafe(太阳公寓小区店)",
@@ -524,13 +524,13 @@
     },
     {
       "name": "DMM 卡里由希水族馆 ｜ DMM KARIYUSHI Aquarium",
-      "lat": 26.15632,
-      "lng": 127.65071,
+      "lat": 26.15639,
+      "lng": 127.65068,
       "city": "丰见城市 | Tomigusuku",
       "province": "冲绳县 | Okinawa",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "DOUBREW.CO（文化广场店）",
@@ -554,13 +554,13 @@
     },
     {
       "name": "Degassing·养豆·洞窟咖啡",
-      "lat": 29.1345,
-      "lng": 121.57343,
+      "lat": 29.15268,
+      "lng": 121.59701,
       "city": "台州",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Delmonico's",
@@ -574,13 +574,13 @@
     },
     {
       "name": "EN Coffee（上环店）",
-      "lat": 22.34646,
-      "lng": 114.1907,
+      "lat": 22.28137,
+      "lng": 114.15708,
       "city": "香港 | Hong Kong",
       "province": "香港岛 | Hong Kong Island",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "ENOLA咖啡（阪急店）",
@@ -634,13 +634,13 @@
     },
     {
       "name": "Fairfield by Marriott · 岐阜郡上",
-      "lat": 35.74189,
-      "lng": 136.94735,
+      "lat": 35.81523,
+      "lng": 136.8949,
       "city": "郡上八幡 | Gujo Hachiman",
       "province": "岐阜县 | Gifu",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Fine Print（香港）",
@@ -654,13 +654,13 @@
     },
     {
       "name": "Flat C",
-      "lat": 29.89985,
-      "lng": 121.8447,
+      "lat": 29.90253,
+      "lng": 121.96618,
       "city": "宁波",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Flying Squirrel Coffee",
@@ -674,13 +674,13 @@
     },
     {
       "name": "Foamy Foamy",
-      "lat": 30.24656,
-      "lng": 120.20978,
+      "lat": 30.26965,
+      "lng": 120.16235,
       "city": "杭州",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "FunLife 饭來咖啡",
@@ -724,13 +724,13 @@
     },
     {
       "name": "Grid Coffee（杭州嘉里中心店）",
-      "lat": 30.31908,
-      "lng": 120.14145,
+      "lat": 30.25889,
+      "lng": 120.16315,
       "city": "杭州",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Guopiii 果皮",
@@ -754,13 +754,13 @@
     },
     {
       "name": "HOMU&NA COFFEE",
-      "lat": 29.81716,
-      "lng": 121.54698,
+      "lat": 29.85417,
+      "lng": 121.61158,
       "city": "宁波",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Hot Coffee",
@@ -824,13 +824,13 @@
     },
     {
       "name": "Knockbox Coffee（旺角店）",
-      "lat": 22.27913,
-      "lng": 114.16328,
+      "lat": 22.31486,
+      "lng": 114.17751,
       "city": "香港 | Hong Kong",
       "province": "九龙 | Kowloon",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "LA CREPERIE BRETONNE",
@@ -864,13 +864,13 @@
     },
     {
       "name": "LIVINRUM（源野店）",
-      "lat": 30.65744,
-      "lng": 104.06582,
+      "lat": 30.54994,
+      "lng": 104.04779,
       "city": "成都",
       "province": "四川",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "LOOKOUT 径山",
@@ -910,7 +910,7 @@
       "province": "普罗旺斯-阿尔卑斯-蓝色海岸大区 | Provence-Alpes-Côte d'Azur",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Lexington Candy Shop",
@@ -934,13 +934,13 @@
     },
     {
       "name": "M Stand（Coffee Lab 世博文化公园店）",
-      "lat": 31.17475,
-      "lng": 121.47518,
+      "lat": 31.17746,
+      "lng": 121.47977,
       "city": "上海",
       "province": "上海",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "M Stand（长乐路Maison概念店）",
@@ -984,13 +984,13 @@
     },
     {
       "name": "MONDOLI（源野店）",
-      "lat": 30.55113,
-      "lng": 104.03059,
+      "lat": 30.5499,
+      "lng": 104.04764,
       "city": "成都",
       "province": "四川",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "MOON EIGHT（8个月亮）",
@@ -1004,23 +1004,23 @@
     },
     {
       "name": "MYKA Greek Frozen Yogurt",
-      "lat": 40.71273,
-      "lng": -74.00602,
+      "lat": 40.7375,
+      "lng": -74.0023,
       "city": "纽约 | New York",
       "province": "纽约州 | New York",
       "category": "甜品店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Maldives",
-      "lat": 3.89938,
-      "lng": 73.46666,
+      "lat": 4.1755,
+      "lng": 73.5093,
       "city": "马累 | Male",
       "province": "",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Master Wine萄饮师（西餐•中央广场店）",
@@ -1074,13 +1074,13 @@
     },
     {
       "name": "Nebli Capana 雾隼",
-      "lat": 30.15931,
-      "lng": 120.07896,
+      "lat": 30.18433,
+      "lng": 120.22165,
       "city": "杭州",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Neeeeeeiga（万象城店）",
@@ -1094,13 +1094,13 @@
     },
     {
       "name": "Ni Hao Ya!（钱湖秘境店）",
-      "lat": 29.9055,
-      "lng": 121.85727,
+      "lat": 29.76357,
+      "lng": 121.69635,
       "city": "宁波",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "OAOA ｜ 上海徐汇",
@@ -1134,13 +1134,13 @@
     },
     {
       "name": "On The Rock Restaurant（Mango Bay）",
-      "lat": 10.22879,
-      "lng": 104.01436,
+      "lat": 10.25877,
+      "lng": 103.93749,
       "city": "富国岛 | Phú Quốc",
       "province": "坚江省 | Kiên Giang",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Onion 葱头厨房",
@@ -1184,7 +1184,7 @@
     },
     {
       "name": "Polly 咖啡",
-      "lat": 31.21088,
+      "lat": 31.21084,
       "lng": 121.42792,
       "city": "上海",
       "province": "上海",
@@ -1230,7 +1230,7 @@
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "Rios Coffee(鼓楼店)",
@@ -1284,13 +1284,13 @@
     },
     {
       "name": "SWEETU 油罐咖啡",
-      "lat": 28.0077,
-      "lng": 120.66625,
+      "lat": 27.40358,
+      "lng": 120.64924,
       "city": "温州",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Salty Bakery 咸咸面包店（御玺园店）",
@@ -1304,33 +1304,33 @@
     },
     {
       "name": "Scraps Coffee",
-      "lat": 31.30609,
-      "lng": 120.63236,
+      "lat": 31.30637,
+      "lng": 120.63438,
       "city": "苏州",
       "province": "江苏",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "SeRoRi（文化广场店）",
-      "lat": 29.81716,
-      "lng": 121.54698,
+      "lat": 29.85902,
+      "lng": 121.61666,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Seb's",
-      "lat": 30.31908,
-      "lng": 120.14145,
+      "lat": 30.2742,
+      "lng": 120.18215,
       "city": "杭州",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Sheee Cafe Restaurant(青林湾五期小区店)",
@@ -1354,13 +1354,13 @@
     },
     {
       "name": "Small Things（源野店）",
-      "lat": 30.57281,
-      "lng": 104.06923,
+      "lat": 30.55064,
+      "lng": 104.04762,
       "city": "成都",
       "province": "四川",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Soft Pillow（火山咖啡商店）",
@@ -1373,24 +1373,14 @@
       "precision": "poi"
     },
     {
-      "name": "Something咖啡",
-      "lat": 29.8725,
-      "lng": 121.5503,
-      "city": "宁波",
-      "province": "浙江",
-      "category": "咖啡店",
-      "verified": false,
-      "precision": "anchor"
-    },
-    {
       "name": "Speakeasy Magick",
-      "lat": 40.71273,
-      "lng": -74.00602,
+      "lat": 40.741,
+      "lng": -73.9896,
       "city": "纽约 | New York",
       "province": "纽约州 | New York",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Stay Coffee 迷你公园",
@@ -1404,13 +1394,13 @@
     },
     {
       "name": "S＆S（宁铸中心店）",
-      "lat": 29.86743,
-      "lng": 121.56449,
+      "lat": 29.86571,
+      "lng": 121.56438,
       "city": "宁波",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "TEMP°C Cafe&Bar",
@@ -1454,13 +1444,13 @@
     },
     {
       "name": "The Noodle Bowl",
-      "lat": 18.41439,
-      "lng": 109.9535,
+      "lat": 18.4147,
+      "lng": 109.95371,
       "city": "陵水",
       "province": "海南",
       "category": "餐厅",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "TianTian咖啡",
@@ -1474,13 +1464,13 @@
     },
     {
       "name": "Titian Table",
-      "lat": 28.01544,
-      "lng": 120.65469,
+      "lat": 28.02293,
+      "lng": 120.65601,
       "city": "温州",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Together Cafe 聚场",
@@ -1500,7 +1490,7 @@
       "province": "和歌山县 | Wakayama",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Toris",
@@ -1514,13 +1504,13 @@
     },
     {
       "name": "Trader Joe's（Bridgemarket 店）",
-      "lat": 40.71273,
-      "lng": -74.00602,
+      "lat": 40.7597,
+      "lng": -73.9595,
       "city": "纽约 | New York",
       "province": "纽约州 | New York",
       "category": "超市",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "U space",
@@ -1604,13 +1594,13 @@
     },
     {
       "name": "Wuli窝哩(永宁巷店)",
-      "lat": 29.87097,
-      "lng": 121.53305,
+      "lat": 29.85819,
+      "lng": 121.54941,
       "city": "宁波",
       "province": "浙江",
       "category": "咖啡店",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "Y+咖啡",
@@ -1624,8 +1614,8 @@
     },
     {
       "name": "ZING COFFEE（天兴公寓店）",
-      "lat": 29.89944,
-      "lng": 121.83787,
+      "lat": 29.89943,
+      "lng": 121.83786,
       "city": "宁波",
       "province": "浙江",
       "category": "咖啡店",
@@ -1774,13 +1764,13 @@
     },
     {
       "name": "omitofee 咖啡",
-      "lat": 31.32111,
-      "lng": 120.71237,
+      "lat": 31.327,
+      "lng": 120.723,
       "city": "苏州",
       "province": "江苏",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "paw cafe 爪啡咖啡",
@@ -1794,13 +1784,13 @@
     },
     {
       "name": "schmuck.（东村店）",
-      "lat": 40.71273,
-      "lng": -74.00602,
+      "lat": 40.7265,
+      "lng": -73.9835,
       "city": "纽约 | New York",
       "province": "纽约州 | New York",
       "category": "酒吧",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "take ten coffee",
@@ -1814,13 +1804,13 @@
     },
     {
       "name": "where whale(东钱湖店)",
-      "lat": 29.81716,
-      "lng": 121.54698,
+      "lat": 29.76609,
+      "lng": 121.64584,
       "city": "宁波",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "yellow 咖啡（精品店）",
@@ -1914,23 +1904,23 @@
     },
     {
       "name": "七彩丹霞",
-      "lat": 39.12227,
-      "lng": 99.92623,
+      "lat": 38.97164,
+      "lng": 100.06373,
       "city": "张掖",
       "province": "甘肃",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "七彩洞头村",
-      "lat": 27.99312,
-      "lng": 120.6994,
+      "lat": 27.81937,
+      "lng": 121.15297,
       "city": "温州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "七顶山",
@@ -1954,23 +1944,23 @@
     },
     {
       "name": "万年寺",
-      "lat": 29.144,
-      "lng": 121.00669,
+      "lat": 29.28002,
+      "lng": 121.0121,
       "city": "天台",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "万氏小胖子猪肚鸡",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.85462,
+      "lng": 121.54013,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "万绿园",
@@ -1984,13 +1974,13 @@
     },
     {
       "name": "三亚",
-      "lat": 18.25179,
-      "lng": 109.50755,
+      "lat": 18.29496,
+      "lng": 109.34817,
       "city": "三亚",
       "province": "海南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "三元路臭豆腐",
@@ -2064,23 +2054,23 @@
     },
     {
       "name": "三娘湾",
-      "lat": 21.64624,
-      "lng": 108.73863,
+      "lat": 21.62021,
+      "lng": 108.76055,
       "city": "钦州",
       "province": "广西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "三峡大坝",
-      "lat": 30.69169,
-      "lng": 111.286,
+      "lat": 30.75094,
+      "lng": 111.31361,
       "city": "宜昌",
       "province": "湖北",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "三横王生煎·粥·馄饨·面（四季里店）",
@@ -2100,17 +2090,17 @@
       "province": "和歌山县 | Wakayama",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "三水",
-      "lat": 23.15633,
-      "lng": 112.89704,
+      "lat": 23.19595,
+      "lng": 112.90441,
       "city": "佛山",
       "province": "广东",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "三清山",
@@ -2154,13 +2144,13 @@
     },
     {
       "name": "三门海",
-      "lat": 24.54473,
-      "lng": 107.04477,
+      "lat": 24.40783,
+      "lng": 107.03424,
       "city": "河池",
       "province": "广西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "三顿半空间（愚园路）",
@@ -2184,13 +2174,13 @@
     },
     {
       "name": "上岸咖啡（澜汐度假庄园）",
-      "lat": 27.26403,
-      "lng": 120.46325,
+      "lat": 27.23958,
+      "lng": 120.52643,
       "city": "温州",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "上庄古村",
@@ -2214,13 +2204,13 @@
     },
     {
       "name": "上林湖越窑遗址",
-      "lat": 30.15728,
-      "lng": 121.3048,
+      "lat": 30.12007,
+      "lng": 121.34472,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "上海",
@@ -2264,13 +2254,13 @@
     },
     {
       "name": "上海太阳岛度假酒店",
-      "lat": 31.15017,
-      "lng": 121.12406,
+      "lat": 31.0347,
+      "lng": 121.07399,
       "city": "上海",
       "province": "上海",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "上海展览中心",
@@ -2304,13 +2294,13 @@
     },
     {
       "name": "上海水榭兰亭Spa",
-      "lat": 31.37581,
-      "lng": 121.26505,
+      "lat": 31.35348,
+      "lng": 121.2553,
       "city": "上海",
       "province": "上海",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "上海百万石温泉酒店",
@@ -2334,13 +2324,13 @@
     },
     {
       "name": "下严村",
-      "lat": 29.81653,
-      "lng": 121.29968,
+      "lat": 29.8191,
+      "lng": 121.22305,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "下山坑村",
@@ -2354,13 +2344,13 @@
     },
     {
       "name": "下洲小村",
-      "lat": 29.99663,
-      "lng": 120.58094,
+      "lat": 29.35516,
+      "lng": 120.85157,
       "city": "绍兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "不下山·在洱海",
@@ -2414,13 +2404,13 @@
     },
     {
       "name": "丘末树下",
-      "lat": 30.15931,
-      "lng": 120.07896,
+      "lat": 30.15085,
+      "lng": 120.07519,
       "city": "杭州",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "东京",
@@ -2430,7 +2420,7 @@
       "province": "关东 | Kanto",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "东兴牛肉店",
@@ -2464,13 +2454,13 @@
     },
     {
       "name": "东大寺 ｜ Todai-ji",
-      "lat": 34.67651,
-      "lng": 135.8188,
+      "lat": 34.68917,
+      "lng": 135.83972,
       "city": "奈良 | Nara",
       "province": "奈良县 | Nara",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "东旦时尚运动沙滩",
@@ -2544,23 +2534,23 @@
     },
     {
       "name": "东澄村",
-      "lat": 29.77334,
-      "lng": 120.99032,
+      "lat": 29.75135,
+      "lng": 120.96857,
       "city": "绍兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "东营",
-      "lat": 37.43416,
-      "lng": 118.67459,
+      "lat": 37.73823,
+      "lng": 119.17047,
       "city": "东营",
       "province": "山东",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "东遇Meet52",
@@ -2664,13 +2654,13 @@
     },
     {
       "name": "中山公园",
-      "lat": 29.87827,
-      "lng": 121.55024,
+      "lat": 29.87801,
+      "lng": 121.54922,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "中村景区",
@@ -2704,23 +2694,23 @@
     },
     {
       "name": "丰崎海滨公园 ｜ Toyosaki Seaside Park",
-      "lat": 26.1578,
-      "lng": 127.64728,
+      "lat": 26.1512,
+      "lng": 127.647,
       "city": "丰见城市 | Tomigusuku",
       "province": "冲绳县 | Okinawa",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "临安一山九舍民宿",
-      "lat": 30.23467,
-      "lng": 119.72415,
+      "lat": 30.36327,
+      "lng": 119.57325,
       "city": "杭州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "临安博物馆",
@@ -2744,23 +2734,23 @@
     },
     {
       "name": "临江屯",
-      "lat": 50.3536,
-      "lng": 120.42745,
+      "lat": 51.41295,
+      "lng": 119.98392,
       "city": "额尔古纳",
       "province": "内蒙古",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "临汾",
-      "lat": 36.23011,
-      "lng": 111.38822,
+      "lat": 36.088,
+      "lng": 111.5186,
       "city": "临汾",
       "province": "山西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "临汾小西天",
@@ -2774,13 +2764,13 @@
     },
     {
       "name": "临河居·SereneDream美宿（南浔古镇百间楼店）",
-      "lat": 30.86684,
-      "lng": 120.42492,
+      "lat": 30.88164,
+      "lng": 120.43066,
       "city": "湖州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "临海古城",
@@ -2794,13 +2784,13 @@
     },
     {
       "name": "临清",
-      "lat": 36.84626,
-      "lng": 115.71771,
+      "lat": 36.83977,
+      "lng": 115.69798,
       "city": "聊城",
       "province": "山东",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "临贺故城",
@@ -2834,23 +2824,23 @@
     },
     {
       "name": "丹巴",
-      "lat": 30.8787,
-      "lng": 101.89049,
+      "lat": 30.92642,
+      "lng": 101.87115,
       "city": "丹巴",
       "province": "四川",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "丹绒亚路海滩",
-      "lat": 5.97801,
-      "lng": 116.0729,
+      "lat": 5.947,
+      "lng": 116.0456,
       "city": "亚庇 | Kota Kinabalu",
       "province": "沙巴州 | Sabah",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "丽思卡尔顿法里群岛 ｜ The Ritz-Carlton Maldives, Fari Islands",
@@ -2860,7 +2850,7 @@
       "province": "卡夫环礁 | Kaafu Atoll",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "丽思漫·溯野雪山",
@@ -2874,13 +2864,13 @@
     },
     {
       "name": "丽水·缙云仙都",
-      "lat": 28.46702,
-      "lng": 119.92283,
+      "lat": 28.68541,
+      "lng": 120.13256,
       "city": "丽水",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "丽江古城",
@@ -2891,16 +2881,6 @@
       "category": "旅游",
       "verified": false,
       "precision": "poi"
-    },
-    {
-      "name": "乌岩岭黄金古道",
-      "lat": 27.99312,
-      "lng": 120.6994,
-      "city": "温州",
-      "province": "浙江",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
     },
     {
       "name": "乌戎卡朗海滩 ｜ Ujung Karang Beach",
@@ -2924,23 +2904,23 @@
     },
     {
       "name": "乌海",
-      "lat": 39.48654,
-      "lng": 106.90511,
+      "lat": 39.65956,
+      "lng": 106.77908,
       "city": "乌海",
       "province": "内蒙古",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "乌素特雅丹",
-      "lat": 37.08273,
-      "lng": 95.461,
+      "lat": 37.61751,
+      "lng": 93.7738,
       "city": "海西",
       "province": "青海",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "乌镇",
@@ -3004,13 +2984,13 @@
     },
     {
       "name": "九天银河汤泉",
-      "lat": 31.01009,
-      "lng": 121.22819,
+      "lat": 31.00464,
+      "lng": 121.2292,
       "city": "上海",
       "province": "上海",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "九孃稀豆粉（北门菜市场店）",
@@ -3033,34 +3013,24 @@
       "precision": "poi"
     },
     {
-      "name": "九溪–满觉陇–虎跑",
-      "lat": 30.24656,
-      "lng": 120.20978,
-      "city": "杭州",
-      "province": "浙江",
-      "category": "徒步线路",
-      "verified": false,
-      "precision": "anchor"
-    },
-    {
       "name": "九间棠大鱼民宿（东钱湖店）",
-      "lat": 29.79144,
-      "lng": 121.6379,
+      "lat": 29.7865,
+      "lng": 121.64583,
       "city": "宁波",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "也龙井（杭州春夏秋冬店）",
-      "lat": 30.25943,
-      "lng": 120.13043,
+      "lat": 30.22813,
+      "lng": 120.12034,
       "city": "杭州",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "乡遇·米多多农场咖啡",
@@ -3154,13 +3124,13 @@
     },
     {
       "name": "云曼温泉",
-      "lat": 30.0755,
-      "lng": 120.23461,
+      "lat": 30.16294,
+      "lng": 120.24517,
       "city": "杭州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "云杉坪",
@@ -3194,18 +3164,18 @@
     },
     {
       "name": "五一夜市（五一潮汐夜市）",
-      "lat": 22.78518,
-      "lng": 100.96763,
+      "lat": 22.78546,
+      "lng": 100.96876,
       "city": "思茅",
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "五只鸟咖啡馆",
-      "lat": 29.89943,
-      "lng": 121.83792,
+      "lat": 29.93933,
+      "lng": 121.71534,
       "city": "宁波",
       "province": "浙江",
       "category": "咖啡店",
@@ -3214,13 +3184,13 @@
     },
     {
       "name": "五大连池",
-      "lat": 48.75405,
-      "lng": 126.65479,
+      "lat": 48.75,
+      "lng": 126.167,
       "city": "五大连池",
       "province": "黑龙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "五棱郭塔 ｜ Goryokaku Tower",
@@ -3253,24 +3223,14 @@
       "precision": "poi"
     },
     {
-      "name": "亚庇五日游线路",
-      "lat": 5.97801,
-      "lng": 116.0729,
-      "city": "亚庇 | Kota Kinabalu",
-      "province": "沙巴州 | Sabah",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
-    },
-    {
       "name": "亚拉雪山",
-      "lat": 30.48238,
-      "lng": 101.48379,
+      "lat": 30.53886,
+      "lng": 101.59214,
       "city": "甘孜 · 道孚 / 康定塔公",
       "province": "四川",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "亚水·ONSEN",
@@ -3304,13 +3264,13 @@
     },
     {
       "name": "京唐汇私汤SPA会所",
-      "lat": 30.26444,
-      "lng": 120.18128,
+      "lat": 30.26568,
+      "lng": 120.18027,
       "city": "杭州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "京玺日料放题",
@@ -3324,23 +3284,23 @@
     },
     {
       "name": "亳州",
-      "lat": 33.84766,
-      "lng": 115.77864,
+      "lat": 33.8848,
+      "lng": 115.77314,
       "city": "亳州",
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "什寒村",
-      "lat": 19.03587,
-      "lng": 109.69,
+      "lat": 19.08054,
+      "lng": 109.64973,
       "city": "琼中",
       "province": "海南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "仁和饭店",
@@ -3374,13 +3334,13 @@
     },
     {
       "name": "今砚寿喜烧（宁波万象城店）",
-      "lat": 29.89841,
-      "lng": 121.55418,
+      "lat": 29.89803,
+      "lng": 121.55322,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "仓桥面结",
@@ -3404,23 +3364,23 @@
     },
     {
       "name": "仙居登云大健康温泉度假酒店",
-      "lat": 28.75081,
-      "lng": 120.60073,
+      "lat": 28.72277,
+      "lng": 120.61395,
       "city": "台州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "仙那度·重重山",
-      "lat": 29.2515,
-      "lng": 106.58316,
+      "lat": 29.18005,
+      "lng": 106.67407,
       "city": "重庆",
       "province": "重庆",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "代数学家之家（凤山水门）",
@@ -3440,7 +3400,7 @@
       "province": "伊斯坦布尔省 | Istanbul",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "伍子面馆",
@@ -3454,13 +3414,13 @@
     },
     {
       "name": "伏跗室永寿街历史文化街区",
-      "lat": 29.87805,
-      "lng": 121.54391,
+      "lat": 29.87828,
+      "lng": 121.54517,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "休宁",
@@ -3540,7 +3500,7 @@
       "province": "马安省 | Ma'an Governorate",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "佳家汤包",
@@ -3604,43 +3564,33 @@
     },
     {
       "name": "倒脱靴",
-      "lat": 29.99663,
-      "lng": 120.58094,
+      "lat": 29.37014,
+      "lng": 120.85266,
       "city": "绍兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "儋州",
-      "lat": 19.56726,
-      "lng": 109.40879,
+      "lat": 19.74066,
+      "lng": 109.35737,
       "city": "儋州",
       "province": "海南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
-    },
-    {
-      "name": "兄弟秘制烤牛肉",
-      "lat": 29.8725,
-      "lng": 121.5503,
-      "city": "宁波",
-      "province": "浙江",
-      "category": "餐厅",
-      "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "光头东烙馍村·水席洛阳菜（火车站店）",
-      "lat": 34.66026,
-      "lng": 112.42805,
+      "lat": 34.67461,
+      "lng": 112.43433,
       "city": "洛阳",
       "province": "河南",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "光陆大楼",
@@ -3660,17 +3610,7 @@
       "province": "德文郡 | Devon",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
-    },
-    {
-      "name": "党岭三湖连穿",
-      "lat": 31.05513,
-      "lng": 101.56076,
-      "city": "丹巴",
-      "province": "四川",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "八台子教堂",
@@ -3704,13 +3644,13 @@
     },
     {
       "name": "公盂村",
-      "lat": 28.77675,
-      "lng": 120.63397,
+      "lat": 28.6602,
+      "lng": 120.67374,
       "city": "台州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "六合沙茶火锅",
@@ -3761,16 +3701,6 @@
       "category": "餐厅",
       "verified": false,
       "precision": "poi"
-    },
-    {
-      "name": "关西广域 JR PASS 8 天 7 夜线路",
-      "lat": 34.70251,
-      "lng": 135.49618,
-      "city": "大阪 · 神户 · 纪伊胜浦 · 白滨 · 京都",
-      "province": "关西 | Kansai",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
     },
     {
       "name": "兴城古城",
@@ -3824,13 +3754,13 @@
     },
     {
       "name": "兴隆国家绿道",
-      "lat": 18.83607,
-      "lng": 110.29172,
+      "lat": 18.751,
+      "lng": 110.204,
       "city": "万宁",
       "province": "海南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "兴隆热带植物园",
@@ -3844,13 +3774,13 @@
     },
     {
       "name": "内蒙古鄂济纳",
-      "lat": 41.89868,
-      "lng": 101.03387,
+      "lat": 42.08117,
+      "lng": 101.11869,
       "city": "额济纳",
       "province": "内蒙古",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "农家大院（阳羡西路店）",
@@ -3864,13 +3794,13 @@
     },
     {
       "name": "冲绳县",
-      "lat": 26.21617,
-      "lng": 127.6819,
+      "lat": 26.217,
+      "lng": 127.7195,
       "city": "那霸 | Naha",
       "province": "冲绳县 | Okinawa",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "几木咖啡",
@@ -3894,13 +3824,13 @@
     },
     {
       "name": "凤凰山斑鱼馆",
-      "lat": 21.66967,
-      "lng": 108.47565,
+      "lat": 24.8386,
+      "lng": 110.84377,
       "city": "桂林 · 恭城",
       "province": "广西",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "凤岙村",
@@ -3924,13 +3854,13 @@
     },
     {
       "name": "凯里",
-      "lat": 26.64316,
-      "lng": 107.95468,
+      "lat": 26.5153,
+      "lng": 107.80304,
       "city": "黔东南",
       "province": "贵州",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "出山入市日咖夜酒",
@@ -3974,13 +3904,13 @@
     },
     {
       "name": "刘伯温故里",
-      "lat": 27.78748,
-      "lng": 120.0917,
+      "lat": 27.88416,
+      "lng": 119.9881,
       "city": "文成",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "初保村",
@@ -4004,23 +3934,23 @@
     },
     {
       "name": "前童古镇",
-      "lat": 29.28832,
-      "lng": 121.4297,
+      "lat": 29.22427,
+      "lng": 121.35034,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "前良麦镬老店",
-      "lat": 29.57439,
-      "lng": 120.93459,
+      "lat": 29.5572,
+      "lng": 120.94228,
       "city": "绍兴",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "前门铺里咖啡店",
@@ -4053,34 +3983,24 @@
       "precision": "poi"
     },
     {
-      "name": "勐腊两天一夜雨林线路",
-      "lat": 21.59695,
-      "lng": 101.58756,
-      "city": "勐腊",
-      "province": "云南",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
-    },
-    {
       "name": "北京",
-      "lat": 39.90253,
-      "lng": 116.42724,
+      "lat": 39.91725,
+      "lng": 116.39718,
       "city": "北京",
       "province": "北京",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "北京古城",
-      "lat": 39.90253,
-      "lng": 116.42724,
+      "lat": 39.8994,
+      "lng": 116.3979,
       "city": "北京",
       "province": "北京",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "北戴河",
@@ -4094,13 +4014,13 @@
     },
     {
       "name": "北海",
-      "lat": 21.67164,
-      "lng": 109.3774,
+      "lat": 21.40505,
+      "lng": 109.1507,
       "city": "北海",
       "province": "广西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "北海道神宫 ｜ Hokkaido Jingu",
@@ -4114,23 +4034,13 @@
     },
     {
       "name": "北溪村",
-      "lat": 29.8694,
-      "lng": 121.55412,
+      "lat": 29.7391,
+      "lng": 121.13719,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
-    },
-    {
-      "name": "北疆十天秋景环线",
-      "lat": 43.8256,
-      "lng": 87.6168,
-      "city": "乌鲁木齐 · 阿勒泰 · 克拉玛依 · 塔城 · 伊犁尼勒克",
-      "province": "新疆",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "北门菜市场",
@@ -4144,13 +4054,13 @@
     },
     {
       "name": "北黎村",
-      "lat": 19.09861,
-      "lng": 108.64335,
+      "lat": 19.14012,
+      "lng": 108.69084,
       "city": "东方",
       "province": "海南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "十二背后 · 双河洞",
@@ -4184,13 +4094,13 @@
     },
     {
       "name": "十方牧云小镇",
-      "lat": 29.77353,
-      "lng": 121.60059,
+      "lat": 29.77203,
+      "lng": 121.59663,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "十有六冒菜",
@@ -4204,43 +4114,43 @@
     },
     {
       "name": "十里四香",
-      "lat": 29.81716,
-      "lng": 121.54698,
+      "lat": 29.76494,
+      "lng": 121.69864,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "千丈幽谷",
-      "lat": 29.50044,
-      "lng": 120.90268,
+      "lat": 29.37915,
+      "lng": 120.80966,
       "city": "绍兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "千岛湖+杭州野生动物园",
-      "lat": 30.24656,
-      "lng": 120.20978,
+      "lat": 30.15337,
+      "lng": 119.9853,
       "city": "杭州",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "千岛湖",
-      "lat": 30.24656,
-      "lng": 120.20978,
+      "lat": 29.59447,
+      "lng": 119.0131,
       "city": "杭州",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "千岛湖云谷松涧民宿",
@@ -4314,13 +4224,13 @@
     },
     {
       "name": "半山伴水",
-      "lat": 29.87496,
-      "lng": 121.55076,
+      "lat": 29.76664,
+      "lng": 121.29987,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "半岛湖公园",
@@ -4344,13 +4254,13 @@
     },
     {
       "name": "半路咖啡 Halfway Coffee（旺角店）",
-      "lat": 22.34646,
-      "lng": 114.1907,
+      "lat": 22.28224,
+      "lng": 114.15461,
       "city": "香港 | Hong Kong",
       "province": "九龙 | Kowloon",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "半边山观堂酒店",
@@ -4384,23 +4294,23 @@
     },
     {
       "name": "华顶景区",
-      "lat": 29.144,
-      "lng": 121.00669,
+      "lat": 29.25764,
+      "lng": 121.09402,
       "city": "天台",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "南京古城",
-      "lat": 32.04123,
-      "lng": 118.78541,
+      "lat": 32.02011,
+      "lng": 118.78977,
       "city": "南京",
       "province": "江苏",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "南京园博园voco酒店",
@@ -4430,7 +4340,7 @@
       "province": "江苏",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "南京汤山温泉文化中心",
@@ -4451,16 +4361,6 @@
       "category": "酒店",
       "verified": false,
       "precision": "poi"
-    },
-    {
-      "name": "南京秋日赏秋三线路",
-      "lat": 32.0418,
-      "lng": 118.78407,
-      "city": "南京",
-      "province": "江苏",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
     },
     {
       "name": "南京紫清湖温泉度假酒店",
@@ -4504,13 +4404,13 @@
     },
     {
       "name": "南北湖",
-      "lat": 30.52515,
-      "lng": 120.9462,
+      "lat": 30.3733,
+      "lng": 120.84862,
       "city": "嘉兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "南塘老街",
@@ -4524,23 +4424,23 @@
     },
     {
       "name": "南宁",
-      "lat": 22.81301,
-      "lng": 108.32201,
+      "lat": 22.78325,
+      "lng": 108.39985,
       "city": "南宁",
       "province": "广西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "南宋御街",
-      "lat": 30.25441,
-      "lng": 119.77428,
+      "lat": 30.24182,
+      "lng": 120.17101,
       "city": "杭州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "南山竹海",
@@ -4564,23 +4464,23 @@
     },
     {
       "name": "南山自然营地",
-      "lat": 29.8633,
-      "lng": 121.44465,
+      "lat": 29.90783,
+      "lng": 121.37601,
       "city": "宁波",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "南昌",
-      "lat": 28.64412,
-      "lng": 116.03995,
+      "lat": 28.6815,
+      "lng": 115.88145,
       "city": "南昌",
       "province": "江西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "南泊山咖啡（大兜路店）",
@@ -4634,13 +4534,13 @@
     },
     {
       "name": "南迦巴瓦峰",
-      "lat": 29.54578,
-      "lng": 94.63924,
+      "lat": 29.61313,
+      "lng": 94.94186,
       "city": "林芝",
       "province": "西藏",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "南霆茶序",
@@ -4674,23 +4574,13 @@
     },
     {
       "name": "卡瓦红树林",
-      "lat": 5.97801,
-      "lng": 116.0729,
+      "lat": 6.3547,
+      "lng": 116.4314,
       "city": "亚庇 | Kota Kinabalu",
       "province": "沙巴州 | Sabah",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
-    },
-    {
-      "name": "卡线 · 室韦—黑山头边防公路",
-      "lat": 51.67323,
-      "lng": 120.78842,
-      "city": "额尔古纳",
-      "province": "内蒙古",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "卡那封 ｜ Caernarfon",
@@ -4714,23 +4604,13 @@
     },
     {
       "name": "印家坑村",
-      "lat": 29.62104,
-      "lng": 121.40533,
+      "lat": 29.61671,
+      "lng": 121.35312,
       "city": "奉化",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
-    },
-    {
-      "name": "印尼豪华火车头等舱",
-      "lat": -7.78924,
-      "lng": 110.36347,
-      "city": "日惹 — 泗水（线路）",
-      "province": "爪哇 | Java",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "厚塘庄园",
@@ -4774,13 +4654,13 @@
     },
     {
       "name": "双鸭山",
-      "lat": 46.52474,
-      "lng": 132.65263,
+      "lat": 46.66597,
+      "lng": 131.14537,
       "city": "双鸭山",
       "province": "黑龙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "双龙桥",
@@ -4824,13 +4704,13 @@
     },
     {
       "name": "古茗（华业街店）",
-      "lat": 29.46398,
-      "lng": 121.65491,
+      "lat": 29.90451,
+      "lng": 121.59822,
       "city": "宁波",
       "province": "浙江",
       "category": "咖啡店",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "古茗（宁波大学甬江校区店）",
@@ -4844,33 +4724,33 @@
     },
     {
       "name": "只想开家破店",
-      "lat": 29.81716,
-      "lng": 121.54698,
+      "lat": 29.84898,
+      "lng": 121.55344,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "可克达拉",
-      "lat": 43.94291,
-      "lng": 81.08255,
+      "lat": 43.92353,
+      "lng": 80.9806,
       "city": "伊犁",
       "province": "新疆",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "可可西里",
-      "lat": 36.7395,
-      "lng": 93.54371,
+      "lat": 36.40325,
+      "lng": 94.91631,
       "city": "格尔木",
       "province": "青海",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "可达蓝湖",
@@ -4884,13 +4764,13 @@
     },
     {
       "name": "台东",
-      "lat": 36.08199,
-      "lng": 120.34902,
+      "lat": 22.75194,
+      "lng": 121.14694,
       "city": "台东",
       "province": "台湾",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "台儿庄古城",
@@ -4910,37 +4790,17 @@
       "province": "台湾",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "台回山",
-      "lat": 29.23395,
-      "lng": 118.23026,
+      "lat": 29.27798,
+      "lng": 118.2125,
       "city": "开化",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
-    },
-    {
-      "name": "台州1号公路玉环段",
-      "lat": 28.13633,
-      "lng": 121.23181,
-      "city": "台州",
-      "province": "浙江",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
-    },
-    {
-      "name": "台州5天4晚自驾线",
-      "lat": 28.99712,
-      "lng": 120.00458,
-      "city": "天台 · 临海 · 仙居 · 温岭",
-      "province": "浙江",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "台州府城",
@@ -4994,13 +4854,13 @@
     },
     {
       "name": "合记羊肉烩面",
-      "lat": 34.75714,
-      "lng": 113.67336,
+      "lat": 34.75813,
+      "lng": 113.67503,
       "city": "郑州",
       "province": "河南",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "吉屋居酒屋",
@@ -5024,13 +4884,13 @@
     },
     {
       "name": "同心楼（绍兴解放北路店）",
-      "lat": 29.98069,
-      "lng": 120.61673,
+      "lat": 30.00098,
+      "lng": 120.5814,
       "city": "绍兴",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "同里古镇",
@@ -5064,13 +4924,13 @@
     },
     {
       "name": "后堡公园",
-      "lat": 29.49999,
-      "lng": 106.64623,
+      "lat": 29.53948,
+      "lng": 106.57057,
       "city": "重庆",
       "province": "重庆",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "后巷酒肆烧烤",
@@ -5104,13 +4964,13 @@
     },
     {
       "name": "吴山烤禽（吴山店）",
-      "lat": 30.25225,
-      "lng": 120.16512,
+      "lat": 30.25186,
+      "lng": 120.16524,
       "city": "杭州",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "呆呆岛",
@@ -5204,13 +5064,13 @@
     },
     {
       "name": "和鸽村",
-      "lat": 29.89218,
-      "lng": 121.80451,
+      "lat": 29.84673,
+      "lng": 121.83509,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "咏归川·九寨",
@@ -5264,13 +5124,13 @@
     },
     {
       "name": "咸阳古城",
-      "lat": 34.33536,
-      "lng": 108.72576,
+      "lat": 34.33445,
+      "lng": 108.72466,
       "city": "咸阳",
       "province": "陕西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "哈尔滨",
@@ -5284,23 +5144,23 @@
     },
     {
       "name": "唐味·创意私房菜（宜兴店）",
-      "lat": 31.35987,
-      "lng": 119.84507,
+      "lat": 31.3595,
+      "lng": 119.8442,
       "city": "无锡",
       "province": "江苏",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "唐布拉草原",
-      "lat": 43.91511,
-      "lng": 81.33025,
+      "lat": 43.72997,
+      "lng": 83.85819,
       "city": "伊犁",
       "province": "新疆",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "商丘古城",
@@ -5344,13 +5204,13 @@
     },
     {
       "name": "喜乐·再三杯·宁波小馆Bistro（米蘅坊店）",
-      "lat": 31.20642,
-      "lng": 121.54784,
+      "lat": 31.19977,
+      "lng": 121.53686,
       "city": "上海",
       "province": "上海",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "喜舟",
@@ -5374,13 +5234,13 @@
     },
     {
       "name": "嘉兴南湖",
-      "lat": 30.74517,
-      "lng": 120.75542,
+      "lat": 30.75361,
+      "lng": 120.75448,
       "city": "嘉兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "嘉兴博物馆",
@@ -5394,23 +5254,23 @@
     },
     {
       "name": "嘉兴开元森泊度假酒店",
-      "lat": 30.52515,
-      "lng": 120.9462,
+      "lat": 30.38885,
+      "lng": 120.86595,
       "city": "嘉兴",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "嘉兴清池温泉酒店",
-      "lat": 29.01076,
-      "lng": 119.12992,
+      "lat": 30.71777,
+      "lng": 120.59583,
       "city": "嘉兴",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "嘉善云澜湾泓璟四季酒店",
@@ -5464,53 +5324,33 @@
     },
     {
       "name": "四川稻城",
-      "lat": 29.03775,
-      "lng": 100.29687,
+      "lat": 28.7747,
+      "lng": 100.317,
       "city": "稻城",
       "province": "四川",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "四明山落日鸡煲",
-      "lat": 30.03311,
-      "lng": 120.86815,
+      "lat": 29.84291,
+      "lng": 121.08907,
       "city": "绍兴",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "四明山观景台",
-      "lat": 29.8694,
-      "lng": 121.55412,
+      "lat": 29.84503,
+      "lng": 121.10246,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
-    },
-    {
-      "name": "四明山道和驿六条徒步精品线",
-      "lat": 29.85084,
-      "lng": 121.55421,
-      "city": "宁波",
-      "province": "浙江",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
-    },
-    {
-      "name": "四明山银杏双村线",
-      "lat": 29.9012,
-      "lng": 121.84185,
-      "city": "宁波",
-      "province": "浙江",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "四明湖红杉林",
@@ -5534,13 +5374,13 @@
     },
     {
       "name": "回浦排档",
-      "lat": 28.65525,
-      "lng": 121.42082,
+      "lat": 28.84526,
+      "lng": 121.11689,
       "city": "台州",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "团山民居",
@@ -5551,16 +5391,6 @@
       "category": "旅游",
       "verified": false,
       "precision": "poi"
-    },
-    {
-      "name": "国内顶级秋色 · 追秋地图",
-      "lat": 43.82561,
-      "lng": 87.61675,
-      "city": "北疆 · 内蒙古 · 川西 · 南疆 · 滇西",
-      "province": "跨区域",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
     },
     {
       "name": "国清寺",
@@ -5600,7 +5430,7 @@
       "province": "冲绳县 | Okinawa",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "国际饭店蝴蝶酥",
@@ -5614,23 +5444,23 @@
     },
     {
       "name": "土城传奇",
-      "lat": 30.22058,
-      "lng": 121.25216,
+      "lat": 30.1777,
+      "lng": 121.25495,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "土菜王·景德土菜",
-      "lat": 29.29507,
-      "lng": 117.23221,
+      "lat": 29.26011,
+      "lng": 117.1579,
       "city": "景德镇",
       "province": "江西",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "圣徒小李饭店（冠春园路店）",
@@ -5734,23 +5564,23 @@
     },
     {
       "name": "境树·HGrove酒店（杨汛桥地铁站店）",
-      "lat": 30.13429,
-      "lng": 120.36107,
+      "lat": 30.13541,
+      "lng": 120.35191,
       "city": "绍兴",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "墨涧·野奢私汤山居（西湖景区店）",
-      "lat": 30.201,
-      "lng": 120.11728,
+      "lat": 30.21334,
+      "lng": 120.11789,
       "city": "杭州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "壶口瀑布",
@@ -5774,33 +5604,33 @@
     },
     {
       "name": "壹碗·咖啡文创店",
-      "lat": 27.461,
-      "lng": 120.30907,
+      "lat": 27.48947,
+      "lng": 120.26488,
       "city": "温州",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "夏塔",
-      "lat": 43.91511,
-      "lng": 81.33025,
+      "lat": 42.5977,
+      "lng": 80.66814,
       "city": "伊犁",
       "province": "新疆",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "夏家岭村",
-      "lat": 29.82133,
-      "lng": 121.12976,
+      "lat": 29.83757,
+      "lng": 121.11174,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "夏林头村",
@@ -5814,13 +5644,13 @@
     },
     {
       "name": "外婆坑村",
-      "lat": 29.36751,
-      "lng": 120.78272,
+      "lat": 29.3298,
+      "lng": 120.70931,
       "city": "绍兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "外滩",
@@ -5844,13 +5674,13 @@
     },
     {
       "name": "大兴安岭",
-      "lat": 52.34265,
-      "lng": 124.56941,
+      "lat": 53.49,
+      "lng": 122.355,
       "city": "大兴安岭",
       "province": "黑龙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "大叔咖啡（桐海村）",
@@ -5884,13 +5714,13 @@
     },
     {
       "name": "大坑沙",
-      "lat": 28.27874,
-      "lng": 121.606,
+      "lat": 28.32203,
+      "lng": 121.65084,
       "city": "台州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "大坳门茶水亭",
@@ -5924,13 +5754,13 @@
     },
     {
       "name": "大柴旦翡翠湖",
-      "lat": 37.08273,
-      "lng": 95.461,
+      "lat": 37.86618,
+      "lng": 95.26618,
       "city": "海西",
       "province": "青海",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "大树狗咖咖啡屋",
@@ -5944,13 +5774,13 @@
     },
     {
       "name": "大根之花温泉旅馆",
-      "lat": 38.11325,
-      "lng": 140.53776,
+      "lat": 38.13155,
+      "lng": 140.55556,
       "city": "藏王 · 远刈田温泉 | Zao · Togatta",
       "province": "宫城县 | Miyagi",
       "category": "住宿",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "大桥头粉角豆浆",
@@ -6004,13 +5834,13 @@
     },
     {
       "name": "大滝钟乳洞",
-      "lat": 35.74189,
-      "lng": 136.94735,
+      "lat": 35.73372,
+      "lng": 136.98011,
       "city": "郡上八幡 | Gujo Hachiman",
       "province": "岐阜县 | Gifu",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "大理古城",
@@ -6034,13 +5864,13 @@
     },
     {
       "name": "大自然餐厅",
-      "lat": 30.42656,
-      "lng": 119.61058,
+      "lat": 30.43926,
+      "lng": 119.61119,
       "city": "湖州",
       "province": "浙江",
       "category": "餐厅",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "大观篆新农贸市场",
@@ -6054,13 +5884,13 @@
     },
     {
       "name": "大觉山",
-      "lat": 27.49919,
-      "lng": 116.42018,
+      "lat": 27.6941,
+      "lng": 117.16496,
       "city": "抚州",
       "province": "江西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "大运河杭钢公园",
@@ -6144,13 +5974,13 @@
     },
     {
       "name": "大龙湫景区",
-      "lat": 28.11313,
-      "lng": 120.98507,
+      "lat": 28.35337,
+      "lng": 121.04922,
       "city": "乐清",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "天一阁·月湖",
@@ -6164,23 +5994,23 @@
     },
     {
       "name": "天主教堂外马路历史文化街区",
-      "lat": 29.88707,
-      "lng": 121.56655,
+      "lat": 29.87433,
+      "lng": 121.56042,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "天台山",
-      "lat": 29.13434,
-      "lng": 121.00837,
+      "lat": 29.17043,
+      "lng": 121.0475,
       "city": "天台",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "天台温泉山庄",
@@ -6193,24 +6023,14 @@
       "precision": "poi"
     },
     {
-      "name": "天台霞客古道环线",
-      "lat": 29.144,
-      "lng": 121.00669,
-      "city": "台州",
-      "province": "浙江",
-      "category": "徒步线路",
-      "verified": false,
-      "precision": "anchor"
-    },
-    {
       "name": "天后莆乡汇卤面",
-      "lat": 29.8682,
+      "lat": 29.86821,
       "lng": 121.55886,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "天姥山",
@@ -6244,13 +6064,13 @@
     },
     {
       "name": "天津",
-      "lat": 39.1368,
-      "lng": 117.20998,
+      "lat": 39.15442,
+      "lng": 117.18674,
       "city": "天津",
       "province": "天津",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "天目山下茶咖啡",
@@ -6264,13 +6084,13 @@
     },
     {
       "name": "天目山树华酒店·希尔顿格芮精选",
-      "lat": 30.18756,
-      "lng": 119.393,
+      "lat": 30.23538,
+      "lng": 119.45548,
       "city": "杭州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "天目湖",
@@ -6384,13 +6204,13 @@
     },
     {
       "name": "太行山",
-      "lat": 34.7348,
-      "lng": 101.61623,
+      "lat": 36.1762,
+      "lng": 113.74891,
       "city": "河南",
       "province": "河南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "夫子庙",
@@ -6404,13 +6224,13 @@
     },
     {
       "name": "头门岛",
-      "lat": 28.85887,
-      "lng": 121.14461,
+      "lat": 28.6857,
+      "lng": 121.78689,
       "city": "台州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "奇墅湖",
@@ -6424,13 +6244,13 @@
     },
     {
       "name": "奈良 ｜ Nara",
-      "lat": 34.67651,
-      "lng": 135.8188,
+      "lat": 34.68444,
+      "lng": 135.805,
       "city": "奈良 | Nara",
       "province": "奈良县 | Nara",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "奉化奇遇谷",
@@ -6494,13 +6314,13 @@
     },
     {
       "name": "姐妹辣子鸡（刘家湾菜市店）",
-      "lat": 27.66776,
-      "lng": 106.9415,
+      "lat": 27.68088,
+      "lng": 106.92826,
       "city": "遵义 · 红花岗",
       "province": "贵州",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "姑弄里 · 甲措 ｜ 咖啡庄园",
@@ -6534,13 +6354,13 @@
     },
     {
       "name": "威海",
-      "lat": 37.51316,
-      "lng": 122.12032,
+      "lat": 37.49374,
+      "lng": 122.14125,
       "city": "威海",
       "province": "山东",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "威皇醉鸡煲",
@@ -6614,13 +6434,13 @@
     },
     {
       "name": "子城遗址公园",
-      "lat": 30.77608,
-      "lng": 120.86686,
+      "lat": 30.76021,
+      "lng": 120.75293,
       "city": "嘉兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "孔岳冒菜",
@@ -6644,33 +6464,33 @@
     },
     {
       "name": "字丰村银杏兄弟",
-      "lat": 30.2461,
-      "lng": 121.37441,
+      "lat": 29.80434,
+      "lng": 121.18153,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "孙文纪念馆（移情阁）",
-      "lat": 34.64089,
-      "lng": 135.02866,
+      "lat": 34.63011,
+      "lng": 135.03436,
       "city": "神户 · 须磨（舞子）| Kobe · Maiko",
       "province": "兵库县 | Hyogo",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "孝闻街牛肉面小地图",
-      "lat": 29.87889,
-      "lng": 121.54514,
+      "lat": 29.87771,
+      "lng": 121.54582,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "季刻",
@@ -6734,13 +6554,13 @@
     },
     {
       "name": "宁波东钱湖山水君澜度假酒店",
-      "lat": 29.73921,
-      "lng": 121.67338,
+      "lat": 29.76923,
+      "lng": 121.69773,
       "city": "宁波",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "宁波九龙湖开元度假村",
@@ -6784,13 +6604,13 @@
     },
     {
       "name": "宁波时尚创意中心",
-      "lat": 29.85328,
-      "lng": 121.6063,
+      "lat": 29.86208,
+      "lng": 121.60873,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "宁波杭州湾万怡酒店",
@@ -6854,13 +6674,13 @@
     },
     {
       "name": "宁海拾贰忆温泉山居",
-      "lat": 29.41561,
-      "lng": 121.34859,
+      "lat": 29.38478,
+      "lng": 121.3289,
       "city": "宁波",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "它山堰",
@@ -6884,23 +6704,23 @@
     },
     {
       "name": "宇治 ｜ Uji",
-      "lat": 34.90007,
-      "lng": 135.78381,
+      "lat": 34.88944,
+      "lng": 135.8075,
       "city": "宇治 | Uji",
       "province": "京都府 | Kyoto",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "守口堡",
-      "lat": 40.25061,
-      "lng": 113.80295,
+      "lat": 40.42243,
+      "lng": 113.67897,
       "city": "大同",
       "province": "山西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "安吉梵雨洲云端度假酒店",
@@ -6914,33 +6734,23 @@
     },
     {
       "name": "安吉隐川居",
-      "lat": 30.45984,
-      "lng": 119.68357,
+      "lat": 30.41046,
+      "lng": 119.65523,
       "city": "湖州",
       "province": "浙江",
       "category": "酒店",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "安基村",
-      "lat": 29.89324,
-      "lng": 120.6321,
+      "lat": 29.86639,
+      "lng": 120.67347,
       "city": "绍兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
-    },
-    {
-      "name": "安山古道",
-      "lat": 29.37516,
-      "lng": 120.81976,
-      "city": "绍兴",
-      "province": "浙江",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "安徽一线天",
@@ -6950,6 +6760,16 @@
       "province": "安徽",
       "category": "旅游",
       "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "安昌古镇",
+      "lat": 30.13375,
+      "lng": 120.49658,
+      "city": "绍兴",
+      "province": "浙江",
+      "category": "旅游",
+      "verified": true,
       "precision": "poi"
     },
     {
@@ -6970,17 +6790,17 @@
       "province": "芭环礁 | Baa Atoll",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "安阳",
-      "lat": 35.99008,
-      "lng": 114.51542,
+      "lat": 36.1225,
+      "lng": 114.3186,
       "city": "安阳",
       "province": "河南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "安集海",
@@ -7034,33 +6854,23 @@
     },
     {
       "name": "宝珠潭",
-      "lat": 29.99663,
-      "lng": 120.58094,
+      "lat": 29.37207,
+      "lng": 120.85685,
       "city": "绍兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "客堂间·莫干山温泉主题民宿",
-      "lat": 30.54051,
-      "lng": 119.97707,
+      "lat": 30.58744,
+      "lng": 119.84152,
       "city": "湖州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
-    },
-    {
-      "name": "宣城 + 泾县",
-      "lat": 30.93928,
-      "lng": 118.75913,
-      "city": "宣城 / 泾县",
-      "province": "安徽",
-      "category": "旅游",
-      "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "宣城敬亭湖宾馆",
@@ -7114,23 +6924,23 @@
     },
     {
       "name": "宿记集·屿竹泳池私汤亲子度假美宿(莫干山店)",
-      "lat": 30.60647,
-      "lng": 119.86693,
+      "lat": 30.59936,
+      "lng": 119.9013,
       "city": "德清",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "宿野·诧寂草木间（富阳店）",
-      "lat": 30.06325,
-      "lng": 120.0929,
+      "lat": 30.02554,
+      "lng": 120.11638,
       "city": "杭州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "富浩饭店（解放南路店）",
@@ -7244,13 +7054,13 @@
     },
     {
       "name": "小昆村",
-      "lat": 29.45377,
-      "lng": 120.61452,
+      "lat": 29.50819,
+      "lng": 120.5481,
       "city": "绍兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "小板凳 Cafe Bench",
@@ -7264,8 +7074,8 @@
     },
     {
       "name": "小森林书店",
-      "lat": 31.21083,
-      "lng": 121.42789,
+      "lat": 31.21084,
+      "lng": 121.42792,
       "city": "上海",
       "province": "上海",
       "category": "旅游",
@@ -7294,13 +7104,13 @@
     },
     {
       "name": "小洱海",
-      "lat": 27.99312,
-      "lng": 120.6994,
+      "lat": 27.8807,
+      "lng": 121.14516,
       "city": "温州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "小镇故事私房菜",
@@ -7380,7 +7190,7 @@
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "尼布楚地方志博物馆 ｜ Nerchinsk Regional Museum of Local Lore",
@@ -7424,13 +7234,13 @@
     },
     {
       "name": "山尖日出观景处（天空之门）",
-      "lat": 27.99312,
-      "lng": 120.6994,
+      "lat": 27.8615,
+      "lng": 121.05492,
       "city": "温州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "山林农家",
@@ -7464,23 +7274,23 @@
     },
     {
       "name": "山畔农场",
-      "lat": 29.95962,
-      "lng": 121.34995,
+      "lat": 29.96648,
+      "lng": 121.32315,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "山胡椒小酌馆（转塘BAC店）",
-      "lat": 30.15931,
-      "lng": 120.07896,
+      "lat": 30.15082,
+      "lng": 120.07558,
       "city": "杭州",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "山药咖啡酒饮商行",
@@ -7554,13 +7364,13 @@
     },
     {
       "name": "岩浪·ROCK WAVE COFFEE",
-      "lat": 27.461,
-      "lng": 120.30907,
+      "lat": 27.51421,
+      "lng": 120.2943,
       "city": "温州",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "岩野咖啡",
@@ -7594,13 +7404,13 @@
     },
     {
       "name": "峙头角 · 长坑村",
-      "lat": 29.84804,
-      "lng": 122.0373,
+      "lat": 29.88872,
+      "lng": 122.13615,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "峨眉山",
@@ -7624,13 +7434,13 @@
     },
     {
       "name": "崇左",
-      "lat": 22.4882,
-      "lng": 107.33232,
+      "lat": 22.85315,
+      "lng": 106.72843,
       "city": "崇左",
       "province": "广西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "崇明·筱也BambuMist·私汤泳池民宿",
@@ -7654,23 +7464,23 @@
     },
     {
       "name": "崇明海上花岛玫瑰汤泉",
-      "lat": 31.62934,
-      "lng": 121.53812,
+      "lat": 31.71952,
+      "lng": 121.51041,
       "city": "上海",
       "province": "上海",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "崇武古城",
-      "lat": 25.03124,
-      "lng": 118.79657,
+      "lat": 24.8833,
+      "lng": 118.9167,
       "city": "惠安",
       "province": "福建",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "巍宝山",
@@ -7694,13 +7504,13 @@
     },
     {
       "name": "巴图鲁烤羊排",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.86668,
+      "lng": 121.56741,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "巴洛斯岛 ｜ Baros Maldives",
@@ -7710,7 +7520,7 @@
       "province": "卡夫环礁 | Kaafu Atoll",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "巴音布鲁克",
@@ -7731,16 +7541,6 @@
       "category": "旅游",
       "verified": false,
       "precision": "poi"
-    },
-    {
-      "name": "布蕾克 Café Break",
-      "lat": 31.22317,
-      "lng": 121.44584,
-      "city": "上海",
-      "province": "上海",
-      "category": "咖啡店",
-      "verified": false,
-      "precision": "anchor"
     },
     {
       "name": "布达拉宫",
@@ -7784,13 +7584,13 @@
     },
     {
       "name": "帕米尔高原",
-      "lat": 39.46687,
-      "lng": 75.99297,
+      "lat": 37.782,
+      "lng": 75.22394,
       "city": "喀什",
       "province": "新疆",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "常山雪沐温泉",
@@ -7814,13 +7614,13 @@
     },
     {
       "name": "平田村",
-      "lat": 28.50588,
-      "lng": 119.52177,
+      "lat": 28.52714,
+      "lng": 119.53741,
       "city": "丽水",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "平遥古城",
@@ -7844,13 +7644,13 @@
     },
     {
       "name": "广州",
-      "lat": 23.12617,
-      "lng": 113.26429,
+      "lat": 23.10641,
+      "lng": 113.32455,
       "city": "广州",
       "province": "广东",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "庆安会馆",
@@ -7914,13 +7714,13 @@
     },
     {
       "name": "库布里克书店（前滩太古里店）",
-      "lat": 31.15744,
-      "lng": 121.55152,
+      "lat": 31.15256,
+      "lng": 121.48235,
       "city": "浦东",
       "province": "上海",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "座·呷奔（狮子街店）",
@@ -7954,13 +7754,13 @@
     },
     {
       "name": "康沃尔 ｜ Cornwall",
-      "lat": 50.44152,
-      "lng": -5.01152,
+      "lat": 50.0657,
+      "lng": -5.7132,
       "city": "康沃尔 | Cornwall",
       "province": "康沃尔郡 | Cornwall",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "康莱德兰加利岛 ｜ Conrad Maldives Rangali Island",
@@ -7970,17 +7770,17 @@
       "province": "阿里夫达勒环礁 | Alif Dhaal Atoll",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "庾村",
-      "lat": 30.54051,
-      "lng": 119.97707,
+      "lat": 30.59521,
+      "lng": 119.9031,
       "city": "德清",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "延中广场公园",
@@ -7994,13 +7794,13 @@
     },
     {
       "name": "延平",
-      "lat": 26.6085,
-      "lng": 118.26169,
+      "lat": 26.62548,
+      "lng": 118.18938,
       "city": "南平",
       "province": "福建",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "建军面馆（江樾潮启小区店）",
@@ -8014,23 +7814,23 @@
     },
     {
       "name": "建德云漫松间温泉美宿",
-      "lat": 29.53727,
-      "lng": 119.57374,
+      "lat": 29.48838,
+      "lng": 119.65652,
       "city": "杭州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "建德漫珊瑚温泉度假酒店",
-      "lat": 29.47304,
-      "lng": 119.28003,
+      "lat": 29.53903,
+      "lng": 119.50111,
       "city": "杭州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "建水古城",
@@ -8073,34 +7873,24 @@
       "precision": "poi"
     },
     {
-      "name": "开化两天一晚山野线路",
-      "lat": 29.14781,
-      "lng": 118.42654,
-      "city": "开化",
-      "province": "浙江",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
-    },
-    {
       "name": "开封古城",
-      "lat": 34.60306,
-      "lng": 114.5029,
+      "lat": 34.78888,
+      "lng": 114.34673,
       "city": "开封",
       "province": "河南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "开平",
-      "lat": 22.3445,
-      "lng": 112.53942,
+      "lat": 22.35682,
+      "lng": 112.57231,
       "city": "开平",
       "province": "广东",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "开门涧山",
@@ -8184,23 +7974,23 @@
     },
     {
       "name": "彩虹桥早市",
-      "lat": 42.63684,
-      "lng": 124.29182,
+      "lat": 42.29306,
+      "lng": 123.84139,
       "city": "铁岭",
       "province": "辽宁",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "径山寺",
-      "lat": 30.37491,
-      "lng": 119.86522,
+      "lat": 30.37981,
+      "lng": 119.76498,
       "city": "杭州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "徐家汇书院",
@@ -8214,13 +8004,13 @@
     },
     {
       "name": "徐州",
-      "lat": 34.26516,
-      "lng": 117.20751,
+      "lat": 34.22613,
+      "lng": 117.16391,
       "city": "徐州",
       "province": "江苏",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "徐记海鲜",
@@ -8234,13 +8024,13 @@
     },
     {
       "name": "得胜堡",
-      "lat": 40.2774,
-      "lng": 113.10572,
+      "lat": 40.39423,
+      "lng": 113.24168,
       "city": "大同",
       "province": "山西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "御宿和庭酒店",
@@ -8274,13 +8064,13 @@
     },
     {
       "name": "微山古城",
-      "lat": 35.41207,
-      "lng": 116.59022,
+      "lat": 34.65953,
+      "lng": 117.23708,
       "city": "济宁",
       "province": "山东",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "德元兰州纯汤牛肉面",
@@ -8295,12 +8085,12 @@
     {
       "name": "德记巷-戴祠巷历史地段",
       "lat": 29.884,
-      "lng": 121.56206,
+      "lng": 121.5621,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "徽州古城",
@@ -8324,23 +8114,23 @@
     },
     {
       "name": "忆暹罗泰（1844）",
-      "lat": 29.8763,
-      "lng": 121.55344,
+      "lat": 29.87296,
+      "lng": 121.5558,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "忘本水果",
-      "lat": 30.28852,
-      "lng": 120.22886,
+      "lat": 30.27548,
+      "lng": 120.20543,
       "city": "杭州",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "忠爱坊",
@@ -8414,43 +8204,43 @@
     },
     {
       "name": "恩施",
-      "lat": 30.35013,
-      "lng": 109.51332,
+      "lat": 30.4338,
+      "lng": 109.1726,
       "city": "恩施",
       "province": "湖北",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "恭城三庙两馆",
-      "lat": 21.66967,
-      "lng": 108.47565,
+      "lat": 24.83185,
+      "lng": 110.82729,
       "city": "桂林 · 恭城",
       "province": "广西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "恭城林家埠",
-      "lat": 24.82923,
-      "lng": 110.85384,
+      "lat": 24.86543,
+      "lng": 110.8508,
       "city": "桂林 · 恭城",
       "province": "广西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "恭城红岩村",
-      "lat": 24.62594,
-      "lng": 111.18098,
+      "lat": 24.72971,
+      "lng": 110.86086,
       "city": "桂林 · 恭城",
       "province": "广西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "悠斋咖啡",
@@ -8494,23 +8284,23 @@
     },
     {
       "name": "悬岩村",
-      "lat": 29.8694,
-      "lng": 121.55412,
+      "lat": 29.75719,
+      "lng": 121.03525,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "悬空寺",
-      "lat": 39.64743,
-      "lng": 113.61806,
+      "lat": 39.66082,
+      "lng": 113.7154,
       "city": "大同",
       "province": "山西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "惠山古镇景区",
@@ -8524,13 +8314,13 @@
     },
     {
       "name": "惠州",
-      "lat": 23.11003,
-      "lng": 114.41767,
+      "lat": 23.09025,
+      "lng": 114.39445,
       "city": "惠州",
       "province": "广东",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "惠特比 ｜ Whitby",
@@ -8554,13 +8344,13 @@
     },
     {
       "name": "慈城古县城",
-      "lat": 29.88771,
-      "lng": 121.55587,
+      "lat": 29.98335,
+      "lng": 121.4507,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "慈溪古韵地锅鸡",
@@ -8594,23 +8384,23 @@
     },
     {
       "name": "成龙湖公园",
-      "lat": 24.77788,
-      "lng": 108.90499,
+      "lat": 24.77592,
+      "lng": 108.87592,
       "city": "河池 · 罗城",
       "province": "广西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "戚家山",
-      "lat": 29.89985,
-      "lng": 121.8447,
+      "lat": 29.94936,
+      "lng": 121.74211,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "戴家巷崖壁步道",
@@ -8624,13 +8414,13 @@
     },
     {
       "name": "托斯卡纳（象山）",
-      "lat": 29.6317,
-      "lng": 121.80599,
+      "lat": 29.46652,
+      "lng": 121.85509,
       "city": "象山",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "扬州何园",
@@ -8734,13 +8524,13 @@
     },
     {
       "name": "拈花湾温泉度假酒店",
-      "lat": 31.42004,
-      "lng": 120.07695,
+      "lat": 31.42289,
+      "lng": 120.0807,
       "city": "无锡",
       "province": "江苏",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "拉伊 ｜ Rye",
@@ -8754,13 +8544,13 @@
     },
     {
       "name": "拉萨",
-      "lat": 29.65152,
-      "lng": 91.11886,
+      "lat": 29.65447,
+      "lng": 91.11846,
       "city": "拉萨",
       "province": "西藏",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "拜伯里 ｜ Bibury",
@@ -8804,23 +8594,23 @@
     },
     {
       "name": "措普沟景区",
-      "lat": 29.8757,
-      "lng": 99.23453,
+      "lat": 30.34266,
+      "lng": 99.4479,
       "city": "巴塘",
       "province": "四川",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "揭阳",
-      "lat": 23.55077,
-      "lng": 116.37274,
+      "lat": 23.53493,
+      "lng": 116.35784,
       "city": "揭阳",
       "province": "广东",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "摩崖石刻",
@@ -8844,23 +8634,23 @@
     },
     {
       "name": "故山秋·乡会田园餐厅",
-      "lat": 23.62471,
-      "lng": 102.76859,
+      "lat": 23.62499,
+      "lng": 102.7682,
       "city": "红河",
       "province": "云南",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "故山秋（田野店）",
-      "lat": 23.62471,
-      "lng": 102.76859,
+      "lat": 23.62499,
+      "lng": 102.7682,
       "city": "红河",
       "province": "云南",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "敦煌楼",
@@ -8890,7 +8680,7 @@
       "province": "纽约州 | New York",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "斯托小镇 ｜ Stow-on-the-Wold",
@@ -8901,16 +8691,6 @@
       "category": "旅游",
       "verified": false,
       "precision": "area"
-    },
-    {
-      "name": "斯里兰卡经典六日游环线",
-      "lat": 6.93373,
-      "lng": 79.85008,
-      "city": "科伦坡 · 锡吉里耶 · 康提 · 美瑞莎 · 加勒 · 希卡杜瓦",
-      "province": "中部 · 南部沿海",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
     },
     {
       "name": "新塍古镇",
@@ -8924,33 +8704,13 @@
     },
     {
       "name": "新昌",
-      "lat": 29.99663,
-      "lng": 120.58094,
+      "lat": 29.50052,
+      "lng": 120.89914,
       "city": "绍兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
-    },
-    {
-      "name": "新昌下岩贝环线",
-      "lat": 29.50044,
-      "lng": 120.90268,
-      "city": "绍兴",
-      "province": "浙江",
-      "category": "徒步线路",
-      "verified": false,
-      "precision": "anchor"
-    },
-    {
-      "name": "新昌两日自驾线",
-      "lat": 29.61369,
-      "lng": 120.92121,
-      "city": "绍兴",
-      "province": "浙江",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "新昌大佛寺",
@@ -8964,23 +8724,23 @@
     },
     {
       "name": "新村串烧",
-      "lat": 30.71667,
-      "lng": 120.71224,
+      "lat": 30.75319,
+      "lng": 120.72478,
       "city": "嘉兴",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "新稳屯",
-      "lat": 24.77788,
-      "lng": 108.90499,
+      "lat": 24.8749,
+      "lng": 109.004,
       "city": "河池 · 罗城",
       "province": "广西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "新葡京饭店",
@@ -8994,13 +8754,13 @@
     },
     {
       "name": "新马路历史地段",
-      "lat": 29.884,
-      "lng": 121.56206,
+      "lat": 29.88702,
+      "lng": 121.55903,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "方中山胡辣汤（百丈路店）",
@@ -9014,23 +8774,23 @@
     },
     {
       "name": "方中山胡辣汤（顺河路总店）",
-      "lat": 34.76097,
-      "lng": 113.68223,
+      "lat": 34.76008,
+      "lng": 113.68246,
       "city": "郑州",
       "province": "河南",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "方家河头",
-      "lat": 30.10273,
-      "lng": 121.48212,
+      "lat": 30.07292,
+      "lng": 121.48694,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "方老大面馆",
@@ -9104,13 +8864,13 @@
     },
     {
       "name": "无锡灵山元一希尔顿逸林酒店",
-      "lat": 31.39178,
-      "lng": 120.0816,
+      "lat": 31.39409,
+      "lng": 120.08271,
       "city": "无锡",
       "province": "江苏",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "无锡阳山花间堂·桃花岛",
@@ -9214,23 +8974,23 @@
     },
     {
       "name": "既下山·涵石园",
-      "lat": 24.9679,
-      "lng": 102.67336,
+      "lat": 24.96572,
+      "lng": 102.6724,
       "city": "昆明",
       "province": "云南",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "既下山·重庆",
-      "lat": 29.54017,
-      "lng": 106.5597,
+      "lat": 29.55602,
+      "lng": 106.59476,
       "city": "重庆",
       "province": "重庆",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "既下山·雾里营地",
@@ -9244,23 +9004,23 @@
     },
     {
       "name": "既象·仁爱堂",
-      "lat": 29.55787,
-      "lng": 106.57925,
+      "lat": 29.55071,
+      "lng": 106.56638,
       "city": "重庆",
       "province": "重庆",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "日月潭",
-      "lat": 23.90235,
-      "lng": 120.69092,
+      "lat": 23.8645,
+      "lng": 120.91191,
       "city": "南投",
       "province": "台湾",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "日照",
@@ -9294,23 +9054,23 @@
     },
     {
       "name": "时思寺",
-      "lat": 28.46702,
-      "lng": 119.92283,
+      "lat": 27.80595,
+      "lng": 119.59251,
       "city": "丽水",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "旺角海鲜排档",
-      "lat": 29.75612,
-      "lng": 121.90987,
+      "lat": 29.32588,
+      "lng": 121.94158,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "昆明",
@@ -9324,23 +9084,23 @@
     },
     {
       "name": "昆明城市中心福朋喜来登酒店",
-      "lat": 25.03555,
-      "lng": 102.70928,
+      "lat": 25.03563,
+      "lng": 102.70929,
       "city": "昆明",
       "province": "云南",
       "category": "酒店",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "明月山",
-      "lat": 28.37705,
-      "lng": 115.02056,
+      "lat": 27.59,
+      "lng": 114.32,
       "city": "宜春",
       "province": "江西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "明月楼",
@@ -9404,8 +9164,8 @@
     },
     {
       "name": "星期天的电球引换所",
-      "lat": 31.21094,
-      "lng": 121.42791,
+      "lat": 31.21084,
+      "lng": 121.42792,
       "city": "上海",
       "province": "上海",
       "category": "餐厅",
@@ -9444,13 +9204,13 @@
     },
     {
       "name": "昭苏",
-      "lat": 43.91511,
-      "lng": 81.33025,
+      "lat": 43.157,
+      "lng": 81.126,
       "city": "伊犁",
       "province": "新疆",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "是啡(东钱湖店)",
@@ -9514,13 +9274,13 @@
     },
     {
       "name": "晓麟家奶茶",
-      "lat": 30.3084,
-      "lng": 120.17576,
+      "lat": 30.30624,
+      "lng": 120.16518,
       "city": "杭州",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "晨跑的杯子（文化广场店）",
@@ -9554,13 +9314,13 @@
     },
     {
       "name": "普陀山",
-      "lat": 29.98496,
-      "lng": 122.2072,
+      "lat": 29.97418,
+      "lng": 122.38069,
       "city": "舟山",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "景德镇",
@@ -9624,13 +9384,13 @@
     },
     {
       "name": "暮光里 CHIRPYBIRD（烧鸟小酒馆）",
-      "lat": 30.21532,
-      "lng": 120.28004,
+      "lat": 30.23726,
+      "lng": 120.24951,
       "city": "杭州",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "曦禾时年(莲桥第店)",
@@ -9644,13 +9404,13 @@
     },
     {
       "name": "更楼古道",
-      "lat": 29.99663,
-      "lng": 120.58094,
+      "lat": 29.40599,
+      "lng": 120.59589,
       "city": "绍兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "曼听公园",
@@ -9714,8 +9474,8 @@
     },
     {
       "name": "曼龙勒村",
-      "lat": 21.5159,
-      "lng": 101.58078,
+      "lat": 21.53369,
+      "lng": 101.59718,
       "city": "勐腊",
       "province": "云南",
       "category": "旅游",
@@ -9724,33 +9484,33 @@
     },
     {
       "name": "曼龙村",
-      "lat": 21.52839,
-      "lng": 101.58551,
+      "lat": 21.53268,
+      "lng": 101.58395,
       "city": "勐腊",
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "月亮与六便士（大兜路店）",
-      "lat": 30.30049,
-      "lng": 120.1441,
+      "lat": 30.29877,
+      "lng": 120.14589,
       "city": "杭州",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "月亮湖",
-      "lat": 29.62036,
-      "lng": 101.36995,
+      "lat": 29.32572,
+      "lng": 101.33123,
       "city": "康定",
       "province": "四川",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "月半星人咖啡馆",
@@ -9764,13 +9524,13 @@
     },
     {
       "name": "月华街景区",
-      "lat": 29.8061,
-      "lng": 118.03872,
+      "lat": 29.81432,
+      "lng": 118.04436,
       "city": "黄山",
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "月河历史街区",
@@ -9864,13 +9624,13 @@
     },
     {
       "name": "望月斋",
-      "lat": 30.70534,
-      "lng": 120.75343,
+      "lat": 30.77112,
+      "lng": 120.75086,
       "city": "嘉兴",
       "province": "浙江",
       "category": "甜品店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "望海楼",
@@ -9884,13 +9644,13 @@
     },
     {
       "name": "朝阳建康羊肉馆总店",
-      "lat": 34.61865,
-      "lng": 112.45397,
+      "lat": 34.7579,
+      "lng": 112.47146,
       "city": "洛阳",
       "province": "河南",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "朝阳楼",
@@ -9904,23 +9664,23 @@
     },
     {
       "name": "木丘 MOO CHILL",
-      "lat": 27.96626,
-      "lng": 120.61534,
+      "lat": 27.95189,
+      "lng": 120.6878,
       "city": "温州",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "木佐貫 ｜ Kisanuki",
-      "lat": 36.56163,
-      "lng": 136.65688,
+      "lat": 36.56639,
+      "lng": 136.67611,
       "city": "金泽 | Kanazawa",
       "province": "石川县 | Ishikawa",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "木可·千寻湖景度假民宿（普者黑店）",
@@ -9934,23 +9694,23 @@
     },
     {
       "name": "木可町·前溪自然农场",
-      "lat": 30.59778,
-      "lng": 119.8997,
+      "lat": 30.58481,
+      "lng": 119.83134,
       "city": "德清",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "木墨 MUMO 园博园展厅",
-      "lat": 27.96626,
-      "lng": 120.61534,
+      "lat": 27.98053,
+      "lng": 120.57103,
       "city": "温州",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "木夕大里·伙山",
@@ -10024,13 +9784,13 @@
     },
     {
       "name": "朱富贵（加州阳光开元店）",
-      "lat": 30.18111,
-      "lng": 120.26443,
+      "lat": 30.18274,
+      "lng": 120.25161,
       "city": "杭州",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "朱富贵（宁波海曙天街店）",
@@ -10074,43 +9834,43 @@
     },
     {
       "name": "杉道秘舟（港南村）",
-      "lat": 30.38023,
-      "lng": 120.04662,
+      "lat": 30.40973,
+      "lng": 120.02605,
       "city": "杭州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "李二口长城",
-      "lat": 40.42095,
-      "lng": 114.09092,
+      "lat": 40.53249,
+      "lng": 114.09997,
       "city": "大同",
       "province": "山西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "李姨牛肠酸（远东店）",
-      "lat": 24.39673,
-      "lng": 111.55105,
+      "lat": 24.41009,
+      "lng": 111.55458,
       "city": "贺州 · 八步",
       "province": "广西",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "李家坑村",
-      "lat": 29.81653,
-      "lng": 121.29968,
+      "lat": 29.78711,
+      "lng": 121.15955,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "杏林湾走鸟咖啡营地",
@@ -10124,13 +9884,13 @@
     },
     {
       "name": "束河0328客栈",
-      "lat": 26.92154,
-      "lng": 100.20635,
+      "lat": 26.92109,
+      "lng": 100.20593,
       "city": "丽江",
       "province": "云南",
       "category": "酒店",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "束河古镇",
@@ -10154,13 +9914,13 @@
     },
     {
       "name": "来回咖啡（广州）",
-      "lat": 23.12617,
-      "lng": 113.26429,
+      "lat": 23.10688,
+      "lng": 113.24604,
       "city": "广州",
       "province": "广东",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "杨姐·潮汕砂锅粥",
@@ -10184,13 +9944,13 @@
     },
     {
       "name": "杨家堂古村落",
-      "lat": 28.46702,
-      "lng": 119.92283,
+      "lat": 28.45962,
+      "lng": 119.54722,
       "city": "丽水",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "杨家面馆（石浦渔港古城店）",
@@ -10204,13 +9964,13 @@
     },
     {
       "name": "杨岙村",
-      "lat": 29.89218,
-      "lng": 121.80451,
+      "lat": 29.79486,
+      "lng": 121.82908,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "杨记喜洲破酥粑粑（北门菜市场店）",
@@ -10244,13 +10004,13 @@
     },
     {
       "name": "杭州",
-      "lat": 30.24656,
-      "lng": 120.20978,
+      "lat": 30.271,
+      "lng": 120.16332,
       "city": "杭州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "杭州临安星泉谷度假村",
@@ -10274,23 +10034,23 @@
     },
     {
       "name": "杭州千岛湖丽筠度假酒店",
-      "lat": 29.64685,
-      "lng": 119.04725,
+      "lat": 29.58666,
+      "lng": 119.09663,
       "city": "杭州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "杭州城西汤泉花间堂·见青山",
-      "lat": 30.44794,
-      "lng": 119.80783,
+      "lat": 30.48515,
+      "lng": 119.84563,
       "city": "杭州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "杭州建德雷迪森怿曼酒店",
@@ -10324,13 +10084,13 @@
     },
     {
       "name": "杭州曲院风荷",
-      "lat": 30.24656,
-      "lng": 120.20978,
+      "lat": 30.24929,
+      "lng": 120.13333,
       "city": "杭州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "杭州植物园",
@@ -10344,13 +10104,13 @@
     },
     {
       "name": "杭州水上巴士7号线·五柳巷秋日漫步线",
-      "lat": 30.24252,
-      "lng": 120.17695,
+      "lat": 30.24216,
+      "lng": 120.17661,
       "city": "杭州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "杭州湘湖逍遥庄园·香园",
@@ -10384,13 +10144,13 @@
     },
     {
       "name": "杭州西湖保俶塔",
-      "lat": 30.24656,
-      "lng": 120.20978,
+      "lat": 30.261,
+      "lng": 120.14809,
       "city": "杭州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "杭州青山湖",
@@ -10404,13 +10164,13 @@
     },
     {
       "name": "松兰山",
-      "lat": 29.8694,
-      "lng": 121.55412,
+      "lat": 29.42501,
+      "lng": 121.95029,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "松止公园",
@@ -10434,13 +10194,13 @@
     },
     {
       "name": "松澜止观悬崖民宿",
-      "lat": 29.57091,
-      "lng": 115.98065,
+      "lat": 29.5688,
+      "lng": 115.98911,
       "city": "九江",
       "province": "江西",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "松芽",
@@ -10454,13 +10214,13 @@
     },
     {
       "name": "松阳",
-      "lat": 28.46702,
-      "lng": 119.92283,
+      "lat": 28.44712,
+      "lng": 119.48591,
       "city": "丽水",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "松雾咖啡",
@@ -10540,7 +10300,7 @@
       "province": "卡夫环礁 | Kaafu Atoll",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "柏坑村",
@@ -10554,13 +10314,13 @@
     },
     {
       "name": "柑杯（鸡汤关东煮）",
-      "lat": 30.17773,
-      "lng": 120.18982,
+      "lat": 30.1968,
+      "lng": 120.20926,
       "city": "杭州",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "柒墨咖啡（玉环1号公路店）",
@@ -10604,13 +10364,13 @@
     },
     {
       "name": "柳州",
-      "lat": 23.55098,
-      "lng": 111.0198,
+      "lat": 24.31782,
+      "lng": 109.41574,
       "city": "柳州",
       "province": "广西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "柴柴哩",
@@ -10634,23 +10394,23 @@
     },
     {
       "name": "柿林村",
-      "lat": 29.82133,
-      "lng": 121.12976,
+      "lat": 29.79361,
+      "lng": 121.16053,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "树Tree Coffee",
-      "lat": 30.25734,
-      "lng": 119.95285,
+      "lat": 30.33384,
+      "lng": 119.93061,
       "city": "杭州",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "树屋咖啡",
@@ -10714,13 +10474,13 @@
     },
     {
       "name": "样样好（腾冲稀豆粉专门店）",
-      "lat": 30.26683,
-      "lng": 120.16745,
+      "lat": 30.26636,
+      "lng": 120.16583,
       "city": "杭州",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "根宫佛国",
@@ -10774,23 +10534,23 @@
     },
     {
       "name": "桂林",
-      "lat": 25.27516,
-      "lng": 110.29565,
+      "lat": 25.26757,
+      "lng": 110.29657,
       "city": "桂林",
       "province": "广西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "桐庐从栅汤泉度假酒店",
-      "lat": 29.79404,
-      "lng": 119.69251,
+      "lat": 29.93436,
+      "lng": 119.46738,
       "city": "杭州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "桐庐开元森泊度假酒店",
@@ -10804,13 +10564,13 @@
     },
     {
       "name": "桐庐未迟精品民宿",
-      "lat": 29.79996,
-      "lng": 119.62927,
+      "lat": 29.76179,
+      "lng": 119.57733,
       "city": "杭州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "桐海村",
@@ -10834,13 +10594,13 @@
     },
     {
       "name": "梅灵南路",
-      "lat": 30.36382,
-      "lng": 120.27491,
+      "lat": 30.18264,
+      "lng": 120.09102,
       "city": "杭州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "梅里泊度",
@@ -10884,13 +10644,13 @@
     },
     {
       "name": "棠岙村",
-      "lat": 29.91686,
-      "lng": 121.51543,
+      "lat": 29.62227,
+      "lng": 121.31043,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "森森不息 Cafe Farm",
@@ -10924,13 +10684,13 @@
     },
     {
       "name": "楼上楼景区",
-      "lat": 29.82889,
-      "lng": 118.01852,
+      "lat": 29.82014,
+      "lng": 118.04603,
       "city": "黄山",
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "楼凤楼·香港大排档",
@@ -10954,13 +10714,13 @@
     },
     {
       "name": "横山水库（奉化）",
-      "lat": 29.8694,
-      "lng": 121.55412,
+      "lat": 29.57602,
+      "lng": 121.36377,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "横店影视城",
@@ -10973,24 +10733,14 @@
       "precision": "poi"
     },
     {
-      "name": "横溪白岩山风车公路",
-      "lat": 30.1446,
-      "lng": 121.27082,
-      "city": "宁波",
-      "province": "浙江",
-      "category": "旅游",
-      "verified": true,
-      "precision": "anchor"
-    },
-    {
       "name": "欢乐海岸生态体育公园",
-      "lat": 29.82075,
-      "lng": 121.52284,
+      "lat": 29.82347,
+      "lng": 121.51831,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "止马岭森林公园",
@@ -11024,23 +10774,23 @@
     },
     {
       "name": "正定古城",
-      "lat": 38.04362,
-      "lng": 114.51484,
+      "lat": 38.14432,
+      "lng": 114.58255,
       "city": "石家庄",
       "province": "河北",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "武义清水湾沁温泉",
-      "lat": 28.88648,
-      "lng": 119.8247,
+      "lat": 28.83726,
+      "lng": 119.81499,
       "city": "金华",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "武义温泉黄龙饭店",
@@ -11124,13 +10874,13 @@
     },
     {
       "name": "武威古城",
-      "lat": 37.92807,
-      "lng": 102.63657,
+      "lat": 37.9242,
+      "lng": 102.6422,
       "city": "武威",
       "province": "甘肃",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "武康大楼",
@@ -11154,13 +10904,13 @@
     },
     {
       "name": "武汉",
-      "lat": 30.57647,
-      "lng": 114.29755,
+      "lat": 30.54417,
+      "lng": 114.3048,
       "city": "武汉",
       "province": "湖北",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "残波岬 ｜ Cape Zanpa",
@@ -11170,7 +10920,7 @@
       "province": "冲绳县 | Okinawa",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "殷湾村",
@@ -11204,13 +10954,13 @@
     },
     {
       "name": "毛岙村",
-      "lat": 29.97827,
-      "lng": 121.44966,
+      "lat": 30.01747,
+      "lng": 121.46867,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "毛纳村",
@@ -11273,24 +11023,14 @@
       "precision": "poi"
     },
     {
-      "name": "水牛背石狗洞小环线",
-      "lat": 29.50044,
-      "lng": 120.90268,
-      "city": "绍兴",
-      "province": "浙江",
-      "category": "徒步线路",
-      "verified": false,
-      "precision": "anchor"
-    },
-    {
       "name": "水裹·汤泉生活（新天地店）",
-      "lat": 30.31908,
-      "lng": 120.14145,
+      "lat": 30.32506,
+      "lng": 120.17922,
       "city": "杭州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "水门啊琴姐石花膏",
@@ -11324,13 +11064,13 @@
     },
     {
       "name": "永州",
-      "lat": 25.77828,
-      "lng": 111.70336,
+      "lat": 26.21767,
+      "lng": 111.60827,
       "city": "永州",
       "province": "湖南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "永市鲜牛肉火锅",
@@ -11354,13 +11094,13 @@
     },
     {
       "name": "汉中",
-      "lat": 33.16937,
-      "lng": 107.04962,
+      "lat": 33.21492,
+      "lng": 106.96371,
       "city": "汉中",
       "province": "陕西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "汐留温泉私汤屋（苏州西山风景区）",
@@ -11384,13 +11124,13 @@
     },
     {
       "name": "江厦街传统宁波菜",
-      "lat": 29.81716,
-      "lng": 121.54698,
+      "lat": 29.87263,
+      "lng": 121.59211,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "江墅铁路遗址公园",
@@ -11404,13 +11144,13 @@
     },
     {
       "name": "江心屿东塔",
-      "lat": 27.80443,
-      "lng": 120.57164,
+      "lat": 28.027,
+      "lng": 120.63725,
       "city": "温州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "江珊楠浇头面",
@@ -11434,13 +11174,13 @@
     },
     {
       "name": "江西小炒（钱湖北路）",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.83329,
+      "lng": 121.56818,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "江西饭店",
@@ -11464,13 +11204,13 @@
     },
     {
       "name": "汤巷公园",
-      "lat": 31.13313,
-      "lng": 121.63562,
+      "lat": 31.14308,
+      "lng": 121.60006,
       "city": "浦东",
       "province": "上海",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "汤连得·多喜温泉（闵行店）",
@@ -11494,13 +11234,13 @@
     },
     {
       "name": "沈家门",
-      "lat": 29.98496,
-      "lng": 122.2072,
+      "lat": 29.94222,
+      "lng": 122.29689,
       "city": "舟山",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "沈荡古镇",
@@ -11534,13 +11274,13 @@
     },
     {
       "name": "沙巴神山",
-      "lat": 5.97801,
-      "lng": 116.0729,
+      "lat": 6.075,
+      "lng": 116.55861,
       "city": "亚庇 | Kota Kinabalu",
       "province": "沙巴州 | Sabah",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "沪水焙煎室（淡水路店）",
@@ -11554,13 +11294,13 @@
     },
     {
       "name": "河下咖啡（彭公农场店）",
-      "lat": 30.36747,
-      "lng": 119.97553,
+      "lat": 30.40212,
+      "lng": 119.93401,
       "city": "杭州",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "河下咖啡（暖村店）",
@@ -11594,13 +11334,13 @@
     },
     {
       "name": "河头老街",
-      "lat": 39.42144,
-      "lng": 118.07741,
+      "lat": 39.56179,
+      "lng": 118.07541,
       "city": "唐山",
       "province": "河北",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "河姆渡遗址",
@@ -11664,13 +11404,13 @@
     },
     {
       "name": "法华汤包馆",
-      "lat": 31.12821,
-      "lng": 121.4515,
+      "lat": 31.20476,
+      "lng": 121.4258,
       "city": "上海",
       "province": "上海",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "波拉波拉努伊康莱德度假酒店（Conrad Bora Bora Nui）",
@@ -11704,23 +11444,13 @@
     },
     {
       "name": "泰州兴化千垛菜花",
-      "lat": 33.03644,
-      "lng": 119.81454,
+      "lat": 33.03103,
+      "lng": 119.82203,
       "city": "泰州",
       "province": "江苏",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
-    },
-    {
-      "name": "泰晤士河畔",
-      "lat": 29.8725,
-      "lng": 121.5503,
-      "city": "宁波",
-      "province": "浙江",
-      "category": "餐厅",
-      "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "泸沽湖",
@@ -11745,22 +11475,22 @@
     {
       "name": "洛张巴私汤温泉",
       "lat": 21.93238,
-      "lng": 100.73183,
+      "lng": 100.73208,
       "city": "景洪",
       "province": "云南",
       "category": "温泉",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "洛阳古城",
-      "lat": 34.61865,
-      "lng": 112.45397,
+      "lat": 34.6808,
+      "lng": 112.4715,
       "city": "洛阳",
       "province": "河南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "洞天府邸·双龙洞竹筏溯溪私汤度假酒店",
@@ -11794,13 +11524,13 @@
     },
     {
       "name": "洞穴酒咖",
-      "lat": 29.99663,
-      "lng": 120.58094,
+      "lat": 29.5334,
+      "lng": 120.57463,
       "city": "绍兴",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "洪塘夜市",
@@ -11854,13 +11584,13 @@
     },
     {
       "name": "济南",
-      "lat": 36.65243,
-      "lng": 117.11998,
+      "lat": 36.6611,
+      "lng": 117.01587,
       "city": "济南",
       "province": "山东",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "济南趵突泉",
@@ -11874,13 +11604,13 @@
     },
     {
       "name": "济源",
-      "lat": 35.09372,
-      "lng": 112.587,
+      "lat": 35.18278,
+      "lng": 112.28792,
       "city": "济源",
       "province": "河南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "济源小浪底",
@@ -11894,13 +11624,13 @@
     },
     {
       "name": "浏阳",
-      "lat": 28.14174,
-      "lng": 113.24413,
+      "lat": 28.41742,
+      "lng": 114.11718,
       "city": "长沙",
       "province": "湖南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "浒山西门大馒头",
@@ -11924,23 +11654,23 @@
     },
     {
       "name": "浙江安吉",
-      "lat": 30.89228,
-      "lng": 120.08998,
+      "lat": 30.44712,
+      "lng": 119.6543,
       "city": "湖州",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "浙西天池",
-      "lat": 30.24656,
-      "lng": 120.20978,
+      "lat": 30.29446,
+      "lng": 119.12067,
       "city": "杭州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "浪漫的季节·陶艺DIY（雕塑瓷厂店）",
@@ -11994,13 +11724,13 @@
     },
     {
       "name": "海宁大尖山",
-      "lat": 30.51176,
-      "lng": 120.68018,
+      "lat": 30.35271,
+      "lng": 120.75386,
       "city": "嘉兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "海川海鲜面馆（桥头胡）",
@@ -12024,13 +11754,13 @@
     },
     {
       "name": "涉县古城",
-      "lat": 36.611,
-      "lng": 114.49164,
+      "lat": 36.5695,
+      "lng": 113.6696,
       "city": "邯郸",
       "province": "河北",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "涵山道·云上料理（玉米楼店）",
@@ -12044,43 +11774,43 @@
     },
     {
       "name": "深溪村",
-      "lat": 29.86577,
-      "lng": 121.43725,
+      "lat": 29.89589,
+      "lng": 121.3868,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "清水湾第一湾泳滩",
-      "lat": 22.27913,
-      "lng": 114.16328,
+      "lat": 22.28831,
+      "lng": 114.29578,
       "city": "香港 | Hong Kong",
       "province": "新界 | New Territories",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "清水湾第二湾泳滩",
-      "lat": 22.34646,
-      "lng": 114.1907,
+      "lat": 22.28722,
+      "lng": 114.28778,
       "city": "香港 | Hong Kong",
       "province": "新界 | New Territories",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "清水湾郊野公园",
-      "lat": 22.29607,
-      "lng": 114.31077,
+      "lat": 22.29466,
+      "lng": 114.30597,
       "city": "香港 | Hong Kong",
       "province": "新界 | New Territories",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "清清冬瓜茶",
@@ -12094,13 +11824,13 @@
     },
     {
       "name": "清真·伊棋干锅鱼（海乐世界店）",
-      "lat": 24.9706,
+      "lat": 24.97058,
       "lng": 102.7419,
       "city": "昆明",
       "province": "云南",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "渐见咖啡",
@@ -12111,16 +11841,6 @@
       "category": "咖啡店",
       "verified": false,
       "precision": "poi"
-    },
-    {
-      "name": "渔介日料自助",
-      "lat": 29.8725,
-      "lng": 121.5503,
-      "city": "宁波",
-      "province": "浙江",
-      "category": "餐厅",
-      "verified": false,
-      "precision": "anchor"
     },
     {
       "name": "渔嫂家海鲜面馆",
@@ -12134,53 +11854,53 @@
     },
     {
       "name": "渔山列岛",
-      "lat": 29.20336,
-      "lng": 121.93113,
+      "lat": 28.8842,
+      "lng": 122.2681,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "温州",
-      "lat": 27.99312,
-      "lng": 120.6994,
+      "lat": 28.01232,
+      "lng": 120.65994,
       "city": "温州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "温州永嘉楠溪江鸿居温泉酒店",
-      "lat": 28.43175,
-      "lng": 120.91812,
+      "lat": 28.43409,
+      "lng": 120.95427,
       "city": "温州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "温州洞头（海岛环岛攻略）",
-      "lat": 27.83589,
-      "lng": 121.15696,
+      "lat": 27.83698,
+      "lng": 121.12915,
       "city": "温州",
       "province": "浙江",
       "category": "城市目的地",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "温州洞头｜两家人海岛周末计划（草稿）",
-      "lat": 27.99312,
-      "lng": 120.6994,
+      "lat": 27.84139,
+      "lng": 121.12695,
       "city": "温州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "游府西街",
@@ -12204,13 +11924,13 @@
     },
     {
       "name": "湖南凤凰",
-      "lat": 28.70875,
-      "lng": 109.81151,
+      "lat": 27.94887,
+      "lng": 109.60845,
       "city": "湘西",
       "province": "湖南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "湖州太湖天籁之梦温泉别墅酒店",
@@ -12224,23 +11944,23 @@
     },
     {
       "name": "湖州太湖月亮温泉度假酒店",
-      "lat": 30.97065,
-      "lng": 120.06747,
+      "lat": 30.95791,
+      "lng": 120.10802,
       "city": "湖州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "湖州泊心湾温泉度假酒店",
-      "lat": 30.77944,
-      "lng": 120.00909,
+      "lat": 30.75454,
+      "lng": 120.00496,
       "city": "湖州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "湘浦牛肉馆（品文府店）",
@@ -12254,13 +11974,13 @@
     },
     {
       "name": "湘湖",
-      "lat": 30.28136,
-      "lng": 120.10016,
+      "lat": 30.13327,
+      "lng": 120.20934,
       "city": "杭州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "湘番番（环球城店）",
@@ -12270,17 +11990,17 @@
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "湘西",
-      "lat": 28.70875,
-      "lng": 109.81151,
+      "lat": 27.949,
+      "lng": 109.604,
       "city": "湘西",
       "province": "湖南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "湛一咖啡",
@@ -12294,23 +12014,23 @@
     },
     {
       "name": "湛江",
-      "lat": 21.27132,
-      "lng": 110.35932,
+      "lat": 21.13877,
+      "lng": 110.28502,
       "city": "湛江",
       "province": "广东",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "源和堂蜜饯",
-      "lat": 24.91238,
-      "lng": 118.57903,
+      "lat": 24.9126,
+      "lng": 118.57969,
       "city": "泉州",
       "province": "福建",
       "category": "甜品店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "源记巷内牛肉馆",
@@ -12374,23 +12094,23 @@
     },
     {
       "name": "溪口—滕头",
-      "lat": 29.65531,
-      "lng": 121.40623,
+      "lat": 29.68594,
+      "lng": 121.25813,
       "city": "奉化",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "滆湖（西太湖）",
-      "lat": 31.68451,
-      "lng": 119.84524,
+      "lat": 31.68611,
+      "lng": 119.84574,
       "city": "常州",
       "province": "江苏",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "滕王阁",
@@ -12424,13 +12144,13 @@
     },
     {
       "name": "满洲里国门景区",
-      "lat": 49.59336,
-      "lng": 117.4547,
+      "lat": 49.63031,
+      "lng": 117.35432,
       "city": "满洲里",
       "province": "内蒙古",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "满溢糖水",
@@ -12444,23 +12164,23 @@
     },
     {
       "name": "满记甜品（西贡总店）",
-      "lat": 22.37646,
-      "lng": 114.27591,
+      "lat": 22.37876,
+      "lng": 114.27541,
       "city": "西贡",
       "province": "香港",
       "category": "甜品店",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "滦州古城",
-      "lat": 39.63093,
-      "lng": 118.18017,
+      "lat": 39.74262,
+      "lng": 118.75794,
       "city": "唐山",
       "province": "河北",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "漠河",
@@ -12494,13 +12214,13 @@
     },
     {
       "name": "漳州古城",
-      "lat": 24.2362,
-      "lng": 117.45749,
+      "lat": 24.50543,
+      "lng": 117.65371,
       "city": "漳州",
       "province": "福建",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "潇湘阁",
@@ -12524,13 +12244,13 @@
     },
     {
       "name": "潮味园",
-      "lat": 29.81716,
-      "lng": 121.54698,
+      "lat": 29.83839,
+      "lng": 121.59014,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "潮州古城",
@@ -12553,64 +12273,54 @@
       "precision": "poi"
     },
     {
-      "name": "潮汕三城一岛 5天4晚线路",
-      "lat": 23.35842,
-      "lng": 116.72244,
-      "city": "潮汕（汕头 · 南澳岛 · 潮州 · 揭阳）",
-      "province": "广东",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
-    },
-    {
       "name": "潮汕地区",
-      "lat": 23.53967,
-      "lng": 116.58717,
+      "lat": 23.6685,
+      "lng": 116.64593,
       "city": "潮汕",
       "province": "广东",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "潮汕阿生鲜牛记",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.86705,
+      "lng": 121.57662,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "澄海卤鹅",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.88868,
+      "lng": 121.56058,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "澳门",
-      "lat": 22.17576,
-      "lng": 113.55141,
+      "lat": 22.1975,
+      "lng": 113.5408,
       "city": "澳门",
       "province": "澳门",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "濑长岛 ｜ Senagajima",
-      "lat": 26.1763,
-      "lng": 127.64143,
+      "lat": 26.17465,
+      "lng": 127.64267,
       "city": "丰见城市 | Tomigusuku",
       "province": "冲绳县 | Okinawa",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "瀑布咖啡（五龙潭）",
@@ -12644,33 +12354,33 @@
     },
     {
       "name": "灵岩景区",
-      "lat": 28.11313,
-      "lng": 120.98507,
+      "lat": 28.3596,
+      "lng": 121.09149,
       "city": "乐清",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "灵峰景区",
-      "lat": 28.11313,
-      "lng": 120.98507,
+      "lat": 28.37642,
+      "lng": 121.11112,
       "city": "乐清",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "灵桥",
-      "lat": 30.04444,
-      "lng": 121.14934,
+      "lat": 29.86893,
+      "lng": 121.55542,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "灵谷寺",
@@ -12714,23 +12424,23 @@
     },
     {
       "name": "熊野那智大社 · 青岸渡寺 · 三重塔 · 那智瀑布",
-      "lat": 33.66909,
-      "lng": 135.89258,
+      "lat": 33.66861,
+      "lng": 135.89056,
       "city": "那智山 · 那智胜浦 | Nachisan · Nachikatsuura",
       "province": "和歌山县 | Wakayama",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "燕子山码头出海捕鱼",
-      "lat": 27.99312,
-      "lng": 120.6994,
+      "lat": 27.85636,
+      "lng": 121.16274,
       "city": "温州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "燕子洞",
@@ -12770,17 +12480,17 @@
       "province": "苏格兰 | Scotland",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "爱尊客连锁酒店（青岛东海一路店）",
-      "lat": 36.06411,
-      "lng": 120.37144,
+      "lat": 36.05908,
+      "lng": 120.36782,
       "city": "青岛",
       "province": "山东",
       "category": "酒店",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "牙生咖啡空间",
@@ -12834,23 +12544,23 @@
     },
     {
       "name": "牵牛岗",
-      "lat": 30.24656,
-      "lng": 120.20978,
+      "lat": 30.02629,
+      "lng": 119.00795,
       "city": "杭州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "特克斯",
-      "lat": 43.91511,
-      "lng": 81.33025,
+      "lat": 43.2137,
+      "lng": 81.8371,
       "city": "伊犁",
       "province": "新疆",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "独克宗古城",
@@ -12884,13 +12594,13 @@
     },
     {
       "name": "玉环双兴虎山温泉",
-      "lat": 28.1645,
-      "lng": 121.35067,
+      "lat": 28.15727,
+      "lng": 121.36231,
       "city": "台州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "玉英鸡蛋饼",
@@ -12944,13 +12654,13 @@
     },
     {
       "name": "王家兰大草原",
-      "lat": 29.33296,
-      "lng": 121.92642,
+      "lat": 29.33371,
+      "lng": 121.93213,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "玛瑙寺",
@@ -12964,13 +12674,13 @@
     },
     {
       "name": "珠穆朗玛峰",
-      "lat": 29.10246,
-      "lng": 86.87742,
+      "lat": 28.16479,
+      "lng": 86.84337,
       "city": "日喀则",
       "province": "西藏",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "班戈 ｜ Bangor",
@@ -13024,13 +12734,13 @@
     },
     {
       "name": "瑞岩寺",
-      "lat": 29.89985,
-      "lng": 121.8447,
+      "lat": 29.83002,
+      "lng": 121.87619,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "瑞梅小吃店",
@@ -13064,33 +12774,33 @@
     },
     {
       "name": "甘肃兰州",
-      "lat": 36.28553,
-      "lng": 103.63461,
+      "lat": 36.06947,
+      "lng": 103.8118,
       "city": "兰州",
       "province": "甘肃",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "甘肃敦煌",
-      "lat": 40.14161,
-      "lng": 94.66484,
+      "lat": 40.0374,
+      "lng": 94.8042,
       "city": "敦煌",
       "province": "甘肃",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "甘肃迭部",
-      "lat": 34.05419,
-      "lng": 103.22239,
+      "lat": 34.23,
+      "lng": 103.19,
       "city": "迭部",
       "province": "甘肃",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "生料王粉店",
@@ -13114,23 +12824,23 @@
     },
     {
       "name": "甬上京炙炭火烤肉",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.96793,
+      "lng": 121.59427,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "甬新河公园",
-      "lat": 29.86193,
-      "lng": 121.60285,
+      "lat": 29.86144,
+      "lng": 121.60541,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "甬江公园",
@@ -13150,7 +12860,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "甬间里·宁波味Bistro（上海首店）",
@@ -13174,23 +12884,23 @@
     },
     {
       "name": "田家小院·江景落日餐厅（欢乐海岸店）",
-      "lat": 29.82009,
-      "lng": 121.52367,
+      "lat": 29.8224,
+      "lng": 121.51823,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "甲燄 NANTEE（天一广场店）",
-      "lat": 29.87496,
-      "lng": 121.55076,
+      "lat": 29.86944,
+      "lng": 121.55422,
       "city": "宁波",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "甲米",
@@ -13204,23 +12914,13 @@
     },
     {
       "name": "畅园",
-      "lat": 29.90804,
-      "lng": 121.96652,
+      "lat": 29.89217,
+      "lng": 121.94987,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
-    },
-    {
-      "name": "畈头村古树赏秋环线（奉化）",
-      "lat": 29.62289,
-      "lng": 121.40887,
-      "city": "宁波",
-      "province": "浙江",
-      "category": "徒步线路",
-      "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "留下咖啡",
@@ -13234,13 +12934,13 @@
     },
     {
       "name": "白哈巴村",
-      "lat": 48.47582,
-      "lng": 86.70374,
+      "lat": 48.69205,
+      "lng": 86.79003,
       "city": "阿勒泰 · 哈巴河",
       "province": "新疆",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "白房子集合店",
@@ -13254,13 +12954,13 @@
     },
     {
       "name": "白查村",
-      "lat": 18.89484,
-      "lng": 108.97707,
+      "lat": 18.91745,
+      "lng": 108.92533,
       "city": "东方",
       "province": "海南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "白水冲瀑布",
@@ -13284,13 +12984,13 @@
     },
     {
       "name": "白溪鱼鳞堰（妙宏）",
-      "lat": 29.22878,
-      "lng": 121.34815,
+      "lat": 29.238,
+      "lng": 121.39282,
       "city": "宁海",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "白石喫茶所 茶•咖空间",
@@ -13310,7 +13010,7 @@
       "province": "和歌山县 | Wakayama",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "白色恋人公园 ｜ Shiroi Koibito Park",
@@ -13344,23 +13044,23 @@
     },
     {
       "name": "白银老城区",
-      "lat": 36.54492,
-      "lng": 104.17108,
+      "lat": 36.54667,
+      "lng": 104.17152,
       "city": "白银",
       "province": "甘肃",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "白银西北铜加工厂老厂区",
-      "lat": 36.54492,
-      "lng": 104.17108,
+      "lat": 36.58586,
+      "lng": 104.13223,
       "city": "白银",
       "province": "甘肃",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "白马雪山",
@@ -13390,17 +13090,17 @@
       "province": "伍斯特郡 | Worcestershire",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "百色",
-      "lat": 23.90245,
-      "lng": 106.61829,
+      "lat": 23.90271,
+      "lng": 106.63561,
       "city": "百色",
       "province": "广西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "皇家一英里 ｜ Royal Mile",
@@ -13423,16 +13123,6 @@
       "precision": "poi"
     },
     {
-      "name": "皖南 S218 赏秋自驾线",
-      "lat": 30.18765,
-      "lng": 118.07047,
-      "city": "黄山",
-      "province": "安徽",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
-    },
-    {
       "name": "皮皮岛",
       "lat": 7.73741,
       "lng": 98.77086,
@@ -13440,7 +13130,7 @@
       "province": "甲米府 | Krabi",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "盈田盈粥庄",
@@ -13460,27 +13150,27 @@
       "province": "江苏",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "盐官潮乐之城",
-      "lat": 30.45078,
-      "lng": 120.55544,
+      "lat": 30.40404,
+      "lng": 120.54327,
       "city": "嘉兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "盐帮十八渡",
-      "lat": 29.50044,
-      "lng": 120.90268,
+      "lat": 29.44217,
+      "lng": 121.10901,
       "city": "绍兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "盐烧小镇 ｜ Saltburn-by-the-Sea",
@@ -13494,13 +13184,13 @@
     },
     {
       "name": "盛荣牛料餐馆",
-      "lat": 22.60929,
-      "lng": 110.15302,
+      "lat": 22.62437,
+      "lng": 110.17293,
       "city": "玉林",
       "province": "广西",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "相思主题邮局",
@@ -13514,13 +13204,13 @@
     },
     {
       "name": "眠牛弄水库",
-      "lat": 29.99663,
-      "lng": 120.58094,
+      "lat": 29.61156,
+      "lng": 120.92141,
       "city": "绍兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "睡魔之家 WA-RASSE ｜ Nebuta Museum Wa-Rasse",
@@ -13560,7 +13250,7 @@
       "province": "冲绳县 | Okinawa",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "石屋洞",
@@ -13571,16 +13261,6 @@
       "category": "旅游",
       "verified": false,
       "precision": "poi"
-    },
-    {
-      "name": "石屋洞–虎跑赏桂徒步线",
-      "lat": 30.24656,
-      "lng": 120.20978,
-      "city": "杭州",
-      "province": "浙江",
-      "category": "徒步线路",
-      "verified": false,
-      "precision": "anchor"
     },
     {
       "name": "石屏古城",
@@ -13604,13 +13284,13 @@
     },
     {
       "name": "石梁飞瀑",
-      "lat": 29.144,
-      "lng": 121.00669,
+      "lat": 29.27339,
+      "lng": 121.06112,
       "city": "天台",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "石榴中古咖啡",
@@ -13650,17 +13330,17 @@
       "province": "香港",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "石碶迎春公园",
-      "lat": 29.82797,
-      "lng": 121.50535,
+      "lat": 29.82371,
+      "lng": 121.50884,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "石藤咖啡（师惠店）",
@@ -13674,43 +13354,43 @@
     },
     {
       "name": "石门坑村",
-      "lat": 29.99663,
-      "lng": 120.58094,
+      "lat": 29.36678,
+      "lng": 120.83739,
       "city": "绍兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "石门村",
-      "lat": 29.99367,
-      "lng": 121.24715,
+      "lat": 29.9478,
+      "lng": 121.19499,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "石门龙潭",
-      "lat": 29.99367,
-      "lng": 121.24715,
+      "lat": 29.94424,
+      "lng": 121.18782,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "磐安悬崖村",
-      "lat": 29.0491,
-      "lng": 120.68687,
+      "lat": 28.98377,
+      "lng": 120.71261,
       "city": "金华",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "礼雾·LeeMist",
@@ -13764,23 +13444,23 @@
     },
     {
       "name": "福州",
-      "lat": 26.0744,
-      "lng": 119.29661,
+      "lat": 26.082,
+      "lng": 119.29659,
       "city": "福州",
       "province": "福建",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "福建霞浦",
-      "lat": 26.82842,
-      "lng": 119.99005,
+      "lat": 26.87771,
+      "lng": 120.06487,
       "city": "霞浦",
       "province": "福建",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "福柠茶肆",
@@ -13794,13 +13474,13 @@
     },
     {
       "name": "福笙正宗琼海清补凉",
-      "lat": 18.42333,
-      "lng": 109.86056,
+      "lat": 18.42186,
+      "lng": 109.86111,
       "city": "陵水",
       "province": "海南",
       "category": "甜品店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "禾木村",
@@ -13863,16 +13543,6 @@
       "precision": "area"
     },
     {
-      "name": "穿山半岛风车公路",
-      "lat": 29.84804,
-      "lng": 122.0373,
-      "city": "宁波",
-      "province": "浙江",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
-    },
-    {
       "name": "穿岩十九峰",
       "lat": 29.37767,
       "lng": 120.80016,
@@ -13923,16 +13593,6 @@
       "precision": "poi"
     },
     {
-      "name": "竹镇秋日自驾线",
-      "lat": 32.555,
-      "lng": 118.62926,
-      "city": "南京",
-      "province": "江苏",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
-    },
-    {
       "name": "竹镇红枫大道",
       "lat": 32.55179,
       "lng": 118.64163,
@@ -13944,23 +13604,23 @@
     },
     {
       "name": "笑海相声会馆（亚运公园店）",
-      "lat": 30.30294,
-      "lng": 120.12043,
+      "lat": 30.31279,
+      "lng": 120.10353,
       "city": "杭州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "笑海相声会馆（大华书场店）",
-      "lat": 30.24897,
-      "lng": 120.16845,
+      "lat": 30.24828,
+      "lng": 120.16877,
       "city": "杭州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "第二碗面·海鲜面（涌金广场店）",
@@ -13974,33 +13634,33 @@
     },
     {
       "name": "第比利斯",
-      "lat": 41.71707,
-      "lng": 44.72138,
+      "lat": 41.69333,
+      "lng": 44.80167,
       "city": "第比利斯 | Tbilisi",
       "province": "第比利斯市 | Tbilisi",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "筋竹涧",
-      "lat": 28.29565,
-      "lng": 121.03597,
+      "lat": 28.3255,
+      "lng": 121.08889,
       "city": "温州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "簇屿（德信中心店）",
-      "lat": 30.28852,
-      "lng": 120.22886,
+      "lat": 30.29635,
+      "lng": 120.22176,
       "city": "杭州",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "米莱度岛 ｜ Milaidhoo Island Maldives",
@@ -14010,7 +13670,7 @@
       "province": "芭环礁 | Baa Atoll",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "粗盐咖啡",
@@ -14024,13 +13684,13 @@
     },
     {
       "name": "粤发糖水铺",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.83629,
+      "lng": 121.56189,
       "city": "宁波",
       "province": "浙江",
       "category": "甜品店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "糖纸甜品（万达店）",
@@ -14044,13 +13704,13 @@
     },
     {
       "name": "系满鱼市场 ｜ Itoman Fish Market",
-      "lat": 26.12342,
-      "lng": 127.66605,
+      "lat": 26.1128,
+      "lng": 127.6607,
       "city": "系满市 | Itoman",
       "province": "冲绳县 | Okinawa",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "索尼娃芙西 ｜ Soneva Fushi",
@@ -14060,7 +13720,7 @@
       "province": "芭环礁 | Baa Atoll",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "索尼娃贾尼 ｜ Soneva Jani",
@@ -14070,7 +13730,7 @@
       "province": "努努环礁 | Noonu Atoll",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "紫陶街",
@@ -14144,13 +13804,13 @@
     },
     {
       "name": "绍兴兰亭",
-      "lat": 29.99663,
-      "lng": 120.58094,
+      "lat": 29.92527,
+      "lng": 120.50133,
       "city": "绍兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "绍兴古城",
@@ -14164,13 +13824,13 @@
     },
     {
       "name": "绍兴古村落",
-      "lat": 29.99663,
-      "lng": 120.58094,
+      "lat": 29.56949,
+      "lng": 120.45096,
       "city": "绍兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "绍兴贡帝·托斯卡纳城堡温泉度假酒店",
@@ -14181,16 +13841,6 @@
       "category": "酒店",
       "verified": false,
       "precision": "poi"
-    },
-    {
-      "name": "绛县古建自驾（晋南国保）",
-      "lat": 35.21161,
-      "lng": 111.1175,
-      "city": "运城",
-      "province": "山西",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
     },
     {
       "name": "绝美嘉海鲜馄饨（杭州总店）",
@@ -14284,13 +13934,13 @@
     },
     {
       "name": "罗城天门山",
-      "lat": 24.77788,
-      "lng": 108.90499,
+      "lat": 24.83351,
+      "lng": 108.54705,
       "city": "河池 · 罗城",
       "province": "广西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "罗斯福岛 ｜ Roosevelt Island",
@@ -14310,7 +13960,7 @@
       "province": "纽约州 | New York",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "罗汉寺",
@@ -14324,13 +13974,13 @@
     },
     {
       "name": "罗驿村",
-      "lat": 19.93202,
-      "lng": 110.11764,
+      "lat": 19.89581,
+      "lng": 110.11911,
       "city": "澄迈",
       "province": "海南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "羊卓雍错",
@@ -14344,23 +13994,23 @@
     },
     {
       "name": "美人鱼岛",
-      "lat": 5.97801,
-      "lng": 116.0729,
+      "lat": 6.7083,
+      "lng": 116.3458,
       "city": "亚庇 | Kota Kinabalu",
       "province": "沙巴州 | Sabah",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "美国村 ｜ American Village",
-      "lat": 26.31815,
-      "lng": 127.76068,
+      "lat": 26.31618,
+      "lng": 127.75667,
       "city": "北谷町 | Chatan",
       "province": "冲绳县 | Okinawa",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "美宴摩登餐厅（槐树路店）",
@@ -14374,13 +14024,13 @@
     },
     {
       "name": "美榔村",
-      "lat": 19.73888,
-      "lng": 110.01713,
+      "lat": 19.95762,
+      "lng": 110.08581,
       "city": "澄迈",
       "province": "海南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "群众牛肉小点",
@@ -14494,13 +14144,13 @@
     },
     {
       "name": "老车站咖啡",
-      "lat": 30.54051,
-      "lng": 119.97707,
+      "lat": 30.59866,
+      "lng": 119.8968,
       "city": "德清",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "老辈烧烤（北宸府店）",
@@ -14604,13 +14254,13 @@
     },
     {
       "name": "自然共鸣·Résonance",
-      "lat": 30.25734,
-      "lng": 119.95285,
+      "lat": 30.28198,
+      "lng": 119.85712,
       "city": "杭州",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "自由灯塔",
@@ -14624,13 +14274,13 @@
     },
     {
       "name": "臺客熊燒鳥（庆谐路店）",
-      "lat": 30.2263,
-      "lng": 120.19766,
+      "lat": 30.25831,
+      "lng": 120.22123,
       "city": "杭州",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "舒蔡记",
@@ -14644,13 +14294,13 @@
     },
     {
       "name": "良渚古城遗址公园",
-      "lat": 30.27373,
-      "lng": 119.97927,
+      "lat": 30.38955,
+      "lng": 119.991,
       "city": "杭州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "艾摩尔·矿谷瀑布庄园",
@@ -14684,23 +14334,23 @@
     },
     {
       "name": "芙蓉江风景区",
-      "lat": 29.32564,
-      "lng": 107.7597,
+      "lat": 29.22623,
+      "lng": 107.90787,
       "city": "重庆",
       "province": "重庆",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "芝士公园",
-      "lat": 29.86409,
-      "lng": 121.55765,
+      "lat": 29.86484,
+      "lng": 121.55804,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "芥子园",
@@ -14724,13 +14374,13 @@
     },
     {
       "name": "芦浦村",
-      "lat": 29.68893,
-      "lng": 121.77828,
+      "lat": 29.63982,
+      "lng": 121.74833,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "花岗渔村",
@@ -14744,13 +14394,13 @@
     },
     {
       "name": "花岙岛",
-      "lat": 29.12039,
-      "lng": 121.85927,
+      "lat": 29.06277,
+      "lng": 121.82037,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "花筑·象山汐上宿海景别墅",
@@ -14794,33 +14444,13 @@
     },
     {
       "name": "苍南",
-      "lat": 27.99312,
-      "lng": 120.6994,
+      "lat": 27.52767,
+      "lng": 120.41332,
       "city": "温州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
-    },
-    {
-      "name": "苍南168黄金海岸线",
-      "lat": 27.2282,
-      "lng": 120.46058,
-      "city": "温州",
-      "province": "浙江",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
-    },
-    {
-      "name": "苏东坡杭州一日徒步",
-      "lat": 30.24656,
-      "lng": 120.20978,
-      "city": "杭州",
-      "province": "浙江",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "苏五羊肉汤",
@@ -14890,7 +14520,7 @@
       "province": "江苏",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "苏州湾华邑温泉度假酒店",
@@ -14964,13 +14594,13 @@
     },
     {
       "name": "茂新村",
-      "lat": 29.8694,
-      "lng": 121.55412,
+      "lat": 29.81955,
+      "lng": 121.39853,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "茅山",
@@ -15004,13 +14634,13 @@
     },
     {
       "name": "茅镬古树公园",
-      "lat": 29.81653,
-      "lng": 121.29968,
+      "lat": 29.78999,
+      "lng": 121.19151,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "茉秋mojo bakery",
@@ -15064,23 +14694,23 @@
     },
     {
       "name": "草塘月舍·溪山私汤Villa温泉山墅",
-      "lat": 30.34145,
-      "lng": 119.44541,
+      "lat": 30.19851,
+      "lng": 119.45438,
       "city": "杭州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "荣山寮村",
-      "lat": 20.00739,
-      "lng": 110.29356,
+      "lat": 20.02255,
+      "lng": 110.14812,
       "city": "海口",
       "province": "海南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "荷里路德宫 ｜ Palace of Holyroodhouse",
@@ -15104,23 +14734,23 @@
     },
     {
       "name": "莫干山慕色",
-      "lat": 30.54051,
-      "lng": 119.97707,
+      "lat": 30.60271,
+      "lng": 119.83285,
       "city": "湖州",
       "province": "浙江",
       "category": "酒店",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "莫干山江南瑶坞竹想度假酒店",
-      "lat": 30.54051,
-      "lng": 119.97707,
+      "lat": 30.60086,
+      "lng": 119.81534,
       "city": "湖州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "莫干山洞标本馆",
@@ -15194,13 +14824,13 @@
     },
     {
       "name": "莲桥街历史地段",
-      "lat": 29.87496,
-      "lng": 121.55076,
+      "lat": 29.86277,
+      "lng": 121.55129,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "莲花香象山海鲜面馆（长寿南路店）",
@@ -15214,13 +14844,13 @@
     },
     {
       "name": "萧记三鲜烩面",
-      "lat": 34.74607,
-      "lng": 113.62536,
+      "lat": 34.74739,
+      "lng": 113.6965,
       "city": "郑州",
       "province": "河南",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "葛仙村（含花溪水街·千灯会）",
@@ -15244,13 +14874,13 @@
     },
     {
       "name": "蒙自小黄牛米线（玉洱路店）",
-      "lat": 25.69835,
-      "lng": 100.16744,
+      "lat": 25.69808,
+      "lng": 100.17117,
       "city": "大理",
       "province": "云南",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "蒲台岛",
@@ -15260,7 +14890,7 @@
       "province": "香港",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "蓝月谷",
@@ -15294,13 +14924,13 @@
     },
     {
       "name": "蓟县古城",
-      "lat": 39.99506,
-      "lng": 117.36923,
+      "lat": 40.04503,
+      "lng": 117.40652,
       "city": "蓟州",
       "province": "天津",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "薄野 ｜ Susukino",
@@ -15404,13 +15034,13 @@
     },
     {
       "name": "蚝村长（洱海门夜市店）",
-      "lat": 25.69529,
-      "lng": 100.17406,
+      "lat": 25.69737,
+      "lng": 100.17335,
       "city": "大理",
       "province": "云南",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "蚝泽烧烤",
@@ -15474,23 +15104,23 @@
     },
     {
       "name": "蜀韵冒菜（西斗门店）",
-      "lat": 30.29017,
-      "lng": 120.11452,
+      "lat": 30.28984,
+      "lng": 120.11025,
       "city": "杭州",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "蜃蛟村",
-      "lat": 29.83563,
-      "lng": 121.43528,
+      "lat": 29.81857,
+      "lng": 121.40733,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "蝶+咖啡",
@@ -15564,13 +15194,13 @@
     },
     {
       "name": "裘岙村",
-      "lat": 29.99367,
-      "lng": 121.24715,
+      "lat": 29.89592,
+      "lng": 121.2195,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "裸心泊",
@@ -15594,23 +15224,23 @@
     },
     {
       "name": "西产村",
-      "lat": 28.89767,
-      "lng": 120.405,
+      "lat": 28.86315,
+      "lng": 120.48223,
       "city": "金华",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "西北楼牛肉面",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.86718,
+      "lng": 121.61546,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "西卡雷特公园｜Xcaret Park",
@@ -15743,16 +15373,6 @@
       "precision": "poi"
     },
     {
-      "name": "西格陵兰·迪斯科湾邮轮航次（海洋信天翁号）",
-      "lat": 69.2197,
-      "lng": -51.0986,
-      "city": "西格陵兰",
-      "province": "格陵兰 | Greenland",
-      "category": "旅游",
-      "verified": false,
-      "precision": "anchor"
-    },
-    {
       "name": "西江千户苗寨",
       "lat": 26.49456,
       "lng": 108.17312,
@@ -15804,13 +15424,13 @@
     },
     {
       "name": "西溪芯酒店",
-      "lat": 30.25943,
-      "lng": 120.13043,
+      "lat": 30.26638,
+      "lng": 120.08831,
       "city": "杭州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "西白菜园",
@@ -15824,43 +15444,43 @@
     },
     {
       "name": "西藏墨脱",
-      "lat": 29.39926,
-      "lng": 95.45282,
+      "lat": 29.3258,
+      "lng": 95.33443,
       "city": "墨脱",
       "province": "西藏",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "西藏林芝",
-      "lat": 29.54578,
-      "lng": 94.63924,
+      "lat": 29.612,
+      "lng": 94.936,
       "city": "林芝",
       "province": "西藏",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "西街南大路历史文化街区",
-      "lat": 29.65531,
-      "lng": 121.40623,
+      "lat": 29.65636,
+      "lng": 121.42371,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "西西里·漫·180°山景私汤民宿",
-      "lat": 30.51984,
-      "lng": 119.73089,
+      "lat": 30.4964,
+      "lng": 119.75221,
       "city": "杭州",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "西递古村落",
@@ -15904,53 +15524,53 @@
     },
     {
       "name": "许家山村",
-      "lat": 29.31498,
-      "lng": 121.57278,
+      "lat": 29.31716,
+      "lng": 121.53616,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "识名园 ｜ Shikina-en",
-      "lat": 26.21223,
-      "lng": 127.67915,
+      "lat": 26.20411,
+      "lng": 127.71572,
       "city": "那霸 | Naha",
       "province": "冲绳县 | Okinawa",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "诗莉莉隐世·北山三十六院溪Villa温泉度假村",
-      "lat": 29.14598,
-      "lng": 119.69878,
+      "lat": 29.20644,
+      "lng": 119.70861,
       "city": "金华",
       "province": "浙江",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "诸暨",
-      "lat": 29.99663,
-      "lng": 120.58094,
+      "lat": 29.7014,
+      "lng": 120.23848,
       "city": "绍兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "诸暨五泄风景区",
-      "lat": 29.68562,
-      "lng": 120.08977,
+      "lat": 29.70465,
+      "lng": 120.05093,
       "city": "绍兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "诹访湖 ｜ Lake Suwa",
@@ -15960,7 +15580,7 @@
       "province": "长野县 | Nagano",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "谭猫殿",
@@ -15994,13 +15614,13 @@
     },
     {
       "name": "豆山山咖啡 ｜ 莫干山店",
-      "lat": 30.54051,
-      "lng": 119.97707,
+      "lat": 30.59856,
+      "lng": 119.90028,
       "city": "德清",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "豆浆 BEANSPRESSO",
@@ -16024,13 +15644,13 @@
     },
     {
       "name": "象山1号公路",
-      "lat": 29.8694,
-      "lng": 121.55412,
+      "lat": 29.54284,
+      "lng": 121.98358,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "象山老头包子铺",
@@ -16054,13 +15674,13 @@
     },
     {
       "name": "象牙山旅游景区",
-      "lat": 42.39999,
-      "lng": 124.17078,
+      "lat": 42.38615,
+      "lng": 124.20895,
       "city": "铁岭",
       "province": "辽宁",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "贝玛谷·藏式咖啡买手店",
@@ -16074,13 +15694,13 @@
     },
     {
       "name": "贵人阁",
-      "lat": 30.25943,
-      "lng": 120.13043,
+      "lat": 30.2111,
+      "lng": 120.12575,
       "city": "杭州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "贵州正宗黄牛肉馆（丽庄路店）",
@@ -16104,23 +15724,23 @@
     },
     {
       "name": "贵州遵义",
-      "lat": 27.68628,
-      "lng": 106.91912,
+      "lat": 27.68841,
+      "lng": 106.92072,
       "city": "遵义",
       "province": "贵州",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "费式咖啡(科技路店)",
-      "lat": 30.17294,
-      "lng": 121.26262,
+      "lat": 30.20258,
+      "lng": 121.26501,
       "city": "宁波",
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "费特斯营地（东钱湖店）",
@@ -16154,23 +15774,23 @@
     },
     {
       "name": "赣粉阁（五号线太合中心店）",
-      "lat": 30.30282,
-      "lng": 120.11242,
+      "lat": 30.30193,
+      "lng": 120.11148,
       "city": "杭州",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "赤坑村",
-      "lat": 29.50044,
-      "lng": 120.90268,
+      "lat": 29.42303,
+      "lng": 121.06397,
       "city": "绍兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "赤城山",
@@ -16184,23 +15804,23 @@
     },
     {
       "name": "赤壁",
-      "lat": 29.84129,
-      "lng": 114.32234,
+      "lat": 29.87878,
+      "lng": 113.63075,
       "city": "咸宁",
       "province": "湖北",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "赤岭渔村",
-      "lat": 18.42333,
-      "lng": 109.86056,
+      "lat": 18.38588,
+      "lng": 109.8221,
       "city": "陵水",
       "province": "海南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "赤玉焙煎所",
@@ -16214,13 +15834,13 @@
     },
     {
       "name": "走马塘村",
-      "lat": 29.77101,
-      "lng": 121.53047,
+      "lat": 29.719,
+      "lng": 121.48527,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "走马岗",
@@ -16244,13 +15864,13 @@
     },
     {
       "name": "超级80街",
-      "lat": 29.49999,
-      "lng": 106.64623,
+      "lat": 29.53832,
+      "lng": 106.57053,
       "city": "重庆",
       "province": "重庆",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "路易·艾黎故居",
@@ -16264,13 +15884,13 @@
     },
     {
       "name": "路易号（The Louis）",
-      "lat": 31.22859,
-      "lng": 121.46252,
+      "lat": 31.22893,
+      "lng": 121.4631,
       "city": "上海",
       "province": "上海",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "车桥头文阿水丸",
@@ -16314,13 +15934,13 @@
     },
     {
       "name": "辣得叫（湖南山里菜）",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.8673,
+      "lng": 121.55188,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "辣葫芦湘菜小馆",
@@ -16334,33 +15954,33 @@
     },
     {
       "name": "辽源",
-      "lat": 42.90324,
-      "lng": 125.14692,
+      "lat": 42.887,
+      "lng": 125.143,
       "city": "辽源",
       "province": "吉林",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "迎旭寺",
-      "lat": 29.81716,
-      "lng": 121.54698,
+      "lat": 29.75794,
+      "lng": 121.64153,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "迎福记牛肉汤粉店（广佛店）",
-      "lat": 23.02885,
-      "lng": 113.14298,
+      "lat": 23.09458,
+      "lng": 113.21125,
       "city": "佛山",
       "province": "广东",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "运城鹳雀楼",
@@ -16374,13 +15994,13 @@
     },
     {
       "name": "远东旅游休闲街区",
-      "lat": 24.41566,
-      "lng": 111.51558,
+      "lat": 24.40968,
+      "lng": 111.55526,
       "city": "贺州 · 八步",
       "province": "广西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "远芳小笼包",
@@ -16414,13 +16034,13 @@
     },
     {
       "name": "通天饭甑",
-      "lat": 29.99663,
-      "lng": 120.58094,
+      "lat": 29.3587,
+      "lng": 120.847,
       "city": "绍兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "造访",
@@ -16444,23 +16064,23 @@
     },
     {
       "name": "遇延·延边烧烤",
-      "lat": 29.81716,
-      "lng": 121.54698,
+      "lat": 29.84094,
+      "lng": 121.54245,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "遇见, 永旺",
-      "lat": 29.92017,
-      "lng": 121.62085,
+      "lat": 29.93142,
+      "lng": 121.64851,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "遇见茂新·咖啡馆",
@@ -16504,33 +16124,33 @@
     },
     {
       "name": "那雅村",
-      "lat": 19.74647,
-      "lng": 110.19912,
+      "lat": 19.81275,
+      "lng": 110.16979,
       "city": "澄迈",
       "province": "海南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "邦德咖啡（田子坊店）",
-      "lat": 31.2084,
-      "lng": 121.47201,
+      "lat": 31.2078,
+      "lng": 121.47029,
       "city": "上海",
       "province": "上海",
       "category": "咖啡店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "郁家巷历史文化街区",
-      "lat": 29.78083,
-      "lng": 121.42706,
+      "lat": 29.865,
+      "lng": 121.546,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "郑营古村",
@@ -16554,13 +16174,13 @@
     },
     {
       "name": "郡上八幡 · 古镇水乡",
-      "lat": 35.74189,
-      "lng": 136.94735,
+      "lat": 35.75328,
+      "lng": 136.96145,
       "city": "郡上八幡 | Gujo Hachiman",
       "province": "岐阜县 | Gifu",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "郡上八幡城",
@@ -16574,13 +16194,13 @@
     },
     {
       "name": "郡庙天封塔历史文化街区",
-      "lat": 29.89103,
-      "lng": 121.6462,
+      "lat": 29.86533,
+      "lng": 121.5509,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "郪江古镇",
@@ -16594,33 +16214,33 @@
     },
     {
       "name": "郭家峙村",
-      "lat": 29.78954,
-      "lng": 121.63449,
+      "lat": 29.74785,
+      "lng": 121.64008,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "郭巨老街",
-      "lat": 29.84804,
-      "lng": 122.0373,
+      "lat": 29.85515,
+      "lng": 122.04542,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "郭村",
-      "lat": 31.84104,
-      "lng": 117.2682,
+      "lat": 30.11961,
+      "lng": 117.96327,
       "city": "黄山区",
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "郭记涂门贡糖",
@@ -16634,23 +16254,23 @@
     },
     {
       "name": "郴州",
-      "lat": 25.77039,
-      "lng": 113.01492,
+      "lat": 25.79,
+      "lng": 113.24,
       "city": "郴州",
       "province": "湖南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "鄂尔多斯",
-      "lat": 39.4612,
-      "lng": 108.81858,
+      "lat": 39.36922,
+      "lng": 109.79224,
       "city": "鄂尔多斯",
       "province": "内蒙古",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "鄞州海鲜大排档（城市摩尔）",
@@ -16724,13 +16344,13 @@
     },
     {
       "name": "重庆",
-      "lat": 29.54694,
-      "lng": 106.54329,
+      "lat": 29.56213,
+      "lng": 106.5788,
       "city": "重庆",
       "province": "重庆",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "野山柿·贵州菜",
@@ -16744,23 +16364,23 @@
     },
     {
       "name": "野语YEYU云绕亚拉",
-      "lat": 30.35283,
-      "lng": 101.51819,
+      "lat": 30.35675,
+      "lng": 101.50851,
       "city": "康定",
       "province": "四川",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "野语YEYU雨崩野景酒店",
-      "lat": 28.38907,
-      "lng": 98.79323,
+      "lat": 28.38773,
+      "lng": 98.79235,
       "city": "德钦",
       "province": "云南",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "野谷·温泉咖啡",
@@ -16774,13 +16394,13 @@
     },
     {
       "name": "金冠村",
-      "lat": 30.01714,
-      "lng": 121.17357,
+      "lat": 29.94696,
+      "lng": 121.14217,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "金华南杉开元名庭温泉度假酒店",
@@ -16794,13 +16414,13 @@
     },
     {
       "name": "金华双龙",
-      "lat": 29.1051,
-      "lng": 119.65336,
+      "lat": 29.20078,
+      "lng": 119.62445,
       "city": "金华",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "金峨禅寺",
@@ -16831,16 +16451,6 @@
       "category": "咖啡店",
       "verified": false,
       "precision": "poi"
-    },
-    {
-      "name": "金钱松森林公园环线",
-      "lat": 30.63588,
-      "lng": 119.68038,
-      "city": "湖州",
-      "province": "浙江",
-      "category": "徒步线路",
-      "verified": false,
-      "precision": "anchor"
     },
     {
       "name": "金陵长乐坊",
@@ -16874,33 +16484,33 @@
     },
     {
       "name": "钢管厂五区小郡肝串串香",
-      "lat": 30.6243,
-      "lng": 104.06869,
+      "lat": 30.63616,
+      "lng": 104.10141,
       "city": "成都",
       "province": "四川",
       "category": "餐厅",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "钱库岭村",
-      "lat": 29.91983,
-      "lng": 121.08574,
+      "lat": 29.85014,
+      "lng": 121.09293,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "钱江源国家森林公园",
-      "lat": 29.42771,
-      "lng": 118.32156,
+      "lat": 29.39266,
+      "lng": 118.21492,
       "city": "开化",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "钱王街",
@@ -16924,23 +16534,23 @@
     },
     {
       "name": "铁谢李松祖传羊肉汤",
-      "lat": 34.86,
-      "lng": 112.56054,
+      "lat": 34.83582,
+      "lng": 112.59568,
       "city": "洛阳",
       "province": "河南",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "铜仁梵净山",
-      "lat": 27.94938,
-      "lng": 108.58802,
+      "lat": 27.84168,
+      "lng": 108.77624,
       "city": "铜仁",
       "province": "贵州",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "银山温泉",
@@ -16950,37 +16560,37 @@
       "province": "山形县 | Yamagata",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "银川",
-      "lat": 38.48763,
-      "lng": 106.23106,
+      "lat": 38.45712,
+      "lng": 105.99575,
       "city": "银川",
       "province": "宁夏",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "锦丽",
-      "lat": 22.29737,
-      "lng": 114.17719,
+      "lat": 22.28702,
+      "lng": 113.94475,
       "city": "香港 | Hong Kong",
       "province": "九龙 | Kowloon",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "锦屏山历史地段",
-      "lat": 29.65531,
-      "lng": 121.40623,
+      "lat": 29.65929,
+      "lng": 121.4049,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "锦溪古镇",
@@ -17004,53 +16614,43 @@
     },
     {
       "name": "镇海口海防遗址",
-      "lat": 29.96478,
-      "lng": 121.59661,
+      "lat": 29.95889,
+      "lng": 121.72621,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "镇远古城",
-      "lat": 26.58354,
-      "lng": 107.98287,
+      "lat": 27.04737,
+      "lng": 108.42104,
       "city": "黔东南",
       "province": "贵州",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "长兴芳草地",
-      "lat": 31.09392,
-      "lng": 119.86976,
+      "lat": 31.12851,
+      "lng": 119.85669,
       "city": "湖州",
       "province": "浙江",
       "category": "酒店",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "长城",
-      "lat": 39.90253,
-      "lng": 116.42724,
+      "lat": 40.35614,
+      "lng": 116.01677,
       "city": "北京",
       "province": "北京",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
-    },
-    {
-      "name": "长城一号旅游公路",
-      "lat": 40.42095,
-      "lng": 114.09092,
-      "city": "大同",
-      "province": "山西",
-      "category": "自驾线路",
-      "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "长宁金融园",
@@ -17064,33 +16664,33 @@
     },
     {
       "name": "长春",
-      "lat": 43.88692,
-      "lng": 125.32467,
+      "lat": 43.90562,
+      "lng": 125.34875,
       "city": "长春",
       "province": "吉林",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "长沙",
-      "lat": 28.14174,
-      "lng": 113.24413,
+      "lat": 28.1868,
+      "lng": 112.96197,
       "city": "长沙",
       "province": "湖南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "长沙村",
-      "lat": 29.5608,
-      "lng": 121.93907,
+      "lat": 29.58895,
+      "lng": 121.99085,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "长滩岛",
@@ -17104,23 +16704,23 @@
     },
     {
       "name": "长白山",
-      "lat": 43.38001,
-      "lng": 124.30139,
+      "lat": 42.18456,
+      "lng": 128.18741,
       "city": "白山",
       "province": "吉林",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "长白山天池",
-      "lat": 43.38001,
-      "lng": 124.30139,
+      "lat": 42.02586,
+      "lng": 128.071,
       "city": "白山",
       "province": "吉林",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "长颈鹿庄园酒店",
@@ -17174,13 +16774,13 @@
     },
     {
       "name": "阳朔",
-      "lat": 25.27516,
-      "lng": 110.29565,
+      "lat": 24.7745,
+      "lng": 110.4946,
       "city": "桂林",
       "province": "广西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "阳羡卜记餐厅（土城路店）",
@@ -17194,13 +16794,13 @@
     },
     {
       "name": "阿勒泰地区",
-      "lat": 47.10145,
-      "lng": 88.43737,
+      "lat": 48.69304,
+      "lng": 87.09258,
       "city": "阿勒泰",
       "province": "新疆",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "阿娟快餐（兴镇街店）",
@@ -17224,13 +16824,13 @@
     },
     {
       "name": "阿尔山国家森林公园",
-      "lat": 47.58048,
-      "lng": 120.7732,
+      "lat": 47.27507,
+      "lng": 120.29936,
       "city": "兴安盟 · 阿尔山",
       "province": "内蒙古",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "阿峰饭店",
@@ -17254,13 +16854,13 @@
     },
     {
       "name": "阿拉善盟",
-      "lat": 40.48175,
-      "lng": 102.84778,
+      "lat": 39.8897,
+      "lng": 102.2894,
       "city": "阿拉善盟",
       "province": "内蒙古",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "阿根廷 · 世界尽头",
@@ -17270,7 +16870,7 @@
       "province": "火地岛省 | Tierra del Fuego",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "阿池碎肉拌面",
@@ -17310,7 +16910,7 @@
       "province": "芭环礁 | Baa Atoll",
       "category": "酒店",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "阿育王寺",
@@ -17344,13 +16944,13 @@
     },
     {
       "name": "阿西娅牛肉面",
-      "lat": 31.2497,
-      "lng": 121.45575,
+      "lat": 31.20605,
+      "lng": 121.39989,
       "city": "上海",
       "province": "上海",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "陈家二小姐",
@@ -17494,33 +17094,33 @@
     },
     {
       "name": "隐山乐水·野趣时光",
-      "lat": 29.87616,
-      "lng": 121.20572,
+      "lat": 29.92667,
+      "lng": 121.34413,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "雁村",
-      "lat": 29.66374,
-      "lng": 121.71676,
+      "lat": 29.64079,
+      "lng": 121.65558,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "雁湖景区",
-      "lat": 28.11313,
-      "lng": 120.98507,
+      "lat": 28.33848,
+      "lng": 121.02745,
       "city": "乐清",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "雁荡山",
@@ -17564,13 +17164,13 @@
     },
     {
       "name": "雪之回廊（国道103号）｜ Snow Corridor",
-      "lat": 40.67838,
-      "lng": 140.84534,
+      "lat": 40.64958,
+      "lng": 140.85033,
       "city": "青森 | Aomori",
       "province": "青森县 | Aomori",
       "category": "旅游",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "雷峰塔",
@@ -17594,43 +17194,43 @@
     },
     {
       "name": "霍城",
-      "lat": 43.91511,
-      "lng": 81.33025,
+      "lat": 44.053,
+      "lng": 80.8717,
       "city": "伊犁",
       "province": "新疆",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "霞幕湖景区",
-      "lat": 30.82768,
-      "lng": 119.90267,
+      "lat": 30.75202,
+      "lng": 119.93216,
       "city": "湖州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "青卓山居",
-      "lat": 30.60647,
-      "lng": 119.86693,
+      "lat": 30.59576,
+      "lng": 119.90012,
       "city": "德清",
       "province": "浙江",
       "category": "酒店",
       "verified": true,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "青岛",
-      "lat": 36.06662,
-      "lng": 120.3829,
+      "lat": 36.06175,
+      "lng": 120.31932,
       "city": "青岛",
       "province": "山东",
       "category": "旅游",
       "verified": true,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "青岛中心假日酒店",
@@ -17714,23 +17314,23 @@
     },
     {
       "name": "青澳湾",
-      "lat": 23.42152,
-      "lng": 117.02373,
+      "lat": 23.41148,
+      "lng": 117.03238,
       "city": "汕头",
       "province": "广东",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "青田一日游",
-      "lat": 28.13954,
-      "lng": 120.28952,
+      "lat": 28.26948,
+      "lng": 120.12102,
       "city": "青田",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "青田石雕博物馆",
@@ -17804,23 +17404,13 @@
     },
     {
       "name": "韩城古城",
-      "lat": 34.51573,
-      "lng": 109.46962,
+      "lat": 35.48209,
+      "lng": 110.44955,
       "city": "渭南",
       "province": "陕西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
-    },
-    {
-      "name": "韩妃江古道（环线）",
-      "lat": 30.08355,
-      "lng": 120.47299,
-      "city": "绍兴",
-      "province": "浙江",
-      "category": "徒步线路",
-      "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "韩岭村",
@@ -17850,27 +17440,27 @@
       "province": "兵库县 | Hyogo",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "额尔古纳",
-      "lat": 49.21449,
-      "lng": 119.74439,
+      "lat": 50.2492,
+      "lng": 120.14887,
       "city": "呼伦贝尔",
       "province": "内蒙古",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "风味楼小街锅贴",
-      "lat": 34.6718,
-      "lng": 112.4453,
+      "lat": 34.67161,
+      "lng": 112.44589,
       "city": "洛阳",
       "province": "河南",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "飘香·鸡汤爱上黄牛肉火锅（海曙恒一广场店）",
@@ -17894,23 +17484,23 @@
     },
     {
       "name": "飞来峰景区",
-      "lat": 30.25943,
-      "lng": 120.13043,
+      "lat": 30.2379,
+      "lng": 120.10116,
       "city": "杭州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "香九天重庆老火锅（印象里店）",
-      "lat": 29.8725,
-      "lng": 121.5503,
+      "lat": 29.93149,
+      "lng": 121.73689,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "香山教寺",
@@ -17934,13 +17524,13 @@
     },
     {
       "name": "香港",
-      "lat": 22.27913,
-      "lng": 114.16328,
+      "lat": 22.29081,
+      "lng": 114.17383,
       "city": "香港",
       "province": "香港",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "香港池仔记肠粉王",
@@ -18004,13 +17594,13 @@
     },
     {
       "name": "高田坑村",
-      "lat": 29.23395,
-      "lng": 118.23026,
+      "lat": 29.311,
+      "lng": 118.23541,
       "city": "衢州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "鲁迅故里·沈园",
@@ -18024,13 +17614,13 @@
     },
     {
       "name": "鲅鱼圈",
-      "lat": 40.66628,
-      "lng": 122.23696,
+      "lat": 40.24012,
+      "lng": 122.13939,
       "city": "营口",
       "province": "辽宁",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "鲤府福人颐",
@@ -18044,23 +17634,23 @@
     },
     {
       "name": "鸟枭·酒场·碳火烧鸟（国华金融中心店）",
-      "lat": 29.85626,
-      "lng": 121.61242,
+      "lat": 29.85624,
+      "lng": 121.61249,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "鸟道喜·烧鸟酒场",
-      "lat": 29.81716,
-      "lng": 121.54698,
+      "lat": 29.8311,
+      "lng": 121.56923,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "鸣鹤古镇",
@@ -18084,23 +17674,23 @@
     },
     {
       "name": "鸭蛋 by 蒜（文化广场店）",
-      "lat": 29.81716,
-      "lng": 121.54698,
+      "lat": 29.85899,
+      "lng": 121.6164,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "鹏垌村",
-      "lat": 22.65011,
-      "lng": 110.08499,
+      "lat": 22.64571,
+      "lng": 110.0874,
       "city": "玉林",
       "province": "广西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "麦田工坊",
@@ -18124,13 +17714,13 @@
     },
     {
       "name": "麻岙水库（月牙湾红杉林）",
-      "lat": 29.97039,
-      "lng": 121.04984,
+      "lat": 29.93789,
+      "lng": 121.0361,
       "city": "绍兴",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "麻布屋",
@@ -18184,13 +17774,13 @@
     },
     {
       "name": "黄山天海景区",
-      "lat": 30.1303,
-      "lng": 118.16794,
+      "lat": 30.12933,
+      "lng": 118.16934,
       "city": "黄山",
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "黄山松谷景区",
@@ -18244,13 +17834,13 @@
     },
     {
       "name": "黄河石林国家地质公园",
-      "lat": 36.80911,
-      "lng": 104.2417,
+      "lat": 36.89263,
+      "lng": 104.31437,
       "city": "白银",
       "province": "甘肃",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "黄牛礁",
@@ -18374,13 +17964,13 @@
     },
     {
       "name": "鼓楼公园路历史文化街区",
-      "lat": 29.87496,
-      "lng": 121.55076,
+      "lat": 29.87521,
+      "lng": 121.54672,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "鼓浪屿",
@@ -18414,33 +18004,33 @@
     },
     {
       "name": "龙天红木小镇",
-      "lat": 30.36213,
-      "lng": 120.30776,
+      "lat": 29.07612,
+      "lng": 119.2409,
       "city": "衢州",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "龙宫村",
-      "lat": 29.41561,
-      "lng": 121.34859,
+      "lat": 29.37096,
+      "lng": 121.27753,
       "city": "宁波",
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "龙岩永福樱花园",
-      "lat": 25.07399,
-      "lng": 117.01721,
+      "lat": 25.04386,
+      "lng": 117.30514,
       "city": "龙岩",
       "province": "福建",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "龙川古村",
@@ -18464,13 +18054,13 @@
     },
     {
       "name": "龙脊梯田",
-      "lat": 25.29346,
-      "lng": 110.23096,
+      "lat": 25.77067,
+      "lng": 110.14009,
       "city": "桂林",
       "province": "广西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     },
     {
       "name": "龙隐溪山餐厅",
@@ -18490,7 +18080,7 @@
       "province": "素叻他尼府 | Surat Thani",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "poi"
     }
   ]
 }
