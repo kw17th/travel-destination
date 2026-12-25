@@ -1,5 +1,5 @@
 {
-  "count": 1808,
+  "count": 1809,
   "verified": 191,
   "items": [
     {
@@ -10171,6 +10171,16 @@
       "category": "旅游",
       "verified": false,
       "precision": "poi"
+    },
+    {
+      "name": "松庄村",
+      "lat": 28.44851,
+      "lng": 119.57452,
+      "city": "丽水",
+      "province": "浙江",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
     },
     {
       "name": "松止公园",
