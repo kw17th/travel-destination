@@ -1,5 +1,5 @@
 {
-  "count": 1809,
+  "count": 1810,
   "verified": 191,
   "items": [
     {
@@ -16019,6 +16019,16 @@
       "city": "泉州",
       "province": "福建",
       "category": "餐厅",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "远遥码头观景台 · 白色编钟钟楼",
+      "lat": 37.54292,
+      "lng": 122.10028,
+      "city": "威海",
+      "province": "山东",
+      "category": "旅游",
       "verified": false,
       "precision": "poi"
     },
