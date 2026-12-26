@@ -1,5 +1,5 @@
 {
-  "count": 1810,
+  "count": 1812,
   "verified": 191,
   "items": [
     {
@@ -7943,6 +7943,16 @@
       "precision": "poi"
     },
     {
+      "name": "张朴桥天主堂",
+      "lat": 31.07851,
+      "lng": 121.20434,
+      "city": "上海",
+      "province": "上海",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "张林阿山姜母鸭",
       "lat": 24.91123,
       "lng": 118.5832,
@@ -11678,6 +11688,16 @@
       "lng": 119.12067,
       "city": "杭州",
       "province": "浙江",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "浦江之首",
+      "lat": 30.96115,
+      "lng": 121.16212,
+      "city": "上海",
+      "province": "上海",
       "category": "旅游",
       "verified": false,
       "precision": "poi"
