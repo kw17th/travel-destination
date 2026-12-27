@@ -1,5 +1,5 @@
 {
-  "count": 1812,
+  "count": 1814,
   "verified": 191,
   "items": [
     {
@@ -8093,6 +8093,16 @@
       "precision": "poi"
     },
     {
+      "name": "德安里",
+      "lat": 23.43392,
+      "lng": 116.21602,
+      "city": "普宁",
+      "province": "广东",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "德记巷-戴祠巷历史地段",
       "lat": 29.884,
       "lng": 121.5621,
@@ -8671,6 +8681,16 @@
       "category": "餐厅",
       "verified": false,
       "precision": "poi"
+    },
+    {
+      "name": "文昌阁（林则徐旧居）",
+      "lat": 23.43829,
+      "lng": 116.21213,
+      "city": "普宁",
+      "province": "广东",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
     },
     {
       "name": "斜西街烧卖",
