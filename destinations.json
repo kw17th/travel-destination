@@ -1,5 +1,5 @@
 {
-  "count": 1814,
+  "count": 1816,
   "verified": 191,
   "items": [
     {
@@ -15563,6 +15563,16 @@
       "precision": "poi"
     },
     {
+      "name": "觅禧Me+Happy",
+      "lat": 30.60949,
+      "lng": 119.66671,
+      "city": "湖州",
+      "province": "浙江",
+      "category": "面包烘焙",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "誠磊coffee&love(秀水街店)",
       "lat": 29.87868,
       "lng": 121.54817,
@@ -16541,6 +16551,16 @@
       "category": "餐厅",
       "verified": false,
       "precision": "poi"
+    },
+    {
+      "name": "钟氏豆浆",
+      "lat": 30.18495,
+      "lng": 121.2279,
+      "city": "宁波",
+      "province": "浙江",
+      "category": "餐厅",
+      "verified": false,
+      "precision": "area"
     },
     {
       "name": "钢管厂五区小郡肝串串香",
