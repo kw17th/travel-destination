@@ -1,6 +1,6 @@
 {
   "count": 1816,
-  "verified": 191,
+  "verified": 192,
   "items": [
     {
       "name": "0566 咖啡製作所（宁波万象城店）",
@@ -13129,7 +13129,7 @@
       "city": "宁波",
       "province": "浙江",
       "category": "咖啡店",
-      "verified": false,
+      "verified": true,
       "precision": "poi"
     },
     {
