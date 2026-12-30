@@ -1,5 +1,5 @@
 {
-  "count": 1816,
+  "count": 1832,
   "verified": 192,
   "items": [
     {
@@ -1843,6 +1843,16 @@
       "precision": "poi"
     },
     {
+      "name": "一寨两国",
+      "lat": 23.95305,
+      "lng": 97.7972,
+      "city": "瑞丽",
+      "province": "云南",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "一尺花园(陈宅店)",
       "lat": 29.87834,
       "lng": 121.54903,
@@ -2463,6 +2473,16 @@
       "precision": "poi"
     },
     {
+      "name": "东山草原",
+      "lat": 24.99473,
+      "lng": 98.56901,
+      "city": "腾冲",
+      "province": "云南",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "东旦时尚运动沙滩",
       "lat": 29.32639,
       "lng": 121.9437,
@@ -2940,6 +2960,16 @@
       "province": "浙江",
       "category": "酒店",
       "verified": true,
+      "precision": "poi"
+    },
+    {
+      "name": "乎壳咖啡庄园",
+      "lat": 25.02447,
+      "lng": 98.81839,
+      "city": "保山",
+      "province": "云南",
+      "category": "酒店",
+      "verified": false,
       "precision": "poi"
     },
     {
@@ -3628,6 +3658,16 @@
       "lng": 121.60005,
       "city": "宁波",
       "province": "浙江",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "八戒寺",
+      "lat": 25.21371,
+      "lng": 99.20785,
+      "city": "保山",
+      "province": "云南",
       "category": "旅游",
       "verified": false,
       "precision": "poi"
@@ -4603,6 +4643,16 @@
       "precision": "poi"
     },
     {
+      "name": "卧佛寺",
+      "lat": 25.20596,
+      "lng": 99.20052,
+      "city": "保山",
+      "province": "云南",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "印家坑村",
       "lat": 29.61671,
       "lng": 121.35312,
@@ -4651,6 +4701,26 @@
       "category": "旅游",
       "verified": false,
       "precision": "area"
+    },
+    {
+      "name": "双虹桥",
+      "lat": 25.28363,
+      "lng": 98.84921,
+      "city": "保山",
+      "province": "云南",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "双虹桥路边咖啡馆",
+      "lat": 25.28572,
+      "lng": 98.84894,
+      "city": "保山",
+      "province": "云南",
+      "category": "咖啡店",
+      "verified": false,
+      "precision": "poi"
     },
     {
       "name": "双鸭山",
@@ -6313,6 +6383,16 @@
       "precision": "poi"
     },
     {
+      "name": "姐告口岸",
+      "lat": 23.97809,
+      "lng": 97.89689,
+      "city": "瑞丽",
+      "province": "云南",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "姐妹辣子鸡（刘家湾菜市店）",
       "lat": 27.68088,
       "lng": 106.92826,
@@ -7907,6 +7987,16 @@
       "lat": 23.68471,
       "lng": 102.57022,
       "city": "红河",
+      "province": "云南",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "弄莫湖犀鸟市集",
+      "lat": 24.00241,
+      "lng": 97.83755,
+      "city": "瑞丽",
       "province": "云南",
       "category": "旅游",
       "verified": false,
@@ -10453,6 +10543,16 @@
       "precision": "poi"
     },
     {
+      "name": "树包塔",
+      "lat": 24.43529,
+      "lng": 98.58435,
+      "city": "芒市",
+      "province": "云南",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "树屋咖啡",
       "lat": 29.906,
       "lng": 121.48513,
@@ -12783,6 +12883,16 @@
       "precision": "area"
     },
     {
+      "name": "瑞丽总佛寺",
+      "lat": 24.02184,
+      "lng": 97.91496,
+      "city": "瑞丽",
+      "province": "云南",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "瑞岩寺",
       "lat": 29.83002,
       "lng": 121.87619,
@@ -14843,6 +14953,16 @@
       "precision": "poi"
     },
     {
+      "name": "莫里热带雨林",
+      "lat": 24.10797,
+      "lng": 97.98663,
+      "city": "瑞丽",
+      "province": "云南",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "莫高窟",
       "lat": 40.13721,
       "lng": 94.65469,
@@ -14891,6 +15011,26 @@
       "category": "餐厅",
       "verified": true,
       "precision": "poi"
+    },
+    {
+      "name": "菩提寺",
+      "lat": 24.43723,
+      "lng": 98.58723,
+      "city": "芒市",
+      "province": "云南",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "菩提街",
+      "lat": 24.43785,
+      "lng": 98.58769,
+      "city": "芒市",
+      "province": "云南",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
     },
     {
       "name": "萧记三鲜烩面",
@@ -16883,6 +17023,16 @@
       "precision": "poi"
     },
     {
+      "name": "阿妙餐厅",
+      "lat": 24.43513,
+      "lng": 98.58055,
+      "city": "芒市",
+      "province": "云南",
+      "category": "餐厅",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "阿娟快餐（兴镇街店）",
       "lat": 30.22058,
       "lng": 121.25216,
@@ -17441,6 +17591,16 @@
       "category": "旅游",
       "verified": false,
       "precision": "poi"
+    },
+    {
+      "name": "青龙街",
+      "lat": 25.17255,
+      "lng": 99.22702,
+      "city": "保山",
+      "province": "云南",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
     },
     {
       "name": "静和咖啡",
