@@ -1,5 +1,5 @@
 {
-  "count": 1832,
+  "count": 1881,
   "verified": 192,
   "items": [
     {
@@ -160,7 +160,7 @@
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "AUFAUF",
@@ -1130,7 +1130,7 @@
       "province": "金塔纳罗奥州 | Quintana Roo",
       "category": "酒店",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "On The Rock Restaurant（Mango Bay）",
@@ -1230,7 +1230,7 @@
       "province": "浙江",
       "category": "咖啡店",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "Rios Coffee(鼓楼店)",
@@ -1550,7 +1550,7 @@
       "province": "斯德哥尔摩省 | Stockholm",
       "category": "面包烘焙",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "WANA桑园",
@@ -2040,7 +2040,7 @@
       "province": "江西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "三塘咖啡",
@@ -2120,7 +2120,7 @@
       "province": "江西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "三潭印月",
@@ -2130,7 +2130,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "三炮烧烤",
@@ -2200,7 +2200,7 @@
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "上影演员剧团",
@@ -2460,7 +2460,7 @@
       "province": "江苏",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "东大寺 ｜ Todai-ji",
@@ -2683,6 +2683,16 @@
       "precision": "poi"
     },
     {
+      "name": "中岳庙",
+      "lat": 34.45542,
+      "lng": 113.07427,
+      "city": "郑州 · 登封",
+      "province": "河南",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "中村景区",
       "lat": 29.8609,
       "lng": 121.22838,
@@ -2690,7 +2700,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "中科院西双版纳热带植物园",
@@ -2700,7 +2710,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "中路藏寨",
@@ -2780,7 +2790,7 @@
       "province": "山西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "临河居·SereneDream美宿（南浔古镇百间楼店）",
@@ -2840,7 +2850,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "丹巴",
@@ -2870,7 +2880,7 @@
       "province": "卡夫环礁 | Kaafu Atoll",
       "category": "酒店",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "丽思漫·溯野雪山",
@@ -2900,7 +2910,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "乌戎卡朗海滩 ｜ Ujung Karang Beach",
@@ -2980,7 +2990,7 @@
       "province": "四川",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "乘风破浪咖啡店",
@@ -3000,7 +3010,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "九华山公园",
@@ -3040,7 +3050,7 @@
       "province": "四川",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "九间棠大鱼民宿（东钱湖店）",
@@ -3049,6 +3059,26 @@
       "city": "宁波",
       "province": "浙江",
       "category": "酒店",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "九鲤湖",
+      "lat": 25.46016,
+      "lng": 118.82159,
+      "city": "莆田 · 仙游",
+      "province": "福建",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
+    },
+    {
+      "name": "九鲤湖九漈瀑布",
+      "lat": 25.45718,
+      "lng": 118.82273,
+      "city": "莆田 · 仙游",
+      "province": "福建",
+      "category": "旅游",
       "verified": false,
       "precision": "poi"
     },
@@ -3150,7 +3180,7 @@
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "云曼温泉",
@@ -3170,7 +3200,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "云栖竹径",
@@ -3211,6 +3241,16 @@
       "category": "咖啡店",
       "verified": false,
       "precision": "poi"
+    },
+    {
+      "name": "五台山",
+      "lat": 39.00145,
+      "lng": 113.59375,
+      "city": "忻州 · 五台",
+      "province": "山西",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
     },
     {
       "name": "五大连池",
@@ -3360,7 +3400,7 @@
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "今砚寿喜烧（宁波万象城店）",
@@ -3411,6 +3451,16 @@
       "category": "酒店",
       "verified": false,
       "precision": "poi"
+    },
+    {
+      "name": "仙霞关·仙霞古道",
+      "lat": 28.3858,
+      "lng": 118.5225,
+      "city": "衢州 · 江山",
+      "province": "浙江",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
     },
     {
       "name": "代数学家之家（凤山水门）",
@@ -3560,7 +3610,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "俩俩小馆（宁波王隘路店）",
@@ -3650,7 +3700,7 @@
       "province": "山西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "八号公园",
@@ -3723,6 +3773,16 @@
       "precision": "poi"
     },
     {
+      "name": "兰溪六洞山",
+      "lat": 29.20467,
+      "lng": 119.54024,
+      "city": "金华 · 兰溪",
+      "province": "浙江",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
+    },
+    {
       "name": "兰溪十八浇",
       "lat": 29.86844,
       "lng": 121.58042,
@@ -3770,7 +3830,7 @@
       "province": "海南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "兴隆南药园",
@@ -3780,7 +3840,7 @@
       "province": "海南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "兴隆咖啡文化园",
@@ -3860,7 +3920,7 @@
       "province": "湖南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "凤凰山斑鱼馆",
@@ -3880,7 +3940,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "凤池烘猪脚",
@@ -3960,7 +4020,7 @@
       "province": "海南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "利苑酒家（民安东路店）",
@@ -4009,6 +4069,26 @@
       "city": "大理",
       "province": "云南",
       "category": "旅游",
+      "verified": false,
+      "precision": "area"
+    },
+    {
+      "name": "勐卯好傣家",
+      "lat": 24.00546,
+      "lng": 97.8691,
+      "city": "瑞丽",
+      "province": "云南",
+      "category": "餐厅",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "勐卯宴",
+      "lat": 23.98868,
+      "lng": 97.86826,
+      "city": "瑞丽",
+      "province": "云南",
+      "category": "餐厅",
       "verified": false,
       "precision": "poi"
     },
@@ -4250,7 +4330,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "半屏山",
@@ -4280,7 +4360,7 @@
       "province": "海南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "半浦古村",
@@ -4290,7 +4370,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "半路咖啡 Halfway Coffee（旺角店）",
@@ -4318,6 +4398,56 @@
       "lng": 113.29506,
       "city": "大同",
       "province": "山西",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "华山",
+      "lat": 34.49334,
+      "lng": 110.07097,
+      "city": "渭南 · 华阴",
+      "province": "陕西",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
+    },
+    {
+      "name": "华山东峰",
+      "lat": 34.48108,
+      "lng": 110.09715,
+      "city": "渭南 · 华阴",
+      "province": "陕西",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "华山南峰",
+      "lat": 34.47663,
+      "lng": 110.08352,
+      "city": "渭南 · 华阴",
+      "province": "陕西",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "华山峪登山道",
+      "lat": 34.49531,
+      "lng": 110.08127,
+      "city": "渭南 · 华阴",
+      "province": "陕西",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "华山西峰",
+      "lat": 34.48051,
+      "lng": 110.08222,
+      "city": "渭南 · 华阴",
+      "province": "陕西",
       "category": "旅游",
       "verified": false,
       "precision": "poi"
@@ -4540,7 +4670,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "南湖天地",
@@ -4550,7 +4680,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "南澳岛",
@@ -4570,7 +4700,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "南迦巴瓦峰",
@@ -4581,6 +4711,16 @@
       "category": "旅游",
       "verified": false,
       "precision": "area"
+    },
+    {
+      "name": "南门姐妹牛皮早点",
+      "lat": 24.01089,
+      "lng": 97.84456,
+      "city": "瑞丽",
+      "province": "云南",
+      "category": "餐厅",
+      "verified": false,
+      "precision": "poi"
     },
     {
       "name": "南霆茶序",
@@ -4640,7 +4780,7 @@
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "卧佛寺",
@@ -4830,7 +4970,7 @@
       "province": "广西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "台东",
@@ -4950,7 +5090,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "同心楼（绍兴解放北路店）",
@@ -5030,7 +5170,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "吴山烤禽（吴山店）",
@@ -5090,7 +5230,7 @@
       "province": "内蒙古",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "呼伦贝尔",
@@ -5120,7 +5260,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "和顺柏联酒店",
@@ -5260,7 +5400,7 @@
       "province": "新疆",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "善化寺",
@@ -5380,7 +5520,7 @@
       "province": "四川",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "四川人家（金河路店）",
@@ -5430,7 +5570,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "回厢咖啡.烘焙",
@@ -5470,7 +5610,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "国财牛杂",
@@ -5490,7 +5630,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "国际通 ｜ Kokusai Street",
@@ -5630,7 +5770,7 @@
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "境树·HGrove酒店（杨汛桥地铁站店）",
@@ -5670,7 +5810,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "壹碗·咖啡文创店",
@@ -5710,7 +5850,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "外婆坑村",
@@ -5730,7 +5870,7 @@
       "province": "上海",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "大兜路历史文化街区",
@@ -5740,7 +5880,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "大兴安岭",
@@ -5810,7 +5950,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "大报恩寺",
@@ -5943,6 +6083,16 @@
       "precision": "poi"
     },
     {
+      "name": "大菜街早点区",
+      "lat": 24.00583,
+      "lng": 97.85059,
+      "city": "瑞丽",
+      "province": "云南",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
+    },
+    {
       "name": "大观篆新农贸市场",
       "lat": 25.0367,
       "lng": 102.6923,
@@ -5970,7 +6120,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "大连星海广场",
@@ -6000,7 +6150,7 @@
       "province": "广西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "大阿姐饭店",
@@ -6130,7 +6280,7 @@
       "province": "江苏",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "天津",
@@ -6260,7 +6410,7 @@
       "province": "江苏",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "太湖君澜温泉度假酒店",
@@ -6310,7 +6460,7 @@
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "奈良 ｜ Nara",
@@ -6330,7 +6480,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "好再来海鲜面（桥头胡）",
@@ -6460,7 +6610,7 @@
       "province": "拉环礁 | Raa Atoll",
       "category": "酒店",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "娇丽岛（JOALI Maldives）",
@@ -6470,7 +6620,7 @@
       "province": "拉环礁 | Raa Atoll",
       "category": "酒店",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "娟娟家常菜",
@@ -6500,7 +6650,7 @@
       "province": "江西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "婺源篁岭",
@@ -6510,7 +6660,7 @@
       "province": "江西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "子城遗址公园",
@@ -6540,7 +6690,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "字丰村银杏兄弟",
@@ -6710,7 +6860,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "宁波鄞州希尔顿惠庭酒店",
@@ -6840,7 +6990,7 @@
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "安昌古镇",
@@ -6870,7 +7020,7 @@
       "province": "芭环礁 | Baa Atoll",
       "category": "酒店",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "安阳",
@@ -6900,7 +7050,7 @@
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "定慧寺（苏州）",
@@ -7000,7 +7150,7 @@
       "province": "四川",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "宿记集·屿竹泳池私汤亲子度假美宿(莫干山店)",
@@ -7060,7 +7210,7 @@
       "province": "江西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "寻豆计划咖啡店",
@@ -7170,7 +7320,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "小波面馆",
@@ -7250,7 +7400,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "尧坝古镇",
@@ -7260,7 +7410,7 @@
       "province": "四川",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "就他佳（世纪金源店）",
@@ -7280,7 +7430,7 @@
       "province": "外贝加尔边疆区 | Zabaykalsky Krai",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "尼布楚条约签约地 ｜ Nerchinsk Treaty Site",
@@ -7290,7 +7440,7 @@
       "province": "外贝加尔边疆区 | Zabaykalsky Krai",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "山与咖啡馆",
@@ -7330,7 +7480,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "山椒·ShanJiao江西小馆",
@@ -7440,7 +7590,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "岩浪·ROCK WAVE COFFEE",
@@ -7480,7 +7630,7 @@
       "province": "江西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "峙头角 · 长坑村",
@@ -7563,6 +7713,46 @@
       "precision": "poi"
     },
     {
+      "name": "嵩山",
+      "lat": 34.50787,
+      "lng": 112.9953,
+      "city": "郑州 · 登封",
+      "province": "河南",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
+    },
+    {
+      "name": "嵩山卢崖瀑布景区",
+      "lat": 34.47897,
+      "lng": 113.08091,
+      "city": "郑州 · 登封",
+      "province": "河南",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
+    },
+    {
+      "name": "嵩山太室景区",
+      "lat": 34.49737,
+      "lng": 113.03543,
+      "city": "郑州 · 登封",
+      "province": "河南",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
+    },
+    {
+      "name": "嵩阳书院",
+      "lat": 34.48029,
+      "lng": 113.03355,
+      "city": "郑州 · 登封",
+      "province": "河南",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "巍宝山",
       "lat": 25.17489,
       "lng": 100.34568,
@@ -7600,7 +7790,7 @@
       "province": "卡夫环礁 | Kaafu Atoll",
       "category": "酒店",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "巴音布鲁克",
@@ -7610,7 +7800,7 @@
       "province": "新疆",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "巽山塔·世贸大厦古今同框机位",
@@ -7648,6 +7838,16 @@
       "lng": 121.49932,
       "city": "上海",
       "province": "上海",
+      "category": "餐厅",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "帕家傣味私房菜",
+      "lat": 24.01688,
+      "lng": 97.89974,
+      "city": "瑞丽",
+      "province": "云南",
       "category": "餐厅",
       "verified": false,
       "precision": "poi"
@@ -7770,7 +7970,27 @@
       "province": "江西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
+    },
+    {
+      "name": "庐山五老峰景区",
+      "lat": 29.54593,
+      "lng": 116.00832,
+      "city": "九江",
+      "province": "江西",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
+    },
+    {
+      "name": "庐山大天池景区",
+      "lat": 29.56003,
+      "lng": 115.95926,
+      "city": "九江",
+      "province": "江西",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
     },
     {
       "name": "庐山白鹿洞书院景区",
@@ -7790,7 +8010,17 @@
       "province": "江西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
+    },
+    {
+      "name": "庐山秀峰景区",
+      "lat": 29.47331,
+      "lng": 115.98501,
+      "city": "九江",
+      "province": "江西",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
     },
     {
       "name": "库布里克书店（前滩太古里店）",
@@ -7850,7 +8080,7 @@
       "province": "阿里夫达勒环礁 | Alif Dhaal Atoll",
       "category": "酒店",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "庾村",
@@ -7920,7 +8150,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "建水文庙",
@@ -7990,7 +8220,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "弄莫湖犀鸟市集",
@@ -8030,7 +8260,7 @@
       "province": "湖南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "张朴桥天主堂",
@@ -8060,7 +8290,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "当年味咸齑肉丝雪菜面馆",
@@ -8250,7 +8480,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "忠记盐烧姜母番鸭",
@@ -8270,7 +8500,7 @@
       "province": "山西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "忻座茶咖",
@@ -8490,7 +8720,7 @@
       "province": "四川",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "成龙湖公园",
@@ -8590,7 +8820,7 @@
       "province": "江苏",
       "category": "酒店",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "扬州鉴真樱花大道",
@@ -8730,7 +8960,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "放空地 ｜ 乡村民宿集群",
@@ -8820,7 +9050,7 @@
       "province": "浙江",
       "category": "古镇",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "新昌",
@@ -8840,7 +9070,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "新村串烧",
@@ -8950,7 +9180,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "无锡小筑沐野民宿",
@@ -9149,6 +9379,16 @@
       "city": "日照",
       "province": "山东",
       "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "旧城烧烤",
+      "lat": 24.02031,
+      "lng": 97.84605,
+      "city": "瑞丽",
+      "province": "云南",
+      "category": "餐厅",
       "verified": false,
       "precision": "poi"
     },
@@ -9450,7 +9690,7 @@
       "province": "江西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "景德镇两日吃逛线路",
@@ -9460,7 +9700,7 @@
       "province": "江西",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "景德镇中国陶瓷博物馆",
@@ -9483,6 +9723,16 @@
       "precision": "poi"
     },
     {
+      "name": "景缘手抓饭",
+      "lat": 24.00713,
+      "lng": 97.87559,
+      "city": "瑞丽",
+      "province": "云南",
+      "category": "餐厅",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "景迈山",
       "lat": 22.19377,
       "lng": 100.01232,
@@ -9490,7 +9740,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "晴江岸",
@@ -9550,7 +9800,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "曼达村",
@@ -9560,7 +9810,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "曼达温泉村",
@@ -9570,7 +9820,7 @@
       "province": "云南",
       "category": "温泉",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "曼远村",
@@ -9580,7 +9830,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "曼飞龙村",
@@ -9660,7 +9910,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "月浮于野",
@@ -9730,7 +9980,7 @@
       "province": "江西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "望天树景区",
@@ -9740,7 +9990,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "望月斋",
@@ -10020,7 +10270,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "来发名灶",
@@ -10280,7 +10530,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "松兰山",
@@ -10310,7 +10560,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "松潘古城",
@@ -10380,7 +10630,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "林沐咖啡, 河东路 32 号",
@@ -10430,7 +10680,7 @@
       "province": "卡夫环礁 | Kaafu Atoll",
       "category": "酒店",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "柏坑村",
@@ -10440,7 +10690,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "柑杯（鸡汤关东煮）",
@@ -10480,7 +10730,7 @@
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "柯青家庭农场",
@@ -10580,7 +10830,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "栖霞山",
@@ -10650,7 +10900,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "格拉斯顿伯里 ｜ Glastonbury",
@@ -10720,7 +10970,7 @@
       "province": "海南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "梅居·小憩",
@@ -10760,7 +11010,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "梦浸·梨树下",
@@ -10870,7 +11120,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "欢乐海岸生态体育公园",
@@ -10890,7 +11140,7 @@
       "province": "江苏",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "正宗东北菜饺子馆",
@@ -10950,7 +11200,7 @@
       "province": "江西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "武夷山",
@@ -10970,7 +11220,7 @@
       "province": "福建",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "武夷山云窝天游景区",
@@ -11010,7 +11260,7 @@
       "province": "福建",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "武威古城",
@@ -11028,6 +11278,66 @@
       "lng": 121.43828,
       "city": "徐汇",
       "province": "上海",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "武当山",
+      "lat": 32.50609,
+      "lng": 111.09704,
+      "city": "十堰 · 丹江口",
+      "province": "湖北",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
+    },
+    {
+      "name": "武当山五龙宫",
+      "lat": 32.45963,
+      "lng": 111.01431,
+      "city": "十堰 · 丹江口",
+      "province": "湖北",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "武当山南岩宫",
+      "lat": 32.42099,
+      "lng": 111.017,
+      "city": "十堰 · 丹江口",
+      "province": "湖北",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "武当山紫霄宫",
+      "lat": 32.42401,
+      "lng": 111.02892,
+      "city": "十堰 · 丹江口",
+      "province": "湖北",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "武当山遇真宫",
+      "lat": 32.50636,
+      "lng": 111.11912,
+      "city": "十堰 · 丹江口",
+      "province": "湖北",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "武当山金顶太和宫",
+      "lat": 32.39824,
+      "lng": 111.01019,
+      "city": "十堰 · 丹江口",
+      "province": "湖北",
       "category": "旅游",
       "verified": false,
       "precision": "poi"
@@ -11070,7 +11380,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "毕棚沟",
@@ -11110,7 +11420,7 @@
       "province": "海南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "氧气公园",
@@ -11140,7 +11450,7 @@
       "province": "江西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "水亭门历史文化街区",
@@ -11150,7 +11460,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "水先生宁波菜（兴宁万悦集店）",
@@ -11201,6 +11511,16 @@
       "category": "旅游",
       "verified": true,
       "precision": "poi"
+    },
+    {
+      "name": "永安桃源洞",
+      "lat": 26.01132,
+      "lng": 117.4301,
+      "city": "三明 · 永安",
+      "province": "福建",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
     },
     {
       "name": "永州",
@@ -11280,7 +11600,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "江心屿东塔",
@@ -11340,7 +11660,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "汤巷公园",
@@ -11390,7 +11710,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "沐乐生·Coffee＆Tea",
@@ -11600,7 +11920,7 @@
       "province": "四川",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "泸沽湖·千山继",
@@ -11690,6 +12010,16 @@
       "province": "重庆",
       "category": "旅游",
       "verified": false,
+      "precision": "area"
+    },
+    {
+      "name": "洪阳老电影院猪肠胀糯米",
+      "lat": 23.43697,
+      "lng": 116.21458,
+      "city": "揭阳 · 普宁",
+      "province": "广东",
+      "category": "餐厅",
+      "verified": false,
       "precision": "poi"
     },
     {
@@ -11700,7 +12030,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "洱海门夜市",
@@ -11760,7 +12090,7 @@
       "province": "河南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "浏阳",
@@ -11851,6 +12181,16 @@
       "category": "旅游",
       "verified": false,
       "precision": "poi"
+    },
+    {
+      "name": "浮盖山",
+      "lat": 28.25025,
+      "lng": 118.47257,
+      "city": "衢州 · 江山",
+      "province": "浙江",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
     },
     {
       "name": "海南·陵水",
@@ -12344,13 +12684,13 @@
     },
     {
       "name": "漫迩朵·内蒙小馆",
-      "lat": 29.81716,
-      "lng": 121.54698,
+      "lat": 29.86158,
+      "lng": 121.59553,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "漫野闲舍·森泉Moriye Onsen私汤温泉度假美宿",
@@ -12560,7 +12900,7 @@
       "province": "浙江",
       "category": "面包烘焙",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "熊野古道 · 大门坂",
@@ -12680,7 +13020,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "物与岚",
@@ -12743,6 +13083,16 @@
       "precision": "poi"
     },
     {
+      "name": "玉华洞",
+      "lat": 26.70497,
+      "lng": 117.48252,
+      "city": "三明 · 将乐",
+      "province": "福建",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
+    },
+    {
       "name": "玉环双兴虎山温泉",
       "lat": 28.15727,
       "lng": 121.36231,
@@ -12800,7 +13150,7 @@
       "province": "苏格兰 | Scotland",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "王家兰大草原",
@@ -12820,7 +13170,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "珠穆朗玛峰",
@@ -12893,6 +13243,16 @@
       "precision": "poi"
     },
     {
+      "name": "瑞丽活螃蟹（总店）",
+      "lat": 23.99926,
+      "lng": 97.86013,
+      "city": "瑞丽",
+      "province": "云南",
+      "category": "餐厅",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "瑞岩寺",
       "lat": 29.83002,
       "lng": 121.87619,
@@ -12920,7 +13280,7 @@
       "province": "江西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "甘孜州",
@@ -13093,6 +13453,16 @@
       "precision": "poi"
     },
     {
+      "name": "登封观星台",
+      "lat": 34.40093,
+      "lng": 113.1469,
+      "city": "郑州 · 登封",
+      "province": "河南",
+      "category": "旅游",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "白哈巴村",
       "lat": 48.69205,
       "lng": 86.79003,
@@ -13140,7 +13510,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "白溪鱼鳞堰（妙宏）",
@@ -13303,6 +13673,16 @@
       "precision": "poi"
     },
     {
+      "name": "盈黎手抓饭",
+      "lat": 23.99508,
+      "lng": 97.87108,
+      "city": "瑞丽",
+      "province": "云南",
+      "category": "餐厅",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "盐城东台",
       "lat": 32.84299,
       "lng": 120.29225,
@@ -13420,7 +13800,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "石屏古城",
@@ -13503,6 +13883,16 @@
       "precision": "poi"
     },
     {
+      "name": "石竹山",
+      "lat": 25.7137,
+      "lng": 119.29762,
+      "city": "福州 · 福清",
+      "province": "福建",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
+    },
+    {
       "name": "石藤咖啡（师惠店）",
       "lat": 31.31175,
       "lng": 120.67028,
@@ -13570,7 +13960,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "神象树",
@@ -13580,7 +13970,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "祥和丰海鲜煎饺",
@@ -13650,7 +14040,7 @@
       "province": "新疆",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "秀水街历史文化街区",
@@ -13660,7 +14050,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "秉正堂石花膏",
@@ -13760,7 +14150,7 @@
       "province": "江苏",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "笑海相声会馆（亚运公园店）",
@@ -13830,7 +14220,7 @@
       "province": "芭环礁 | Baa Atoll",
       "category": "酒店",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "粗盐咖啡",
@@ -13849,6 +14239,16 @@
       "city": "宁波",
       "province": "浙江",
       "category": "甜品店",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "粿汁明（洪阳）",
+      "lat": 23.4369,
+      "lng": 116.21419,
+      "city": "揭阳 · 普宁",
+      "province": "广东",
+      "category": "餐厅",
       "verified": false,
       "precision": "poi"
     },
@@ -13880,7 +14280,7 @@
       "province": "芭环礁 | Baa Atoll",
       "category": "酒店",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "索尼娃贾尼 ｜ Soneva Jani",
@@ -13890,7 +14290,7 @@
       "province": "努努环礁 | Noonu Atoll",
       "category": "酒店",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "紫陶街",
@@ -13940,7 +14340,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "红餐厅",
@@ -13960,7 +14360,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "绍兴兰亭",
@@ -14020,7 +14420,7 @@
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "anchor"
+      "precision": "area"
     },
     {
       "name": "绩溪县博物馆",
@@ -14039,6 +14439,16 @@
       "city": "苏州",
       "province": "江苏",
       "category": "咖啡店",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "缅泰特优茶餐厅",
+      "lat": 24.00719,
+      "lng": 97.88293,
+      "city": "瑞丽",
+      "province": "云南",
+      "category": "餐厅",
       "verified": false,
       "precision": "poi"
     },
@@ -14210,7 +14620,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "翡翠鸟（HALCYON CAKES）",
@@ -14230,7 +14640,7 @@
       "province": "河南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "老周一品砂锅小吃店",
@@ -14248,6 +14658,26 @@
       "lng": 122.3894,
       "city": "舟山",
       "province": "浙江",
+      "category": "餐厅",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "老城子83号烧烤",
+      "lat": 24.01476,
+      "lng": 97.84134,
+      "city": "瑞丽",
+      "province": "云南",
+      "category": "餐厅",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "老城子大妈油面奶茶店",
+      "lat": 24.01356,
+      "lng": 97.84728,
+      "city": "瑞丽",
+      "province": "云南",
       "category": "餐厅",
       "verified": false,
       "precision": "poi"
@@ -14298,6 +14728,16 @@
       "lng": 118.5787,
       "city": "宣城",
       "province": "安徽",
+      "category": "餐厅",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
+      "name": "老财炒饭·熟地蟹",
+      "lat": 23.42938,
+      "lng": 116.2165,
+      "city": "揭阳 · 普宁",
+      "province": "广东",
       "category": "餐厅",
       "verified": false,
       "precision": "poi"
@@ -14550,7 +14990,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "花岙岛",
@@ -14770,7 +15210,7 @@
       "province": "江苏",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "茅山·之道森林温泉民宿",
@@ -14840,7 +15280,7 @@
       "province": "湖南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "荆州古城",
@@ -14850,7 +15290,7 @@
       "province": "湖北",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "草塘月舍·溪山私汤Villa温泉山墅",
@@ -14990,7 +15430,7 @@
       "province": "四川",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "莲桥街历史地段",
@@ -15050,7 +15490,7 @@
       "province": "江西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "蒋鼎土菜馆",
@@ -15160,7 +15600,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "虹关村",
@@ -15260,7 +15700,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "蜀与你新鲜热炒",
@@ -15280,7 +15720,7 @@
       "province": "江苏",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "蜀川庆·沸腾鱼香（南部商务店）",
@@ -15360,7 +15800,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "衢州悦苑酒店",
@@ -15550,6 +15990,16 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
+      "precision": "area"
+    },
+    {
+      "name": "西岳庙",
+      "lat": 34.57885,
+      "lng": 110.10751,
+      "city": "渭南 · 华阴",
+      "province": "陕西",
+      "category": "旅游",
+      "verified": false,
       "precision": "poi"
     },
     {
@@ -15580,7 +16030,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "西洋港",
@@ -15600,7 +16050,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "西溪湿地",
@@ -15680,7 +16130,7 @@
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "见海私房菜",
@@ -15790,7 +16240,7 @@
       "province": "四川",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "谷坦水库（仙居）",
@@ -15960,7 +16410,7 @@
       "province": "宁夏",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "赛里木湖",
@@ -15970,7 +16420,7 @@
       "province": "新疆",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "赣粉阁（五号线太合中心店）",
@@ -16190,7 +16640,7 @@
       "province": "山西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "远东旅游休闲街区",
@@ -16330,7 +16780,7 @@
       "province": "新疆",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "那雅村",
@@ -16370,7 +16820,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "郝兹德(文华大厦店)",
@@ -16420,7 +16870,7 @@
       "province": "四川",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "郭家峙村",
@@ -16500,7 +16950,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "鄱阳湖草海",
@@ -16530,7 +16980,7 @@
       "province": "青森县 | Aomori",
       "category": "酒店",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "采果·CAIGROW（宁波万象城店）",
@@ -16550,7 +17000,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "重庆",
@@ -16694,13 +17144,13 @@
     },
     {
       "name": "钟氏豆浆",
-      "lat": 30.18495,
-      "lng": 121.2279,
+      "lat": 30.19168,
+      "lng": 121.2266,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "钢管厂五区小郡肝串串香",
@@ -17140,7 +17590,7 @@
       "province": "芭环礁 | Baa Atoll",
       "category": "酒店",
       "verified": false,
-      "precision": "area"
+      "precision": "poi"
     },
     {
       "name": "阿育王寺",
@@ -17183,6 +17633,16 @@
       "precision": "poi"
     },
     {
+      "name": "阿靠家",
+      "lat": 24.00751,
+      "lng": 97.86203,
+      "city": "瑞丽",
+      "province": "云南",
+      "category": "餐厅",
+      "verified": false,
+      "precision": "poi"
+    },
+    {
       "name": "陈家二小姐",
       "lat": 29.84137,
       "lng": 121.54797,
@@ -17210,7 +17670,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "陈记兰州拉面",
@@ -17250,7 +17710,7 @@
       "province": "江苏",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "陶公村",
@@ -17260,7 +17720,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "陶溪咖啡",
@@ -17280,7 +17740,7 @@
       "province": "江西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "陶记豆花饭店",
@@ -17300,7 +17760,7 @@
       "province": "江西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "陶阳里",
@@ -17390,7 +17850,7 @@
       "province": "云南",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "雪之回廊（国道103号）｜ Snow Corridor",
@@ -17410,7 +17870,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "震泽古镇",
@@ -17670,7 +18130,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "须磨浦公园 · 展望台",
@@ -17750,7 +18210,7 @@
       "province": "浙江",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "香格里拉",
@@ -17884,8 +18344,8 @@
     },
     {
       "name": "鸟道喜·烧鸟酒场",
-      "lat": 29.8311,
-      "lng": 121.56923,
+      "lat": 29.83178,
+      "lng": 121.56928,
       "city": "宁波",
       "province": "浙江",
       "category": "餐厅",
@@ -17980,7 +18440,7 @@
       "province": "广西",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "黄山",
@@ -17990,7 +18450,7 @@
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "黄山北海景区",
@@ -18000,7 +18460,7 @@
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "黄山呈坎",
@@ -18010,7 +18470,7 @@
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "黄山天海景区",
@@ -18030,7 +18490,7 @@
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "黄山温泉景区",
@@ -18040,7 +18500,7 @@
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "黄山玉屏景区",
@@ -18050,7 +18510,7 @@
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "黄山齐云山",
@@ -18060,7 +18520,7 @@
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "黄果树瀑布",
@@ -18070,7 +18530,7 @@
       "province": "贵州",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "黄河石林国家地质公园",
@@ -18120,7 +18580,7 @@
       "province": "海南",
       "category": "旅游",
       "verified": true,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "黑叶咖啡",
@@ -18280,7 +18740,7 @@
       "province": "安徽",
       "category": "旅游",
       "verified": false,
-      "precision": "poi"
+      "precision": "area"
     },
     {
       "name": "龙水峡地缝",
@@ -18303,6 +18763,26 @@
       "precision": "poi"
     },
     {
+      "name": "龙虎山",
+      "lat": 28.08151,
+      "lng": 116.99058,
+      "city": "鹰潭 · 贵溪",
+      "province": "江西",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
+    },
+    {
+      "name": "龙门石窟",
+      "lat": 34.55851,
+      "lng": 112.47753,
+      "city": "洛阳",
+      "province": "河南",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
+    },
+    {
       "name": "龙隐溪山餐厅",
       "lat": 31.20379,
       "lng": 119.76163,
@@ -18321,6 +18801,16 @@
       "category": "旅游",
       "verified": false,
       "precision": "poi"
+    },
+    {
+      "name": "龟峰",
+      "lat": 28.32603,
+      "lng": 117.41526,
+      "city": "上饶 · 弋阳",
+      "province": "江西",
+      "category": "旅游",
+      "verified": false,
+      "precision": "area"
     }
   ]
 }
