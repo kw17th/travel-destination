@@ -1,5 +1,5 @@
 {
-  "count": 1881,
+  "count": 1880,
   "verified": 192,
   "items": [
     {
@@ -12374,13 +12374,13 @@
     },
     {
       "name": "温州洞头（海岛环岛攻略）",
-      "lat": 27.83698,
-      "lng": 121.12915,
+      "lat": 27.83641,
+      "lng": 121.15741,
       "city": "温州",
       "province": "浙江",
       "category": "城市目的地",
       "verified": false,
-      "precision": "poi"
+      "precision": "anchor"
     },
     {
       "name": "温州洞头｜两家人海岛周末计划（草稿）",
@@ -14411,16 +14411,6 @@
       "category": "餐厅",
       "verified": false,
       "precision": "poi"
-    },
-    {
-      "name": "绩溪两天一晚 · 宁波出发",
-      "lat": 30.06723,
-      "lng": 118.59876,
-      "city": "宣城",
-      "province": "安徽",
-      "category": "旅游",
-      "verified": false,
-      "precision": "area"
     },
     {
       "name": "绩溪县博物馆",
